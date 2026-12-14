@@ -1,0 +1,84 @@
+name: Fiapp 每日内容推送
+
+on:
+  schedule:
+    # 每天 UTC 01:00 = 北京时间 (Asia/Shanghai, UTC+8) 早上 09:00
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+    inputs:
+      target_date:
+        description: '指定抓取日期（YYYY-MM-DD，留空默认抓取前一天）'
+        required: false
+        default: ''
+      skip_email:
+        description: '是否跳过发邮件（仅抓取归档）'
+        required: false
+        type: boolean
+        default: false
+      prefer_playwright:
+        description: '强制使用 Playwright 浏览器模式抓取'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fiapp-daily-digest
+  cancel-in-progress: false
+
+jobs:
+  daily-digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Install Playwright Chromium (for JS fallback)
+        run: python -m playwright install --with-deps chromium
+
+      - name: Run Fiapp scraper, archiver, and email push
+        env:
+          TARGET_DATE: ${{ inputs.target_date }}
+          SKIP_EMAIL: ${{ inputs.skip_email }}
+          PREFER_PLAYWRIGHT: ${{ inputs.prefer_playwright }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m src.main
+
+      - name: Append digest to GitHub Step Summary
+        if: always()
+        run: |
+          LATEST_MD=$(ls -1 archive/????-??-??.md 2>/dev/null | sort | tail -n 1 || true)
+          if [ -n "$LATEST_MD" ]; then
+            cat "$LATEST_MD" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Commit and push daily archive
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add archive/ README.md
+          if git diff --cached --quiet; then
+            echo "No archive changes to commit."
+          else
+            DATE_LABEL=$(ls -1 archive/????-??-??.md | sort | tail -n 1 | xargs basename -s .md)
+            git commit -m "chore(archive): add Fiapp daily digest for ${DATE_LABEL}"
+            git push
+          fi

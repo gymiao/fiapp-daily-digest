@@ -1,0 +1,59 @@
+# Fiapp 每日内容云端定时推送
+
+每天北京时间（`Asia/Shanghai`）早上 **9:00** 在 GitHub Actions 云端自动抓取 [https://fiapp.pro/zh](https://fiapp.pro/zh) **前一天**发布的全部可见动态，按时间与主题整理成结构化摘要：
+
+- **云端自动归档**：每天自动保存到 `archive/YYYY-MM-DD.md`（及原始数据 `archive/YYYY-MM-DD.json`）并更新下方索引表，电脑关机也会照常运行，随时上线即可翻阅历史记录。
+- **自动邮件推送**：同步发送排版清晰的 HTML 摘要邮件到指定邮箱（默认支持 Gmail SMTP）。
+- **可选 AI 核心要点**：若配置了 `GEMINI_API_KEY`，还会在日报顶部自动生成精炼的中文核心要点与主题梳理；未配置时同样完整可用。
+
+## 历史每日记录
+
+<!-- ARCHIVE_TABLE_START -->
+| 日期 (Asia/Shanghai) | 条数 | 核心亮点 | 完整记录 |
+| :--- | :---: | :--- | :---: |
+| `2026-12-13` | 32 | 埃克森美孚据报将批准莫桑比克和巴布亚新几内亚共计450亿美元LNG项目；礼来公司可能有一种新的重磅药物。你是否应该投资？ | [查看日报](archive/2026-12-13.md) |
+<!-- ARCHIVE_TABLE_END -->
+
+---
+
+## 快速上线步骤（仅需 3 分钟）
+
+### 1. 推送到你的 GitHub 仓库（建议设为 Private 私有仓库）
+
+在 GitHub 新建一个空仓库（例如 `fiapp-daily-digest`），然后在本目录执行：
+
+```bash
+git remote add origin https://github.com/<你的用户名>/fiapp-daily-digest.git
+git push -u origin main
+```
+
+### 2. 配置 GitHub Actions Secrets（用于发送邮件）
+
+进入仓库的 **Settings → Secrets and variables → Actions → New repository secret**，添加以下 Secrets：
+
+| Secret 名称 | 是否必填 | 说明 |
+| :--- | :---: | :--- |
+| `SMTP_USER` | **必填** | 发件邮箱，例如 `muzili98125@gmail.com` |
+| `SMTP_PASS` | **必填** | Gmail **16 位应用专用密码**（注意不是登录密码；在 Google 账号开启两步验证后，前往 [App Passwords](https://myaccount.google.com/apppasswords) 生成） |
+| `EMAIL_TO` | 可选 | 收件邮箱（默认发给 `SMTP_USER`，支持逗号分隔多个收件人） |
+| `SMTP_HOST` | 可选 | SMTP 服务器地址（默认 `smtp.gmail.com`；QQ 邮箱填 `smtp.qq.com`，163 邮箱填 `smtp.163.com`） |
+| `SMTP_PORT` | 可选 | SMTP 端口（默认 `465` SSL；若用 STARTTLS 可填 `587`） |
+| `GEMINI_API_KEY` | 可选 | 如填入 Google AI Studio 免费 API Key，每天会在日报顶部额外生成 AI 核心摘要 |
+
+### 3. 立即手动试跑一次
+
+进入仓库的 **Actions → Fiapp 每日内容推送 → Run workflow**，点击运行即可立刻测试抓取、归档和发邮件。此后每天北京时间 **09:00**（UTC `01:00`）将自动在云端运行。
+
+> **小提示**：GitHub Actions 免费套餐对公开/私有仓库均支持定时任务，但定时触发偶尔会有几分钟到十几分钟的队列延迟，属正常现象。
+
+## 本地运行与调试
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+# 仅抓取并生成昨日归档（不发邮件）
+python -m src.main --skip-email
+# 指定抓取某一天
+python -m src.main --date 2026-12-13 --skip-email
+```

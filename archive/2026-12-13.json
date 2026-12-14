@@ -1,0 +1,465 @@
+{
+  "target_date": "2026-12-13",
+  "timezone": "Asia/Shanghai",
+  "fetched_at": "2026-12-14T21:44:08.703442+08:00",
+  "source_url": "https://fiapp.pro/zh",
+  "method": "api",
+  "total_scanned": 220,
+  "matched_count": 32,
+  "items": [
+    {
+      "id": "288bc675-0dd5-4182-a146-9a9b8059e4ee",
+      "title": "CKB 5 分钟内上涨 3.0%",
+      "url": "https://fiapp.pro/zh/feed/288bc675-0dd5-4182-a146-9a9b8059e4ee",
+      "published_at_utc": "2026-12-13T13:43:00Z",
+      "published_at_local": "2026-12-13 21:43:00",
+      "category": "行情异动",
+      "body": "价格从 $0.001281 变动至 $0.001319",
+      "source": "",
+      "tickers": [
+        "CKB"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "06035fcd-ec38-4d04-a103-1a678f85404a",
+      "title": "埃克森美孚据报将批准莫桑比克和巴布亚新几内亚共计450亿美元LNG项目",
+      "url": "https://fiapp.pro/zh/feed/06035fcd-ec38-4d04-a103-1a678f85404a",
+      "published_at_utc": "2026-12-13T13:42:35Z",
+      "published_at_local": "2026-12-13 21:42:35",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "XOM"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "752dc06f-48bf-4926-a2e7-b0b3a42b891d",
+      "title": "埃克森美孚拟批准在莫桑比克和巴布亚新几内亚总额达450亿美元的液化天然气项目",
+      "url": "https://fiapp.pro/zh/feed/752dc06f-48bf-4926-a2e7-b0b3a42b891d",
+      "published_at_utc": "2026-12-13T13:42:35Z",
+      "published_at_local": "2026-12-13 21:42:35",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "XOM"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "6bfabddd-722c-4e90-baf0-183fe5edf582",
+      "title": "据报道，埃克森美孚即将批准在莫桑比克和巴布亚新几内亚投资450亿美元的液化天然气项目",
+      "url": "https://fiapp.pro/zh/feed/6bfabddd-722c-4e90-baf0-183fe5edf582",
+      "published_at_utc": "2026-12-13T13:42:35Z",
+      "published_at_local": "2026-12-13 21:42:35",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "XOM"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "f17a685a-f3a0-4d9f-ba5e-4dd71190b2f2",
+      "title": "埃克森美孚即将在莫桑比克和巴布亚新几内亚批准总额逾450亿美元的液化天然气大型项目",
+      "url": "https://fiapp.pro/zh/feed/f17a685a-f3a0-4d9f-ba5e-4dd71190b2f2",
+      "published_at_utc": "2026-12-13T13:42:35Z",
+      "published_at_local": "2026-12-13 21:42:35",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "XOM"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "4e186863-74e5-499a-9b1e-996642b1c010",
+      "title": "SHELL 5 分钟内上涨 3.3%",
+      "url": "https://fiapp.pro/zh/feed/4e186863-74e5-499a-9b1e-996642b1c010",
+      "published_at_utc": "2026-12-13T13:42:00Z",
+      "published_at_local": "2026-12-13 21:42:00",
+      "category": "行情异动",
+      "body": "价格从 $0.03718 变动至 $0.0384",
+      "source": "",
+      "tickers": [
+        "SHELL"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "8818da93-1fca-4410-8beb-e711ca31e4fb",
+      "title": "INIT 5 分钟内上涨 3.1%",
+      "url": "https://fiapp.pro/zh/feed/8818da93-1fca-4410-8beb-e711ca31e4fb",
+      "published_at_utc": "2026-12-13T13:42:00Z",
+      "published_at_local": "2026-12-13 21:42:00",
+      "category": "行情异动",
+      "body": "价格从 $0.17824 变动至 $0.18378",
+      "source": "",
+      "tickers": [
+        "INIT"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "3e40e5aa-34a5-43ae-9b47-e527d1207cbc",
+      "title": "DATAIP 5 分钟内下跌 2.8%",
+      "url": "https://fiapp.pro/zh/feed/3e40e5aa-34a5-43ae-9b47-e527d1207cbc",
+      "published_at_utc": "2026-12-13T13:42:00Z",
+      "published_at_local": "2026-12-13 21:42:00",
+      "category": "行情异动",
+      "body": "价格从 $0.0639 变动至 $0.06212",
+      "source": "",
+      "tickers": [
+        "DATAIP"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "bd375b49-d660-490b-8ac7-7bbdefe5e7e9",
+      "title": "BTTC 5 分钟内上涨 2.7%",
+      "url": "https://fiapp.pro/zh/feed/bd375b49-d660-490b-8ac7-7bbdefe5e7e9",
+      "published_at_utc": "2026-12-13T13:40:00Z",
+      "published_at_local": "2026-12-13 21:40:00",
+      "category": "行情异动",
+      "body": "价格从 $3.7e-07 变动至 $3.8e-07",
+      "source": "",
+      "tickers": [
+        "BTTC"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "9f353e6a-a591-435f-8ebd-b8c36072d208",
+      "title": "EDEN 5 分钟内上涨 2.7%",
+      "url": "https://fiapp.pro/zh/feed/9f353e6a-a591-435f-8ebd-b8c36072d208",
+      "published_at_utc": "2026-12-13T13:38:00Z",
+      "published_at_local": "2026-12-13 21:38:00",
+      "category": "行情异动",
+      "body": "价格从 $0.11045 变动至 $0.11341",
+      "source": "",
+      "tickers": [
+        "EDEN"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "463097ea-ce31-4a50-bc74-032e3c2d86c0",
+      "title": "TRUTH 5 分钟内上涨 2.9%",
+      "url": "https://fiapp.pro/zh/feed/463097ea-ce31-4a50-bc74-032e3c2d86c0",
+      "published_at_utc": "2026-12-13T13:36:00Z",
+      "published_at_local": "2026-12-13 21:36:00",
+      "category": "行情异动",
+      "body": "价格从 $0.008975 变动至 $0.009232",
+      "source": "",
+      "tickers": [
+        "TRUTH"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "ad684740-b272-464c-83cc-64e58c0e23b3",
+      "title": "ARK 5 分钟内下跌 2.5%",
+      "url": "https://fiapp.pro/zh/feed/ad684740-b272-464c-83cc-64e58c0e23b3",
+      "published_at_utc": "2026-12-13T13:36:00Z",
+      "published_at_local": "2026-12-13 21:36:00",
+      "category": "行情异动",
+      "body": "价格从 $0.1199 变动至 $0.1169",
+      "source": "",
+      "tickers": [
+        "ARK"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "f690040c-0fc4-49fb-94b7-44fb36d0291d",
+      "title": "BTTC 5 分钟内下跌 2.6%",
+      "url": "https://fiapp.pro/zh/feed/f690040c-0fc4-49fb-94b7-44fb36d0291d",
+      "published_at_utc": "2026-12-13T13:35:00Z",
+      "published_at_local": "2026-12-13 21:35:00",
+      "category": "行情异动",
+      "body": "价格从 $3.8e-07 变动至 $3.7e-07",
+      "source": "",
+      "tickers": [
+        "BTTC"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "e3227276-43cf-4b6e-a4a7-c3f809c46416",
+      "title": "JOE 5 分钟内下跌 2.6%",
+      "url": "https://fiapp.pro/zh/feed/e3227276-43cf-4b6e-a4a7-c3f809c46416",
+      "published_at_utc": "2026-12-13T13:31:00Z",
+      "published_at_local": "2026-12-13 21:31:00",
+      "category": "行情异动",
+      "body": "价格从 $0.0274 变动至 $0.0267",
+      "source": "",
+      "tickers": [
+        "JOE"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "86fcbd46-cb7f-42e2-9298-a1b344a514b9",
+      "title": "TRUTH 5 分钟内下跌 2.7%",
+      "url": "https://fiapp.pro/zh/feed/86fcbd46-cb7f-42e2-9298-a1b344a514b9",
+      "published_at_utc": "2026-12-13T13:31:00Z",
+      "published_at_local": "2026-12-13 21:31:00",
+      "category": "行情异动",
+      "body": "价格从 $0.009226 变动至 $0.008975",
+      "source": "",
+      "tickers": [
+        "TRUTH"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "7c6d8635-1e84-4364-b5c0-e79a8227e3e6",
+      "title": "礼来公司可能有一种新的重磅药物。你是否应该投资？",
+      "url": "https://fiapp.pro/zh/feed/7c6d8635-1e84-4364-b5c0-e79a8227e3e6",
+      "published_at_utc": "2026-12-13T13:30:02Z",
+      "published_at_local": "2026-12-13 21:30:02",
+      "category": "快讯",
+      "body": "礼来公司的下一代肥胖药物retatrutide在与重磅药物Zepbound（tirzepatide）的正面交锋的三期试验中表现优异，无糖尿病患者平均减重近29%，而Zepbound约为24%。礼来计划在2027年第一季度寻求FDA批准。作者预计肥胖药物市场将在十年内大约翻倍，并引用了GLP-1药物的新用途前景，尽管他指出礼来的股票价格昂贵，约为过去收益的45倍，并且更多的retatrutide患者（7.9% vs. 3.9%）由于副作用停止治疗。",
+      "source": "",
+      "tickers": [
+        "LLY",
+        "MRK"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "ba84da4c-5f2f-4b84-ac34-883bdfe90521",
+      "title": "HEMI 成交量放大至平均水平的 15.6 倍",
+      "url": "https://fiapp.pro/zh/feed/ba84da4c-5f2f-4b84-ac34-883bdfe90521",
+      "published_at_utc": "2026-12-13T13:30:00Z",
+      "published_at_local": "2026-12-13 21:30:00",
+      "category": "行情异动",
+      "body": "窗口成交量 29,962,820（基准均值 1,916,099） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "HEMI"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "1b873322-9ead-4d8a-816e-1b0c526ccec5",
+      "title": "BFUSD 成交量放大至平均水平的 14.3 倍",
+      "url": "https://fiapp.pro/zh/feed/1b873322-9ead-4d8a-816e-1b0c526ccec5",
+      "published_at_utc": "2026-12-13T13:30:00Z",
+      "published_at_local": "2026-12-13 21:30:00",
+      "category": "行情异动",
+      "body": "窗口成交量 400,906（基准均值 28,130） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "BFUSD"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "962a86a2-a018-4996-bfe8-f40e36da8b35",
+      "title": "KERNEL 成交量放大至平均水平的 4.5 倍",
+      "url": "https://fiapp.pro/zh/feed/962a86a2-a018-4996-bfe8-f40e36da8b35",
+      "published_at_utc": "2026-12-13T13:30:00Z",
+      "published_at_local": "2026-12-13 21:30:00",
+      "category": "行情异动",
+      "body": "窗口成交量 454,795（基准均值 100,446） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "KERNEL"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "ff29dde0-8340-4613-a0a6-906230efcacf",
+      "title": "ENS 成交量放大至平均水平的 4.1 倍",
+      "url": "https://fiapp.pro/zh/feed/ff29dde0-8340-4613-a0a6-906230efcacf",
+      "published_at_utc": "2026-12-13T13:30:00Z",
+      "published_at_local": "2026-12-13 21:30:00",
+      "category": "行情异动",
+      "body": "窗口成交量 8,607（基准均值 2,076） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "ENS"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "783465f9-b5c9-4d43-be9c-25c16a8d5ad4",
+      "title": "ILV 成交量放大至平均水平的 4.0 倍",
+      "url": "https://fiapp.pro/zh/feed/783465f9-b5c9-4d43-be9c-25c16a8d5ad4",
+      "published_at_utc": "2026-12-13T13:30:00Z",
+      "published_at_local": "2026-12-13 21:30:00",
+      "category": "行情异动",
+      "body": "窗口成交量 2,244（基准均值 555） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "ILV"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "d81feb6f-8c96-4e85-a841-d6dab19741e9",
+      "title": "IMX 成交量放大至平均水平的 3.6 倍",
+      "url": "https://fiapp.pro/zh/feed/d81feb6f-8c96-4e85-a841-d6dab19741e9",
+      "published_at_utc": "2026-12-13T13:30:00Z",
+      "published_at_local": "2026-12-13 21:30:00",
+      "category": "行情异动",
+      "body": "窗口成交量 114,190（基准均值 31,697） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "IMX"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "d8403af4-9240-44f7-b5a0-b649356d2710",
+      "title": "STRAX 成交量放大至平均水平的 3.6 倍",
+      "url": "https://fiapp.pro/zh/feed/d8403af4-9240-44f7-b5a0-b649356d2710",
+      "published_at_utc": "2026-12-13T13:30:00Z",
+      "published_at_local": "2026-12-13 21:30:00",
+      "category": "行情异动",
+      "body": "窗口成交量 1,095,057（基准均值 304,716） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "STRAX"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "0b0be042-de9b-47e4-abea-283896d1ddca",
+      "title": "SUSHI 成交量放大至平均水平的 3.5 倍",
+      "url": "https://fiapp.pro/zh/feed/0b0be042-de9b-47e4-abea-283896d1ddca",
+      "published_at_utc": "2026-12-13T13:30:00Z",
+      "published_at_local": "2026-12-13 21:30:00",
+      "category": "行情异动",
+      "body": "窗口成交量 111,100（基准均值 31,576） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "SUSHI"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "ff7e1791-97fb-44fe-8a0b-c975254d6bc2",
+      "title": "INIT 5 分钟内上涨 3.4%",
+      "url": "https://fiapp.pro/zh/feed/ff7e1791-97fb-44fe-8a0b-c975254d6bc2",
+      "published_at_utc": "2026-12-13T13:26:00Z",
+      "published_at_local": "2026-12-13 21:26:00",
+      "category": "行情异动",
+      "body": "价格从 $0.16984 变动至 $0.17554",
+      "source": "",
+      "tickers": [
+        "INIT"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "e1523f0e-517d-423b-ba56-48bd9816ac4b",
+      "title": "JOE 5 分钟内上涨 6.0%",
+      "url": "https://fiapp.pro/zh/feed/e1523f0e-517d-423b-ba56-48bd9816ac4b",
+      "published_at_utc": "2026-12-13T13:23:00Z",
+      "published_at_local": "2026-12-13 21:23:00",
+      "category": "行情异动",
+      "body": "价格从 $0.0251 变动至 $0.0266",
+      "source": "",
+      "tickers": [
+        "JOE"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "12b9bce8-0f83-4b45-8e8f-b0807d90ebc6",
+      "title": "BTTC 5 分钟内上涨 2.7%",
+      "url": "https://fiapp.pro/zh/feed/12b9bce8-0f83-4b45-8e8f-b0807d90ebc6",
+      "published_at_utc": "2026-12-13T13:23:00Z",
+      "published_at_local": "2026-12-13 21:23:00",
+      "category": "行情异动",
+      "body": "价格从 $3.7e-07 变动至 $3.8e-07",
+      "source": "",
+      "tickers": [
+        "BTTC"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "bb270ff4-0628-427e-a080-fcf1aadbdb42",
+      "title": "EDEN 5 分钟内上涨 2.6%",
+      "url": "https://fiapp.pro/zh/feed/bb270ff4-0628-427e-a080-fcf1aadbdb42",
+      "published_at_utc": "2026-12-13T13:23:00Z",
+      "published_at_local": "2026-12-13 21:23:00",
+      "category": "行情异动",
+      "body": "价格从 $0.1103 变动至 $0.11312",
+      "source": "",
+      "tickers": [
+        "EDEN"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "5429741c-3ee0-4440-a116-20c6cd60f646",
+      "title": "纳斯达克指数正在调整。现在是转向医疗保健的好时机吗？",
+      "url": "https://fiapp.pro/zh/feed/5429741c-3ee0-4440-a116-20c6cd60f646",
+      "published_at_utc": "2026-12-13T13:19:02Z",
+      "published_at_local": "2026-12-13 21:19:02",
+      "category": "快讯",
+      "body": "纳斯达克综合指数在大约两个月内下跌近18%，而Invesco QQQ信托（纳斯达克100指数）下跌近20%，导致许多投资者的投资组合下跌。相比之下，医疗保健表现要好得多，State Street Health Care Select Sector SPDR ETF（XLV）仅下跌约6%，并几乎恢复到历史高点。作者建议投资者首先考虑是否希望减少科技集中度，而不是追逐损失，并建议从像XLV这样广泛的医疗保健ETF入手。他还强调了强生公司因其多元化的医疗技术和制药组合，以及CVS Health因其利润率扩展而值得关注，同时警告说，医疗保健股票也具有自身风险。",
+      "source": "",
+      "tickers": [
+        "CVS",
+        "JNJ",
+        "QQQ",
+        "XLV"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "58ebbd6a-07d3-4596-81d8-63e962ee32fa",
+      "title": "TRUTH 5 分钟内上涨 3.0%",
+      "url": "https://fiapp.pro/zh/feed/58ebbd6a-07d3-4596-81d8-63e962ee32fa",
+      "published_at_utc": "2026-12-13T13:18:00Z",
+      "published_at_local": "2026-12-13 21:18:00",
+      "category": "行情异动",
+      "body": "价格从 $0.008985 变动至 $0.009253",
+      "source": "",
+      "tickers": [
+        "TRUTH"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "52499c06-6d22-4f45-a5d2-19c2ee455ac7",
+      "title": "BTTC 5 分钟内上涨 2.7%",
+      "url": "https://fiapp.pro/zh/feed/52499c06-6d22-4f45-a5d2-19c2ee455ac7",
+      "published_at_utc": "2026-12-13T13:16:00Z",
+      "published_at_local": "2026-12-13 21:16:00",
+      "category": "行情异动",
+      "body": "价格从 $3.7e-07 变动至 $3.8e-07",
+      "source": "",
+      "tickers": [
+        "BTTC"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "8fa70c67-814c-401c-a87f-83d6057549be",
+      "title": "Michael Saylor再次发布比特币Tracker，或暗示继续增持BTC",
+      "url": "https://fiapp.pro/zh/feed/8fa70c67-814c-401c-a87f-83d6057549be",
+      "published_at_utc": "2026-12-13T13:15:32.173000Z",
+      "published_at_local": "2026-12-13 21:15:32",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "BTC"
+      ],
+      "raw_kind": "news"
+    }
+  ],
+  "latest_fallback": [],
+  "notes": []
+}
