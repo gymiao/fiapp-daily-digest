@@ -1,0 +1,455 @@
+{
+  "target_date": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "fetched_at": "2026-12-16T02:03:02.001791+08:00",
+  "source_url": "https://fiapp.pro/zh",
+  "method": "api",
+  "total_scanned": 200,
+  "matched_count": 32,
+  "items": [
+    {
+      "id": "91770553-79bf-4c68-b082-c7b3a69421f0",
+      "title": "MIRA 5 分钟内上涨 3.2%",
+      "url": "https://fiapp.pro/zh/feed/91770553-79bf-4c68-b082-c7b3a69421f0",
+      "published_at_utc": "2026-12-14T18:02:00Z",
+      "published_at_local": "2026-12-15 02:02:00",
+      "category": "行情异动",
+      "body": "价格从 $0.0367 变动至 $0.03789",
+      "source": "",
+      "tickers": [
+        "MIRA"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "cbfcc7de-db9d-4758-9801-00ee98ddd864",
+      "title": "BR 5 分钟内上涨 2.9%",
+      "url": "https://fiapp.pro/zh/feed/cbfcc7de-db9d-4758-9801-00ee98ddd864",
+      "published_at_utc": "2026-12-14T18:02:00Z",
+      "published_at_local": "2026-12-15 02:02:00",
+      "category": "行情异动",
+      "body": "价格从 $0.3508 变动至 $0.3608",
+      "source": "",
+      "tickers": [
+        "BR"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "904dfd29-df62-42ed-8fb6-65a449631bb2",
+      "title": "KURA 5 分钟内下跌 1.7%",
+      "url": "https://fiapp.pro/zh/feed/904dfd29-df62-42ed-8fb6-65a449631bb2",
+      "published_at_utc": "2026-12-14T18:02:00Z",
+      "published_at_local": "2026-12-15 02:02:00",
+      "category": "行情异动",
+      "body": "价格从 $6.33 变动至 $6.22",
+      "source": "",
+      "tickers": [
+        "KURA"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "42a50f33-bbf6-4e48-bf4a-cbd2b6ac625c",
+      "title": "EOSE 5 分钟内下跌 1.7%",
+      "url": "https://fiapp.pro/zh/feed/42a50f33-bbf6-4e48-bf4a-cbd2b6ac625c",
+      "published_at_utc": "2026-12-14T18:02:00Z",
+      "published_at_local": "2026-12-15 02:02:00",
+      "category": "行情异动",
+      "body": "价格从 $1.2 变动至 $1.18",
+      "source": "",
+      "tickers": [
+        "EOSE"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "e26a9192-e5b3-4329-bbe4-b08fcbc3fdee",
+      "title": "PACB 5 分钟内上涨 1.5%",
+      "url": "https://fiapp.pro/zh/feed/e26a9192-e5b3-4329-bbe4-b08fcbc3fdee",
+      "published_at_utc": "2026-12-14T18:02:00Z",
+      "published_at_local": "2026-12-15 02:02:00",
+      "category": "行情异动",
+      "body": "价格从 $1.3 变动至 $1.32",
+      "source": "",
+      "tickers": [
+        "PACB"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "615e736f-8d9e-4435-a304-f8ebf1c70d4b",
+      "title": "GTY 提交 SEC FORM4 文件",
+      "url": "https://fiapp.pro/zh/feed/615e736f-8d9e-4435-a304-f8ebf1c70d4b",
+      "published_at_utc": "2026-12-14T18:01:31Z",
+      "published_at_local": "2026-12-15 02:01:31",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-14 · 编号 0001104659-26-136857",
+      "source": "",
+      "tickers": [
+        "GTY"
+      ],
+      "raw_kind": "sec_form4"
+    },
+    {
+      "id": "367a1f8f-2e11-444c-a86e-9c21afec866d",
+      "title": "SNDX 5 分钟内下跌 1.8%",
+      "url": "https://fiapp.pro/zh/feed/367a1f8f-2e11-444c-a86e-9c21afec866d",
+      "published_at_utc": "2026-12-14T18:01:00Z",
+      "published_at_local": "2026-12-15 02:01:00",
+      "category": "行情异动",
+      "body": "价格从 $8.19 变动至 $8.04",
+      "source": "",
+      "tickers": [
+        "SNDX"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "f46af192-3ea0-4a8e-8419-179f1a5f327d",
+      "title": "PCT 5 分钟内下跌 1.6%",
+      "url": "https://fiapp.pro/zh/feed/f46af192-3ea0-4a8e-8419-179f1a5f327d",
+      "published_at_utc": "2026-12-14T18:01:00Z",
+      "published_at_local": "2026-12-15 02:01:00",
+      "category": "行情异动",
+      "body": "价格从 $1.82 变动至 $1.79",
+      "source": "",
+      "tickers": [
+        "PCT"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "455ad76a-60a9-4b4c-90b5-5cd906381253",
+      "title": "美国参议员调查企业是否为获得优待而向白宫宴会厅捐款",
+      "url": "https://fiapp.pro/zh/feed/455ad76a-60a9-4b4c-90b5-5cd906381253",
+      "published_at_utc": "2026-12-14T18:00:23Z",
+      "published_at_local": "2026-12-15 02:00:23",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "eb5ac142-719a-423f-b0ab-0e665191520c",
+      "title": "GTY 提交 SEC FORM4 文件",
+      "url": "https://fiapp.pro/zh/feed/eb5ac142-719a-423f-b0ab-0e665191520c",
+      "published_at_utc": "2026-12-14T18:00:18Z",
+      "published_at_local": "2026-12-15 02:00:18",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-14 · 编号 0001104659-26-136854",
+      "source": "",
+      "tickers": [
+        "GTY"
+      ],
+      "raw_kind": "sec_form4"
+    },
+    {
+      "id": "51134e1b-fa2b-4abb-a4ce-be7320f64bfc",
+      "title": "美国稳定币发行机构申请窗口开放，货币监理署敦促尽快行动",
+      "url": "https://fiapp.pro/zh/feed/51134e1b-fa2b-4abb-a4ce-be7320f64bfc",
+      "published_at_utc": "2026-12-14T18:00:00Z",
+      "published_at_local": "2026-12-15 02:00:00",
+      "category": "新闻",
+      "body": "美国货币监理署计划在1月截止日期前建立稳定币监管机制，因此敦促发行机构尽快申请豁免。",
+      "source": "",
+      "tickers": [
+        "USDC"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "b8f634bc-1752-4c8a-94cf-3997a14577d8",
+      "title": "Alger Russell创新指数2026年第四季度调整",
+      "url": "https://fiapp.pro/zh/feed/b8f634bc-1752-4c8a-94cf-3997a14577d8",
+      "published_at_utc": "2026-12-14T18:00:00Z",
+      "published_at_local": "2026-12-15 02:00:00",
+      "category": "新闻",
+      "body": "纽约，2026年12月14日 /美通社/ -- 私营成长型股票投资管理公司 Fred Alger Management, LLC（“Alger”）今日宣布，对Alger Russell创新指数（“指数”）进行季度再平衡。2026年12月18日（星期五）收盘后，……",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "ec768770-b489-4324-99e5-eca741bbb239",
+      "title": "芝商所集团宣布2027年年度股东大会日期",
+      "url": "https://fiapp.pro/zh/feed/ec768770-b489-4324-99e5-eca741bbb239",
+      "published_at_utc": "2026-12-14T18:00:00Z",
+      "published_at_local": "2026-12-15 02:00:00",
+      "category": "新闻",
+      "body": "芝加哥，2026年12月14日 /美通社/ -- 全球领先的衍生品市场芝商所集团今日宣布，将于2027年5月13日（星期四）中部时间上午10:00召开2027年年度股东大会。更多信息将载于公司的委托书……",
+      "source": "",
+      "tickers": [
+        "CME"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "3c9b871e-26eb-4dd1-b923-a944d102b3bd",
+      "title": "生物计算公司获得 DARPA“O-Circuit”项目最高 500 万美元资助",
+      "url": "https://fiapp.pro/zh/feed/3c9b871e-26eb-4dd1-b923-a944d102b3bd",
+      "published_at_utc": "2026-12-14T18:00:00Z",
+      "published_at_local": "2026-12-15 02:00:00",
+      "category": "新闻",
+      "body": "第一阶段资金将支持 TBC 研究设计、训练和测试由生物神经系统构建的生物处理单元。旧金山，2026 年 12 月 14 日 /美通社/ -- 生物计算公司（TBC）是一家应用生物计算公司，致力于将生物神经系统领域的发现转化为……",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "a9125560-401e-486d-b711-357e1513d61a",
+      "title": "IMMX 5 分钟内下跌 2.2%",
+      "url": "https://fiapp.pro/zh/feed/a9125560-401e-486d-b711-357e1513d61a",
+      "published_at_utc": "2026-12-14T18:00:00Z",
+      "published_at_local": "2026-12-15 02:00:00",
+      "category": "行情异动",
+      "body": "价格从 $7.16 变动至 $7",
+      "source": "",
+      "tickers": [
+        "IMMX"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "01eb2b71-c185-4d4f-a696-ac934cae8feb",
+      "title": "FRHC 5 分钟内下跌 1.6%",
+      "url": "https://fiapp.pro/zh/feed/01eb2b71-c185-4d4f-a696-ac934cae8feb",
+      "published_at_utc": "2026-12-14T18:00:00Z",
+      "published_at_local": "2026-12-15 02:00:00",
+      "category": "行情异动",
+      "body": "价格从 $188.03 变动至 $185.02",
+      "source": "",
+      "tickers": [
+        "FRHC"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "5527fc1f-bd82-48e2-b645-78c7f0af14b7",
+      "title": "高通总裁兼首席执行官克里斯蒂亚诺·阿蒙将担任首届 CES Foundry 主题演讲嘉宾，活动扩展至三天",
+      "url": "https://fiapp.pro/zh/feed/5527fc1f-bd82-48e2-b645-78c7f0af14b7",
+      "published_at_utc": "2026-12-14T17:59:00Z",
+      "published_at_local": "2026-12-15 01:59:00",
+      "category": "新闻",
+      "body": "阿蒙将在 CES Foundry 登上主题演讲舞台；该活动将于 1 月 6 日至 8 日重返拉斯维加斯枫丹白露酒店，并扩展为三天。弗吉尼亚州阿灵顿，2026 年 12 月 14 日 /PRNewswire/ -- 消费者技术协会（CTA）®宣布，CES® 2027 将首次举办 CES Foundry 主题演讲，主讲嘉宾为高通总裁……",
+      "source": "",
+      "tickers": [
+        "QCOM"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "4aac743e-5c8f-4756-8569-8a203833538d",
+      "title": "INIT 5 分钟内下跌 2.5%",
+      "url": "https://fiapp.pro/zh/feed/4aac743e-5c8f-4756-8569-8a203833538d",
+      "published_at_utc": "2026-12-14T17:59:00Z",
+      "published_at_local": "2026-12-15 01:59:00",
+      "category": "行情异动",
+      "body": "价格从 $0.17828 变动至 $0.17377",
+      "source": "",
+      "tickers": [
+        "INIT"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "6fd031bf-5e85-42b9-8450-49ef7d7edb0c",
+      "title": "UVXY 5 分钟内上涨 2.0%",
+      "url": "https://fiapp.pro/zh/feed/6fd031bf-5e85-42b9-8450-49ef7d7edb0c",
+      "published_at_utc": "2026-12-14T17:59:00Z",
+      "published_at_local": "2026-12-15 01:59:00",
+      "category": "行情异动",
+      "body": "价格从 $22.59 变动至 $23.04",
+      "source": "",
+      "tickers": [
+        "UVXY"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "beca544c-d352-4104-98fe-e0cfe95fabde",
+      "title": "BOT 5 分钟内下跌 1.8%",
+      "url": "https://fiapp.pro/zh/feed/beca544c-d352-4104-98fe-e0cfe95fabde",
+      "published_at_utc": "2026-12-14T17:59:00Z",
+      "published_at_local": "2026-12-15 01:59:00",
+      "category": "行情异动",
+      "body": "价格从 $17.84 变动至 $17.51",
+      "source": "",
+      "tickers": [
+        "BOT"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "2114db1a-05b0-4c6c-a400-407f65e2cca9",
+      "title": "EVEX 5 分钟内下跌 1.7%",
+      "url": "https://fiapp.pro/zh/feed/2114db1a-05b0-4c6c-a400-407f65e2cca9",
+      "published_at_utc": "2026-12-14T17:59:00Z",
+      "published_at_local": "2026-12-15 01:59:00",
+      "category": "行情异动",
+      "body": "价格从 $1.17 变动至 $1.15",
+      "source": "",
+      "tickers": [
+        "EVEX"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "33d16f78-15b9-47db-b2cf-2fe901f16849",
+      "title": "DJT 5 分钟内下跌 1.6%",
+      "url": "https://fiapp.pro/zh/feed/33d16f78-15b9-47db-b2cf-2fe901f16849",
+      "published_at_utc": "2026-12-14T17:59:00Z",
+      "published_at_local": "2026-12-15 01:59:00",
+      "category": "行情异动",
+      "body": "价格从 $3.16 变动至 $3.11",
+      "source": "",
+      "tickers": [
+        "DJT"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "6cb3c188-bac6-4994-84cd-c0fc5ce4f584",
+      "title": "SHAZ 5 分钟内下跌 1.6%",
+      "url": "https://fiapp.pro/zh/feed/6cb3c188-bac6-4994-84cd-c0fc5ce4f584",
+      "published_at_utc": "2026-12-14T17:59:00Z",
+      "published_at_local": "2026-12-15 01:59:00",
+      "category": "行情异动",
+      "body": "价格从 $23 变动至 $22.64",
+      "source": "",
+      "tickers": [
+        "SHAZ"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "72192f23-1d86-44e4-b608-01ec12dc9ad5",
+      "title": "MUZ 5 分钟内上涨 1.5%",
+      "url": "https://fiapp.pro/zh/feed/72192f23-1d86-44e4-b608-01ec12dc9ad5",
+      "published_at_utc": "2026-12-14T17:59:00Z",
+      "published_at_local": "2026-12-15 01:59:00",
+      "category": "行情异动",
+      "body": "价格从 $6.6 变动至 $6.7",
+      "source": "",
+      "tickers": [
+        "MUZ"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "228e4128-36db-4b85-8755-e09d57e6ae8f",
+      "title": "VXX 5 分钟内上涨 1.5%",
+      "url": "https://fiapp.pro/zh/feed/228e4128-36db-4b85-8755-e09d57e6ae8f",
+      "published_at_utc": "2026-12-14T17:59:00Z",
+      "published_at_local": "2026-12-15 01:59:00",
+      "category": "行情异动",
+      "body": "价格从 $22.49 变动至 $22.83",
+      "source": "",
+      "tickers": [
+        "VXX"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "c357a61f-b803-43f3-ab6e-14a23a3c8c4c",
+      "title": "GTY 提交 SEC FORM4 文件",
+      "url": "https://fiapp.pro/zh/feed/c357a61f-b803-43f3-ab6e-14a23a3c8c4c",
+      "published_at_utc": "2026-12-14T17:58:53Z",
+      "published_at_local": "2026-12-15 01:58:53",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-14 · 编号 0001104659-26-136853",
+      "source": "",
+      "tickers": [
+        "GTY"
+      ],
+      "raw_kind": "sec_form4"
+    },
+    {
+      "id": "a81daa3c-831b-4ed8-b0a7-e494123df848",
+      "title": "HEI 5 分钟内上涨 4.0%",
+      "url": "https://fiapp.pro/zh/feed/a81daa3c-831b-4ed8-b0a7-e494123df848",
+      "published_at_utc": "2026-12-14T17:58:00Z",
+      "published_at_local": "2026-12-15 01:58:00",
+      "category": "行情异动",
+      "body": "价格从 $0.0273 变动至 $0.0284",
+      "source": "",
+      "tickers": [
+        "HEI"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "c6d7c59e-40fa-4405-b758-2232ab3ee465",
+      "title": "UVIX 5 分钟内上涨 1.9%",
+      "url": "https://fiapp.pro/zh/feed/c6d7c59e-40fa-4405-b758-2232ab3ee465",
+      "published_at_utc": "2026-12-14T17:58:00Z",
+      "published_at_local": "2026-12-15 01:58:00",
+      "category": "行情异动",
+      "body": "价格从 $46.11 变动至 $47",
+      "source": "",
+      "tickers": [
+        "UVIX"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "77dc923d-fa0f-4f4a-9e7f-092361044fd8",
+      "title": "GTY 提交 SEC FORM4 文件",
+      "url": "https://fiapp.pro/zh/feed/77dc923d-fa0f-4f4a-9e7f-092361044fd8",
+      "published_at_utc": "2026-12-14T17:57:55Z",
+      "published_at_local": "2026-12-15 01:57:55",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-14 · 编号 0001104659-26-136852",
+      "source": "",
+      "tickers": [
+        "GTY"
+      ],
+      "raw_kind": "sec_form4"
+    },
+    {
+      "id": "dc3f1be0-c333-407b-aa3c-89899ccd7acd",
+      "title": "DAKT 提交 SEC FORM4 文件",
+      "url": "https://fiapp.pro/zh/feed/dc3f1be0-c333-407b-aa3c-89899ccd7acd",
+      "published_at_utc": "2026-12-14T17:57:30Z",
+      "published_at_local": "2026-12-15 01:57:30",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-14 · 编号 0001628280-26-078810",
+      "source": "",
+      "tickers": [
+        "DAKT"
+      ],
+      "raw_kind": "sec_form4"
+    },
+    {
+      "id": "f7c0d532-4649-4f0a-a843-6e165a6dcbc3",
+      "title": "Quantumscape股价跌至52周低点2.61美元",
+      "url": "https://fiapp.pro/zh/feed/f7c0d532-4649-4f0a-a843-6e165a6dcbc3",
+      "published_at_utc": "2026-12-14T17:57:03Z",
+      "published_at_local": "2026-12-15 01:57:03",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "QS"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "1920e0e0-1ba5-407d-88d2-ba00cb497224",
+      "title": "VGNT 5 分钟内下跌 1.6%",
+      "url": "https://fiapp.pro/zh/feed/1920e0e0-1ba5-407d-88d2-ba00cb497224",
+      "published_at_utc": "2026-12-14T17:57:00Z",
+      "published_at_local": "2026-12-15 01:57:00",
+      "category": "行情异动",
+      "body": "价格从 $43.62 变动至 $42.94",
+      "source": "",
+      "tickers": [
+        "VGNT"
+      ],
+      "raw_kind": "short_move"
+    }
+  ],
+  "latest_fallback": [],
+  "notes": []
+}
