@@ -1,0 +1,451 @@
+{
+  "target_date": "2026-12-16",
+  "timezone": "Asia/Shanghai",
+  "fetched_at": "2026-12-17T14:50:28.995380+08:00",
+  "source_url": "https://fiapp.pro/zh",
+  "method": "api",
+  "total_scanned": 200,
+  "matched_count": 32,
+  "items": [
+    {
+      "id": "cd38f815-f868-4f8a-9522-2400aafa8c7a",
+      "title": "真正的AGI来了？OpenAI Skydive 强得可怕！",
+      "url": "https://fiapp.pro/zh/feed/cd38f815-f868-4f8a-9522-2400aafa8c7a",
+      "published_at_utc": "2026-12-16T06:50:15.619000Z",
+      "published_at_local": "2026-12-16 14:50:15",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "543643ee-c914-4002-b25a-fa645e78fe3e",
+      "title": "意法半导体与 AWS 达成另一笔价值数十亿美元的激光技术交易",
+      "url": "https://fiapp.pro/zh/feed/543643ee-c914-4002-b25a-fa645e78fe3e",
+      "published_at_utc": "2026-12-16T06:50:01Z",
+      "published_at_local": "2026-12-16 14:50:01",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "AMZN",
+        "STM"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "f0f318ae-eb63-49c1-8c7c-13fc178d8dc5",
+      "title": "意法半导体与AWS签署第二份数十亿美元激光产品协议",
+      "url": "https://fiapp.pro/zh/feed/f0f318ae-eb63-49c1-8c7c-13fc178d8dc5",
+      "published_at_utc": "2026-12-16T06:49:54Z",
+      "published_at_local": "2026-12-16 14:49:54",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "AMZN",
+        "STM"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "289da329-8d27-47f8-a614-dd567deba174",
+      "title": "意法半导体与亚马逊云科技就激光产品签署第二份价值数十亿美元的合同",
+      "url": "https://fiapp.pro/zh/feed/289da329-8d27-47f8-a614-dd567deba174",
+      "published_at_utc": "2026-12-16T06:49:15Z",
+      "published_at_local": "2026-12-16 14:49:15",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "AMZN",
+        "STM"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "29a046e8-89b4-47eb-b9bd-af4d4408e135",
+      "title": "花旗银行推荐2027年欧洲银行股最佳投资标的",
+      "url": "https://fiapp.pro/zh/feed/29a046e8-89b4-47eb-b9bd-af4d4408e135",
+      "published_at_utc": "2026-12-16T06:49:03Z",
+      "published_at_local": "2026-12-16 14:49:03",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "cfbc8fe9-1059-4ecf-8e23-be1a03fb487b",
+      "title": "花旗点名2027年欧洲银行股首选——涨势即将结束",
+      "url": "https://fiapp.pro/zh/feed/cfbc8fe9-1059-4ecf-8e23-be1a03fb487b",
+      "published_at_utc": "2026-12-16T06:49:03Z",
+      "published_at_local": "2026-12-16 14:49:03",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "f692145d-9803-4538-ad29-07b17da99820",
+      "title": "花旗推荐的2027年欧洲顶级银行股",
+      "url": "https://fiapp.pro/zh/feed/f692145d-9803-4538-ad29-07b17da99820",
+      "published_at_utc": "2026-12-16T06:49:03Z",
+      "published_at_local": "2026-12-16 14:49:03",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "67b2edd7-2d88-4524-b18b-cdc26f3d067f",
+      "title": "意法半导体与 AWS 签署第二笔数十亿美元激光器交易",
+      "url": "https://fiapp.pro/zh/feed/67b2edd7-2d88-4524-b18b-cdc26f3d067f",
+      "published_at_utc": "2026-12-16T06:48:48Z",
+      "published_at_local": "2026-12-16 14:48:48",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "AMZN",
+        "STM"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "09f3deec-3f88-447e-9eaa-4c8fec133d7d",
+      "title": "LUMIA 5 分钟内下跌 4.1%",
+      "url": "https://fiapp.pro/zh/feed/09f3deec-3f88-447e-9eaa-4c8fec133d7d",
+      "published_at_utc": "2026-12-16T06:48:00Z",
+      "published_at_local": "2026-12-16 14:48:00",
+      "category": "行情异动",
+      "body": "价格从 $0.0467 变动至 $0.0448",
+      "source": "",
+      "tickers": [
+        "LUMIA"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "0c48ebde-cff5-438f-929d-84efa4fec836",
+      "title": "BTTC 5 分钟内下跌 2.6%",
+      "url": "https://fiapp.pro/zh/feed/0c48ebde-cff5-438f-929d-84efa4fec836",
+      "published_at_utc": "2026-12-16T06:48:00Z",
+      "published_at_local": "2026-12-16 14:48:00",
+      "category": "行情异动",
+      "body": "价格从 $3.8e-07 变动至 $3.7e-07",
+      "source": "",
+      "tickers": [
+        "BTTC"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "80283efb-4be0-4e83-bc27-78aa3a993ebd",
+      "title": "汇丰因会计处理方式变更，对其交通银行持股计提85亿美元减值损失",
+      "url": "https://fiapp.pro/zh/feed/80283efb-4be0-4e83-bc27-78aa3a993ebd",
+      "published_at_utc": "2026-12-16T06:47:37Z",
+      "published_at_local": "2026-12-16 14:47:37",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "ef81a21f-7942-4ddd-9d3e-56b5b7258982",
+      "title": "汇丰因会计准则变更将减记其所持交行股份价值85亿美元",
+      "url": "https://fiapp.pro/zh/feed/ef81a21f-7942-4ddd-9d3e-56b5b7258982",
+      "published_at_utc": "2026-12-16T06:47:37Z",
+      "published_at_local": "2026-12-16 14:47:37",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "c43786da-8294-499e-8967-66c3d78cbae0",
+      "title": "BTW 5 分钟内上涨 3.8%",
+      "url": "https://fiapp.pro/zh/feed/c43786da-8294-499e-8967-66c3d78cbae0",
+      "published_at_utc": "2026-12-16T06:47:00Z",
+      "published_at_local": "2026-12-16 14:47:00",
+      "category": "行情异动",
+      "body": "价格从 $3.5215 变动至 $3.6557",
+      "source": "",
+      "tickers": [
+        "BTW"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "ef20f964-9e1c-4eba-95a8-c7df388fbc89",
+      "title": "分析师：矿工收入指标Puell Multiple降至0.6，比特币或正在形成底部",
+      "url": "https://fiapp.pro/zh/feed/ef20f964-9e1c-4eba-95a8-c7df388fbc89",
+      "published_at_utc": "2026-12-16T06:45:29.508000Z",
+      "published_at_local": "2026-12-16 14:45:29",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "BTC"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "6a862680-bebd-4e7a-9d90-ff97d2198349",
+      "title": "综述：谁将接替巴斯和克林拜尔执掌社民党？",
+      "url": "https://fiapp.pro/zh/feed/6a862680-bebd-4e7a-9d90-ff97d2198349",
+      "published_at_utc": "2026-12-16T06:45:02Z",
+      "published_at_local": "2026-12-16 14:45:02",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "2b2eb84a-f6d2-421d-ab53-3a5e6a4dfea5",
+      "title": "媒体：英伟达首席执行官黄仁勋承认还与其他外国女性有染",
+      "url": "https://fiapp.pro/zh/feed/2b2eb84a-f6d2-421d-ab53-3a5e6a4dfea5",
+      "published_at_utc": "2026-12-16T06:45:01Z",
+      "published_at_local": "2026-12-16 14:45:01",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "NVDA"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "ccc72e30-7a8b-4b47-9642-85a90511360d",
+      "title": "SUN 成交量放大至平均水平的 8.0 倍",
+      "url": "https://fiapp.pro/zh/feed/ccc72e30-7a8b-4b47-9642-85a90511360d",
+      "published_at_utc": "2026-12-16T06:45:00Z",
+      "published_at_local": "2026-12-16 14:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 2,064,744（基准均值 257,187） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "SUN"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "c4108079-f67d-4135-b290-cd2a467d8183",
+      "title": "RUNE 成交量放大至平均水平的 7.5 倍",
+      "url": "https://fiapp.pro/zh/feed/c4108079-f67d-4135-b290-cd2a467d8183",
+      "published_at_utc": "2026-12-16T06:45:00Z",
+      "published_at_local": "2026-12-16 14:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 85,362（基准均值 11,389） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "RUNE"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "9d9cf60f-3a49-4e8d-a485-5c34e2f29e4f",
+      "title": "RSR 成交量放大至平均水平的 8.8 倍",
+      "url": "https://fiapp.pro/zh/feed/9d9cf60f-3a49-4e8d-a485-5c34e2f29e4f",
+      "published_at_utc": "2026-12-16T06:45:00Z",
+      "published_at_local": "2026-12-16 14:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 32,514,710（基准均值 3,701,528） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "RSR"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "506336d1-4a40-471f-abab-90a3c73cada4",
+      "title": "RLUSD 成交量放大至平均水平的 7.5 倍",
+      "url": "https://fiapp.pro/zh/feed/506336d1-4a40-471f-abab-90a3c73cada4",
+      "published_at_utc": "2026-12-16T06:45:00Z",
+      "published_at_local": "2026-12-16 14:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 2,161,685（基准均值 288,057） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "RLUSD"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "16bcc998-21d5-46b8-8d1e-edb38f7bb699",
+      "title": "RAVE 成交量放大至平均水平的 9.5 倍",
+      "url": "https://fiapp.pro/zh/feed/16bcc998-21d5-46b8-8d1e-edb38f7bb699",
+      "published_at_utc": "2026-12-16T06:45:00Z",
+      "published_at_local": "2026-12-16 14:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 3,718,162（基准均值 390,752） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "RAVE"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "9db62b59-9003-428e-8df5-1cd831053a9f",
+      "title": "TNSR 成交量放大至平均水平的 4.8 倍",
+      "url": "https://fiapp.pro/zh/feed/9db62b59-9003-428e-8df5-1cd831053a9f",
+      "published_at_utc": "2026-12-16T06:45:00Z",
+      "published_at_local": "2026-12-16 14:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 1,412,004（基准均值 293,018） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "TNSR"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "0ade644a-44ec-4435-a65e-c6dcf8b3991e",
+      "title": "SUPER 成交量放大至平均水平的 4.7 倍",
+      "url": "https://fiapp.pro/zh/feed/0ade644a-44ec-4435-a65e-c6dcf8b3991e",
+      "published_at_utc": "2026-12-16T06:45:00Z",
+      "published_at_local": "2026-12-16 14:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 154,289（基准均值 33,067） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "SUPER"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "166c429b-dc38-43a9-be91-6c344cc08619",
+      "title": "ZIL 成交量放大至平均水平的 4.2 倍",
+      "url": "https://fiapp.pro/zh/feed/166c429b-dc38-43a9-be91-6c344cc08619",
+      "published_at_utc": "2026-12-16T06:45:00Z",
+      "published_at_local": "2026-12-16 14:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 17,440,778（基准均值 4,137,933） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "ZIL"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "a044c6f7-da54-45a1-b5fe-40a5558de151",
+      "title": "VIRTUAL 成交量放大至平均水平的 4.0 倍",
+      "url": "https://fiapp.pro/zh/feed/a044c6f7-da54-45a1-b5fe-40a5558de151",
+      "published_at_utc": "2026-12-16T06:45:00Z",
+      "published_at_local": "2026-12-16 14:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 160,037（基准均值 39,762） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "VIRTUAL"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "73e16ec5-0725-4090-997f-d8ce447be8df",
+      "title": "XTZ 成交量放大至平均水平的 3.8 倍",
+      "url": "https://fiapp.pro/zh/feed/73e16ec5-0725-4090-997f-d8ce447be8df",
+      "published_at_utc": "2026-12-16T06:45:00Z",
+      "published_at_local": "2026-12-16 14:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 78,855（基准均值 20,681） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "XTZ"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "f25af6ac-a776-43a7-8883-d395a8b34ffd",
+      "title": "KAS 成交量放大至平均水平的 3.7 倍",
+      "url": "https://fiapp.pro/zh/feed/f25af6ac-a776-43a7-8883-d395a8b34ffd",
+      "published_at_utc": "2026-12-16T06:45:00Z",
+      "published_at_local": "2026-12-16 14:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 7,514,244（基准均值 2,008,880） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "KAS"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "485207ea-33a9-4b87-a52a-3a7a366d789e",
+      "title": "PENGU 成交量放大至平均水平的 3.2 倍",
+      "url": "https://fiapp.pro/zh/feed/485207ea-33a9-4b87-a52a-3a7a366d789e",
+      "published_at_utc": "2026-12-16T06:45:00Z",
+      "published_at_local": "2026-12-16 14:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 21,169,447（基准均值 6,568,717） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "PENGU"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "4376e749-5458-4066-bd5d-e40b39bfec55",
+      "title": "YGG 成交量放大至平均水平的 3.2 倍",
+      "url": "https://fiapp.pro/zh/feed/4376e749-5458-4066-bd5d-e40b39bfec55",
+      "published_at_utc": "2026-12-16T06:45:00Z",
+      "published_at_local": "2026-12-16 14:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 421,252（基准均值 133,326） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "YGG"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "8ee715e3-3c89-4ca7-9fde-fd3adab4ece1",
+      "title": "KMNO 成交量放大至平均水平的 3.1 倍",
+      "url": "https://fiapp.pro/zh/feed/8ee715e3-3c89-4ca7-9fde-fd3adab4ece1",
+      "published_at_utc": "2026-12-16T06:45:00Z",
+      "published_at_local": "2026-12-16 14:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 354,150（基准均值 112,878） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "KMNO"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "8068f8bc-24c3-41c7-8489-7c090b6fdaa4",
+      "title": "ORDI 成交量放大至平均水平的 3.1 倍",
+      "url": "https://fiapp.pro/zh/feed/8068f8bc-24c3-41c7-8489-7c090b6fdaa4",
+      "published_at_utc": "2026-12-16T06:45:00Z",
+      "published_at_local": "2026-12-16 14:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 10,975（基准均值 3,516） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "ORDI"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "17ae3dd8-4875-495b-85ab-3611c5702cc8",
+      "title": "IO 成交量放大至平均水平的 3.1 倍",
+      "url": "https://fiapp.pro/zh/feed/17ae3dd8-4875-495b-85ab-3611c5702cc8",
+      "published_at_utc": "2026-12-16T06:45:00Z",
+      "published_at_local": "2026-12-16 14:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 145,082（基准均值 47,189） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "IO"
+      ],
+      "raw_kind": "volume_surge"
+    }
+  ],
+  "latest_fallback": [],
+  "notes": []
+}
