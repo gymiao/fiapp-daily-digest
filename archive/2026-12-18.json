@@ -1,0 +1,446 @@
+{
+  "target_date": "2026-12-18",
+  "timezone": "Asia/Shanghai",
+  "fetched_at": "2026-12-19T13:53:04.101415+08:00",
+  "source_url": "https://fiapp.pro/zh",
+  "method": "api",
+  "total_scanned": 200,
+  "matched_count": 32,
+  "items": [
+    {
+      "id": "c945c22f-b5f2-4dce-beca-3415e0bf841f",
+      "title": "GNS 5 分钟内下跌 2.8%",
+      "url": "https://fiapp.pro/zh/feed/c945c22f-b5f2-4dce-beca-3415e0bf841f",
+      "published_at_utc": "2026-12-18T05:52:00Z",
+      "published_at_local": "2026-12-18 13:52:00",
+      "category": "行情异动",
+      "body": "价格从 $0.177 变动至 $0.172",
+      "source": "",
+      "tickers": [
+        "GNS"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "41512e4f-7b04-4a5e-b93b-8e93694ba400",
+      "title": "MOVR 5 分钟内下跌 3.4%",
+      "url": "https://fiapp.pro/zh/feed/41512e4f-7b04-4a5e-b93b-8e93694ba400",
+      "published_at_utc": "2026-12-18T05:51:00Z",
+      "published_at_local": "2026-12-18 13:51:00",
+      "category": "行情异动",
+      "body": "价格从 $0.237 变动至 $0.229",
+      "source": "",
+      "tickers": [
+        "MOVR"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "a7900982-3768-4c83-a969-afb53011b811",
+      "title": "BAN 5 分钟内上涨 2.8%",
+      "url": "https://fiapp.pro/zh/feed/a7900982-3768-4c83-a969-afb53011b811",
+      "published_at_utc": "2026-12-18T05:51:00Z",
+      "published_at_local": "2026-12-18 13:51:00",
+      "category": "行情异动",
+      "body": "价格从 $0.04882 变动至 $0.05018",
+      "source": "",
+      "tickers": [
+        "BAN"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "ec14e108-675d-4b14-a820-d8901af00c3e",
+      "title": "O 5 分钟内下跌 2.5%",
+      "url": "https://fiapp.pro/zh/feed/ec14e108-675d-4b14-a820-d8901af00c3e",
+      "published_at_utc": "2026-12-18T05:51:00Z",
+      "published_at_local": "2026-12-18 13:51:00",
+      "category": "行情异动",
+      "body": "价格从 $0.9451 变动至 $0.9214",
+      "source": "",
+      "tickers": [
+        "O"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "c6ffbd7e-5002-48ba-871c-2dc4865ce1ea",
+      "title": "TAKE 5 分钟内上涨 5.7%",
+      "url": "https://fiapp.pro/zh/feed/c6ffbd7e-5002-48ba-871c-2dc4865ce1ea",
+      "published_at_utc": "2026-12-18T05:49:00Z",
+      "published_at_local": "2026-12-18 13:49:00",
+      "category": "行情异动",
+      "body": "价格从 $0.05602 变动至 $0.05919",
+      "source": "",
+      "tickers": [
+        "TAKE"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "b5515f98-5faa-413f-bbd3-f253b2137090",
+      "title": "BLESS 5 分钟内下跌 2.8%",
+      "url": "https://fiapp.pro/zh/feed/b5515f98-5faa-413f-bbd3-f253b2137090",
+      "published_at_utc": "2026-12-18T05:49:00Z",
+      "published_at_local": "2026-12-18 13:49:00",
+      "category": "行情异动",
+      "body": "价格从 $0.011371 变动至 $0.011048",
+      "source": "",
+      "tickers": [
+        "BLESS"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "eee9d3ac-25d0-4448-830a-bcc93a70491d",
+      "title": "早间竞价：87%的利润率还不足以让圣诞老人开心",
+      "url": "https://fiapp.pro/zh/feed/eee9d3ac-25d0-4448-830a-bcc93a70491d",
+      "published_at_utc": "2026-12-18T05:48:54Z",
+      "published_at_local": "2026-12-18 13:48:54",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "1ffa124a-969a-4f99-9228-0ce966203424",
+      "title": "遭罢免的菲律宾副总统杜特尔特表示，她接受对自己的定罪，并未游说争取选票",
+      "url": "https://fiapp.pro/zh/feed/1ffa124a-969a-4f99-9228-0ce966203424",
+      "published_at_utc": "2026-12-18T05:48:37Z",
+      "published_at_local": "2026-12-18 13:48:37",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "33e13a5b-5086-450d-a641-45e582009571",
+      "title": "摩根大通和美国银行将协助为日本支持的美国芯片项目提供210亿美元融资",
+      "url": "https://fiapp.pro/zh/feed/33e13a5b-5086-450d-a641-45e582009571",
+      "published_at_utc": "2026-12-18T05:48:22Z",
+      "published_at_local": "2026-12-18 13:48:22",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "a7a58b59-75f8-400b-8333-0c2da60e9222",
+      "title": "Arista Networks：大股东安德烈亚斯·贝希托尔斯海姆出售价值5740万美元的股票",
+      "url": "https://fiapp.pro/zh/feed/a7a58b59-75f8-400b-8333-0c2da60e9222",
+      "published_at_utc": "2026-12-18T05:48:15Z",
+      "published_at_local": "2026-12-18 13:48:15",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "ANET"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "a8975017-146e-45d7-9c8f-a8eb37cb8ce3",
+      "title": "“对最高财富阶层征税既必要又公正”",
+      "url": "https://fiapp.pro/zh/feed/a8975017-146e-45d7-9c8f-a8eb37cb8ce3",
+      "published_at_utc": "2026-12-18T05:47:45Z",
+      "published_at_local": "2026-12-18 13:47:45",
+      "category": "新闻",
+      "body": "前财政部长埃里克·隆巴尔和包括奥利维耶·布朗夏尔、让·皮萨尼-费里在内的四位经济学家，提议对超过500万欧元的财富征收每年0.5%的财富税。",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "4ab27f12-5164-45cf-94ef-35bbf64b17e7",
+      "title": "Arista Networks Inc持股10%大股东出售价值约5,740万美元股票",
+      "url": "https://fiapp.pro/zh/feed/4ab27f12-5164-45cf-94ef-35bbf64b17e7",
+      "published_at_utc": "2026-12-18T05:47:15Z",
+      "published_at_local": "2026-12-18 13:47:15",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "ANET"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "1f17c6fe-aade-4ea9-a105-f0a56e2f684b",
+      "title": "安德烈亚斯·贝希托尔斯海姆出售价值5740万美元的 Arista Networks 股票",
+      "url": "https://fiapp.pro/zh/feed/1f17c6fe-aade-4ea9-a105-f0a56e2f684b",
+      "published_at_utc": "2026-12-18T05:46:40Z",
+      "published_at_local": "2026-12-18 13:46:40",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "ANET"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "dead07a3-b615-4c73-9159-0fa3ef370b11",
+      "title": "安德烈亚斯·贝希托尔斯海姆出售价值5740万美元的 Arista Networks 股票",
+      "url": "https://fiapp.pro/zh/feed/dead07a3-b615-4c73-9159-0fa3ef370b11",
+      "published_at_utc": "2026-12-18T05:46:00Z",
+      "published_at_local": "2026-12-18 13:46:00",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "ANET"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "4415ef1b-ce6c-4e57-9ad0-98b4ee8895f3",
+      "title": "成交量变化率排行榜（14时段）～Farmar F、NAREL集团等上榜",
+      "url": "https://fiapp.pro/zh/feed/4415ef1b-ce6c-4e57-9ad0-98b4ee8895f3",
+      "published_at_utc": "2026-12-18T05:45:20Z",
+      "published_at_local": "2026-12-18 13:45:20",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "7d4a7946-3f74-4efd-b227-f4b96982d68e",
+      "title": "建设技研——大幅续涨，预期随着出售股份回流市场，今后供需状况将改善",
+      "url": "https://fiapp.pro/zh/feed/7d4a7946-3f74-4efd-b227-f4b96982d68e",
+      "published_at_utc": "2026-12-18T05:45:19Z",
+      "published_at_local": "2026-12-18 13:45:19",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "fb40ae30-a245-45bc-8a73-1940935098c9",
+      "title": "WDH/综述 2/以色列：与德国达成数十亿欧元军火交易",
+      "url": "https://fiapp.pro/zh/feed/fb40ae30-a245-45bc-8a73-1940935098c9",
+      "published_at_utc": "2026-12-18T05:45:01Z",
+      "published_at_local": "2026-12-18 13:45:01",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "5f06420f-7ccb-42b6-9dcb-cd6dbe45257e",
+      "title": "EQS临时公告：VAT为进一步增长铺路——扩充管理层并投资2亿瑞士法郎（德语）",
+      "url": "https://fiapp.pro/zh/feed/5f06420f-7ccb-42b6-9dcb-cd6dbe45257e",
+      "published_at_utc": "2026-12-18T05:45:01Z",
+      "published_at_local": "2026-12-18 13:45:01",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "6022968f-6337-46e9-b877-07eb54e71407",
+      "title": "USDE 成交量放大至平均水平的 6.6 倍",
+      "url": "https://fiapp.pro/zh/feed/6022968f-6337-46e9-b877-07eb54e71407",
+      "published_at_utc": "2026-12-18T05:45:00Z",
+      "published_at_local": "2026-12-18 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 150,626（基准均值 22,774） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "USDE"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "2901aca5-52b9-4137-a07d-f92ec059e659",
+      "title": "ACU 成交量放大至平均水平的 14.3 倍",
+      "url": "https://fiapp.pro/zh/feed/2901aca5-52b9-4137-a07d-f92ec059e659",
+      "published_at_utc": "2026-12-18T05:45:00Z",
+      "published_at_local": "2026-12-18 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 614,138（基准均值 43,002） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "ACU"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "aafe6839-2a02-47f4-af3f-9ba837d0239a",
+      "title": "GENIUS 成交量放大至平均水平的 4.5 倍",
+      "url": "https://fiapp.pro/zh/feed/aafe6839-2a02-47f4-af3f-9ba837d0239a",
+      "published_at_utc": "2026-12-18T05:45:00Z",
+      "published_at_local": "2026-12-18 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 79,984（基准均值 17,719） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "GENIUS"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "fad6e4a9-7ea6-40b6-906b-f5e95762e2b1",
+      "title": "RONIN 成交量放大至平均水平的 4.5 倍",
+      "url": "https://fiapp.pro/zh/feed/fad6e4a9-7ea6-40b6-906b-f5e95762e2b1",
+      "published_at_utc": "2026-12-18T05:45:00Z",
+      "published_at_local": "2026-12-18 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 83,430（基准均值 18,696） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "RONIN"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "01e939f4-0db7-45ef-8d54-e0d09093251a",
+      "title": "COW 成交量放大至平均水平的 4.3 倍",
+      "url": "https://fiapp.pro/zh/feed/01e939f4-0db7-45ef-8d54-e0d09093251a",
+      "published_at_utc": "2026-12-18T05:45:00Z",
+      "published_at_local": "2026-12-18 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 68,408（基准均值 15,818） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "COW"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "43cacd35-00cd-4efa-996b-de06fe73fba4",
+      "title": "SONIC 成交量放大至平均水平的 4.2 倍",
+      "url": "https://fiapp.pro/zh/feed/43cacd35-00cd-4efa-996b-de06fe73fba4",
+      "published_at_utc": "2026-12-18T05:45:00Z",
+      "published_at_local": "2026-12-18 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 1,934,296（基准均值 459,445） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "SONIC"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "b2d3eb71-ce5b-470f-b8bd-ff772d564fc0",
+      "title": "GLMR 成交量放大至平均水平的 4.0 倍",
+      "url": "https://fiapp.pro/zh/feed/b2d3eb71-ce5b-470f-b8bd-ff772d564fc0",
+      "published_at_utc": "2026-12-18T05:45:00Z",
+      "published_at_local": "2026-12-18 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 3,249,792（基准均值 820,569） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "GLMR"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "0368166b-ccdf-4de4-abe0-0dfa1022cfb0",
+      "title": "MINA 成交量放大至平均水平的 3.8 倍",
+      "url": "https://fiapp.pro/zh/feed/0368166b-ccdf-4de4-abe0-0dfa1022cfb0",
+      "published_at_utc": "2026-12-18T05:45:00Z",
+      "published_at_local": "2026-12-18 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 398,884（基准均值 104,157） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "MINA"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "086a6fa6-9597-41bc-bdbd-e7949ffae668",
+      "title": "BSV 成交量放大至平均水平的 3.5 倍",
+      "url": "https://fiapp.pro/zh/feed/086a6fa6-9597-41bc-bdbd-e7949ffae668",
+      "published_at_utc": "2026-12-18T05:45:00Z",
+      "published_at_local": "2026-12-18 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 3,411（基准均值 978） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "BSV"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "beba8fd1-38a8-4fef-86ba-bcd0306917c0",
+      "title": "WLD 成交量放大至平均水平的 3.3 倍",
+      "url": "https://fiapp.pro/zh/feed/beba8fd1-38a8-4fef-86ba-bcd0306917c0",
+      "published_at_utc": "2026-12-18T05:45:00Z",
+      "published_at_local": "2026-12-18 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 1,157,908（基准均值 352,123） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "WLD"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "17d063ad-7699-48aa-80a0-b09b7fdccf22",
+      "title": "XNO 成交量放大至平均水平的 3.1 倍",
+      "url": "https://fiapp.pro/zh/feed/17d063ad-7699-48aa-80a0-b09b7fdccf22",
+      "published_at_utc": "2026-12-18T05:45:00Z",
+      "published_at_local": "2026-12-18 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 11,969（基准均值 3,825） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "XNO"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "f9c7e581-65b3-478f-92ec-b8392428d2b6",
+      "title": "法国零售巨头家乐福使用Circle的USDC进行首次跨境金融转账",
+      "url": "https://fiapp.pro/zh/feed/f9c7e581-65b3-478f-92ec-b8392428d2b6",
+      "published_at_utc": "2026-12-18T05:44:19.906000Z",
+      "published_at_local": "2026-12-18 13:44:19",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "USDC",
+        "CRCL"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "c3f20b5e-c443-4bbd-a7ad-7f9dbcdeb6c3",
+      "title": "BLESS 5 分钟内上涨 3.1%",
+      "url": "https://fiapp.pro/zh/feed/c3f20b5e-c443-4bbd-a7ad-7f9dbcdeb6c3",
+      "published_at_utc": "2026-12-18T05:44:00Z",
+      "published_at_local": "2026-12-18 13:44:00",
+      "category": "行情异动",
+      "body": "价格从 $0.01103 变动至 $0.011371",
+      "source": "",
+      "tickers": [
+        "BLESS"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "c8c941a3-2184-495f-b92f-bbc813a29af1",
+      "title": "O 5 分钟内下跌 2.6%",
+      "url": "https://fiapp.pro/zh/feed/c8c941a3-2184-495f-b92f-bbc813a29af1",
+      "published_at_utc": "2026-12-18T05:44:00Z",
+      "published_at_local": "2026-12-18 13:44:00",
+      "category": "行情异动",
+      "body": "价格从 $0.9517 变动至 $0.9273",
+      "source": "",
+      "tickers": [
+        "O"
+      ],
+      "raw_kind": "short_move"
+    }
+  ],
+  "latest_fallback": [],
+  "notes": []
+}
