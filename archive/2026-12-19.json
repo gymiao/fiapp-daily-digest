@@ -1,0 +1,452 @@
+{
+  "target_date": "2026-12-19",
+  "timezone": "Asia/Shanghai",
+  "fetched_at": "2026-12-20T13:50:24.026074+08:00",
+  "source_url": "https://fiapp.pro/zh",
+  "method": "api",
+  "total_scanned": 200,
+  "matched_count": 32,
+  "items": [
+    {
+      "id": "9bd6a484-b330-4e07-8447-c1b86fbb7126",
+      "title": "BTTC 5 分钟内上涨 2.7%",
+      "url": "https://fiapp.pro/zh/feed/9bd6a484-b330-4e07-8447-c1b86fbb7126",
+      "published_at_utc": "2026-12-19T05:48:00Z",
+      "published_at_local": "2026-12-19 13:48:00",
+      "category": "行情异动",
+      "body": "价格从 $3.7e-07 变动至 $3.8e-07",
+      "source": "",
+      "tickers": [
+        "BTTC"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "5f4b6ee0-0b3b-48ea-8457-bc5ed8a8289e",
+      "title": "MOVR 5 分钟内上涨 2.7%",
+      "url": "https://fiapp.pro/zh/feed/5f4b6ee0-0b3b-48ea-8457-bc5ed8a8289e",
+      "published_at_utc": "2026-12-19T05:48:00Z",
+      "published_at_local": "2026-12-19 13:48:00",
+      "category": "行情异动",
+      "body": "价格从 $0.186 变动至 $0.191",
+      "source": "",
+      "tickers": [
+        "MOVR"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "39ecdeec-0b44-4bfe-a784-035c310534e4",
+      "title": "eBay：首席技术官出售价值242,900美元的股票",
+      "url": "https://fiapp.pro/zh/feed/39ecdeec-0b44-4bfe-a784-035c310534e4",
+      "published_at_utc": "2026-12-19T05:47:19Z",
+      "published_at_local": "2026-12-19 13:47:19",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "EBAY"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "4aeed958-0e4a-44c3-94be-27e356f9bce0",
+      "title": "eBay首席技术官出售价值$242,900的公司股票",
+      "url": "https://fiapp.pro/zh/feed/4aeed958-0e4a-44c3-94be-27e356f9bce0",
+      "published_at_utc": "2026-12-19T05:46:57Z",
+      "published_at_local": "2026-12-19 13:46:57",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "EBAY"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "fb186620-a70c-46c0-b3af-7bf1ef303ac5",
+      "title": "eBay首席技术官出售了价值24.29万美元的公司股票",
+      "url": "https://fiapp.pro/zh/feed/fb186620-a70c-46c0-b3af-7bf1ef303ac5",
+      "published_at_utc": "2026-12-19T05:46:30Z",
+      "published_at_local": "2026-12-19 13:46:30",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "EBAY"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "be266a0f-c038-4d63-9873-083c5d2f3f04",
+      "title": "INIT 5 分钟内上涨 3.5%",
+      "url": "https://fiapp.pro/zh/feed/be266a0f-c038-4d63-9873-083c5d2f3f04",
+      "published_at_utc": "2026-12-19T05:46:00Z",
+      "published_at_local": "2026-12-19 13:46:00",
+      "category": "行情异动",
+      "body": "价格从 $0.317 变动至 $0.32812",
+      "source": "",
+      "tickers": [
+        "INIT"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "d96eca71-897f-4c3a-8706-a608f1f9879b",
+      "title": "LDO 成交量放大至平均水平的 12.1 倍",
+      "url": "https://fiapp.pro/zh/feed/d96eca71-897f-4c3a-8706-a608f1f9879b",
+      "published_at_utc": "2026-12-19T05:45:00Z",
+      "published_at_local": "2026-12-19 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 550,937（基准均值 45,461） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "LDO"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "269522c2-109c-4e73-8879-01e535b9fe61",
+      "title": "ENJ 成交量放大至平均水平的 7.7 倍",
+      "url": "https://fiapp.pro/zh/feed/269522c2-109c-4e73-8879-01e535b9fe61",
+      "published_at_utc": "2026-12-19T05:45:00Z",
+      "published_at_local": "2026-12-19 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 789,779（基准均值 102,571） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "ENJ"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "1d3c98a5-137d-4091-918e-44b549f5d1f4",
+      "title": "AVA 成交量放大至平均水平的 13.9 倍",
+      "url": "https://fiapp.pro/zh/feed/1d3c98a5-137d-4091-918e-44b549f5d1f4",
+      "published_at_utc": "2026-12-19T05:45:00Z",
+      "published_at_local": "2026-12-19 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 895,954（基准均值 64,489） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "AVA"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "ebace26b-04bb-49e3-89fc-2fd52dce33d3",
+      "title": "AR 成交量放大至平均水平的 4.8 倍",
+      "url": "https://fiapp.pro/zh/feed/ebace26b-04bb-49e3-89fc-2fd52dce33d3",
+      "published_at_utc": "2026-12-19T05:45:00Z",
+      "published_at_local": "2026-12-19 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 39,348（基准均值 8,181） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "AR"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "c6f5f0a7-654a-422c-9361-3cf1802fa280",
+      "title": "BIO 成交量放大至平均水平的 4.6 倍",
+      "url": "https://fiapp.pro/zh/feed/c6f5f0a7-654a-422c-9361-3cf1802fa280",
+      "published_at_utc": "2026-12-19T05:45:00Z",
+      "published_at_local": "2026-12-19 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 1,639,004（基准均值 353,423） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "BIO"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "282ce4f9-7b4b-4338-a428-af3efe5afb05",
+      "title": "W 成交量放大至平均水平的 4.5 倍",
+      "url": "https://fiapp.pro/zh/feed/282ce4f9-7b4b-4338-a428-af3efe5afb05",
+      "published_at_utc": "2026-12-19T05:45:00Z",
+      "published_at_local": "2026-12-19 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 3,441,272（基准均值 767,496） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "W"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "a2e05cb4-eeab-49e0-9c2d-7b6babed7cd8",
+      "title": "HMSTR 成交量放大至平均水平的 4.2 倍",
+      "url": "https://fiapp.pro/zh/feed/a2e05cb4-eeab-49e0-9c2d-7b6babed7cd8",
+      "published_at_utc": "2026-12-19T05:45:00Z",
+      "published_at_local": "2026-12-19 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 211,141,730（基准均值 49,807,366） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "HMSTR"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "148c3140-fbdf-4074-89b9-47a0de083eb9",
+      "title": "SOON 成交量放大至平均水平的 3.8 倍",
+      "url": "https://fiapp.pro/zh/feed/148c3140-fbdf-4074-89b9-47a0de083eb9",
+      "published_at_utc": "2026-12-19T05:45:00Z",
+      "published_at_local": "2026-12-19 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 456,218（基准均值 119,653） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "SOON"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "c7971156-f793-440c-8ea1-36caeb68ba18",
+      "title": "GRAM 成交量放大至平均水平的 3.5 倍",
+      "url": "https://fiapp.pro/zh/feed/c7971156-f793-440c-8ea1-36caeb68ba18",
+      "published_at_utc": "2026-12-19T05:45:00Z",
+      "published_at_local": "2026-12-19 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 205,671（基准均值 59,560） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "GRAM"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "94535a91-bd55-4424-8958-55fb1fb121cf",
+      "title": "GRIFFAIN 成交量放大至平均水平的 3.4 倍",
+      "url": "https://fiapp.pro/zh/feed/94535a91-bd55-4424-8958-55fb1fb121cf",
+      "published_at_utc": "2026-12-19T05:45:00Z",
+      "published_at_local": "2026-12-19 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 2,214,560（基准均值 660,483） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "GRIFFAIN"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "e1136eb9-2473-46cd-987b-acdc02e4b4cb",
+      "title": "1000FLOKI 成交量放大至平均水平的 3.2 倍",
+      "url": "https://fiapp.pro/zh/feed/e1136eb9-2473-46cd-987b-acdc02e4b4cb",
+      "published_at_utc": "2026-12-19T05:45:00Z",
+      "published_at_local": "2026-12-19 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 7,931,666（基准均值 2,502,338） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "1000FLOKI"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "4b6742c9-7cfa-4166-929d-0a00aa0561ad",
+      "title": "FLOKI 成交量放大至平均水平的 3.2 倍",
+      "url": "https://fiapp.pro/zh/feed/4b6742c9-7cfa-4166-929d-0a00aa0561ad",
+      "published_at_utc": "2026-12-19T05:45:00Z",
+      "published_at_local": "2026-12-19 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 1,027,630,372（基准均值 325,908,295） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "FLOKI"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "bf989d97-270d-468d-97a5-3a007236b997",
+      "title": "MINA 成交量放大至平均水平的 3.1 倍",
+      "url": "https://fiapp.pro/zh/feed/bf989d97-270d-468d-97a5-3a007236b997",
+      "published_at_utc": "2026-12-19T05:45:00Z",
+      "published_at_local": "2026-12-19 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 368,252（基准均值 120,229） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "MINA"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "a9a8d31e-9324-42a5-ac0a-ed46d74a8f7e",
+      "title": "OG 成交量放大至平均水平的 3.1 倍",
+      "url": "https://fiapp.pro/zh/feed/a9a8d31e-9324-42a5-ac0a-ed46d74a8f7e",
+      "published_at_utc": "2026-12-19T05:45:00Z",
+      "published_at_local": "2026-12-19 13:45:00",
+      "category": "行情异动",
+      "body": "窗口成交量 6,024（基准均值 1,971） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "OG"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "4b702b0f-9879-4f66-bd29-d87a29c32112",
+      "title": "Bitdeer一周内挖出并售出257枚BTC",
+      "url": "https://fiapp.pro/zh/feed/4b702b0f-9879-4f66-bd29-d87a29c32112",
+      "published_at_utc": "2026-12-19T05:44:33.486000Z",
+      "published_at_local": "2026-12-19 13:44:33",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "BTC",
+        "BTDR"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "277a3c1c-684e-43b6-8f88-9ffaa56327a6",
+      "title": "MOVR 5 分钟内下跌 3.1%",
+      "url": "https://fiapp.pro/zh/feed/277a3c1c-684e-43b6-8f88-9ffaa56327a6",
+      "published_at_utc": "2026-12-19T05:43:00Z",
+      "published_at_local": "2026-12-19 13:43:00",
+      "category": "行情异动",
+      "body": "价格从 $0.192 变动至 $0.186",
+      "source": "",
+      "tickers": [
+        "MOVR"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "248b2047-d57d-41d9-833a-9426936fcf84",
+      "title": "BTTC 5 分钟内下跌 2.6%",
+      "url": "https://fiapp.pro/zh/feed/248b2047-d57d-41d9-833a-9426936fcf84",
+      "published_at_utc": "2026-12-19T05:43:00Z",
+      "published_at_local": "2026-12-19 13:43:00",
+      "category": "行情异动",
+      "body": "价格从 $3.8e-07 变动至 $3.7e-07",
+      "source": "",
+      "tickers": [
+        "BTTC"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "6b5a461e-b91c-4dd6-bd30-3499ddc0d7b6",
+      "title": "AVA 5 分钟内上涨 3.2%",
+      "url": "https://fiapp.pro/zh/feed/6b5a461e-b91c-4dd6-bd30-3499ddc0d7b6",
+      "published_at_utc": "2026-12-19T05:33:00Z",
+      "published_at_local": "2026-12-19 13:33:00",
+      "category": "行情异动",
+      "body": "价格从 $0.1867 变动至 $0.1927",
+      "source": "",
+      "tickers": [
+        "AVA"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "39eca727-f675-4447-ad3b-802ca0025890",
+      "title": "eBay人力资源主管Cornelius Boone出售价值553,583美元的股票",
+      "url": "https://fiapp.pro/zh/feed/39eca727-f675-4447-ad3b-802ca0025890",
+      "published_at_utc": "2026-12-19T05:32:51Z",
+      "published_at_local": "2026-12-19 13:32:51",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "EBAY"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "245443d7-a72a-42b7-bf10-a1b90e5210d3",
+      "title": "Topline Capital斥资116万美元购入Zevia PBC股票",
+      "url": "https://fiapp.pro/zh/feed/245443d7-a72a-42b7-bf10-a1b90e5210d3",
+      "published_at_utc": "2026-12-19T05:32:11Z",
+      "published_at_local": "2026-12-19 13:32:11",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "0300637f-e0e2-4e15-b275-d6884dc5be77",
+      "title": "eBay高管Cornelius Boone出售价值$553,583的公司股票",
+      "url": "https://fiapp.pro/zh/feed/0300637f-e0e2-4e15-b275-d6884dc5be77",
+      "published_at_utc": "2026-12-19T05:31:58Z",
+      "published_at_local": "2026-12-19 13:31:58",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "EBAY"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "2f479339-00f9-4c16-acc3-2ca0f332f12e",
+      "title": "Topline Capital斥资约115.6万美元增持Zevia Pbc股票",
+      "url": "https://fiapp.pro/zh/feed/2f479339-00f9-4c16-acc3-2ca0f332f12e",
+      "published_at_utc": "2026-12-19T05:31:57Z",
+      "published_at_local": "2026-12-19 13:31:57",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "246ab98b-490a-4643-9804-303b8a330454",
+      "title": "Topline Capital购入Zevia PBC股票，价值约116万美元",
+      "url": "https://fiapp.pro/zh/feed/246ab98b-490a-4643-9804-303b8a330454",
+      "published_at_utc": "2026-12-19T05:31:32Z",
+      "published_at_local": "2026-12-19 13:31:32",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "9075c991-9248-4f5f-9e86-8d2f070c83af",
+      "title": "eBay首席人力资源官科尼利厄斯·布恩出售了价值约553,583美元的公司股票",
+      "url": "https://fiapp.pro/zh/feed/9075c991-9248-4f5f-9e86-8d2f070c83af",
+      "published_at_utc": "2026-12-19T05:31:29Z",
+      "published_at_local": "2026-12-19 13:31:29",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "EBAY"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "23d936c4-262f-41d5-ae51-2016f1141ea0",
+      "title": "埃马纽埃尔·马克龙的财产：自第二个总统任期开始以来，马克龙总统已获得近97.5万欧元收入",
+      "url": "https://fiapp.pro/zh/feed/23d936c4-262f-41d5-ae51-2016f1141ea0",
+      "published_at_utc": "2026-12-19T05:30:22Z",
+      "published_at_local": "2026-12-19 13:30:22",
+      "category": "新闻",
+      "body": "根据其财产状况申报，国家元首还持有两份人寿保险合同，目前退保价值约为47万欧元。他还通过一家房地产民事公司持有一栋面积为420平方米的房屋。",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "f1388f73-f081-4611-a729-25efe6b2c730",
+      "title": "欧元周度展望：或走弱，市场消化日欧政策决定并关注利差",
+      "url": "https://fiapp.pro/zh/feed/f1388f73-f081-4611-a729-25efe6b2c730",
+      "published_at_utc": "2026-12-19T05:30:04Z",
+      "published_at_local": "2026-12-19 13:30:04",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    }
+  ],
+  "latest_fallback": [],
+  "notes": []
+}
