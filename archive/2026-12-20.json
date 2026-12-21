@@ -1,0 +1,447 @@
+{
+  "target_date": "2026-12-20",
+  "timezone": "Asia/Shanghai",
+  "fetched_at": "2026-12-21T14:45:00.056950+08:00",
+  "source_url": "https://fiapp.pro/zh",
+  "method": "api",
+  "total_scanned": 200,
+  "matched_count": 32,
+  "items": [
+    {
+      "id": "d0917e0a-25fa-4179-9ebd-b58e514313a7",
+      "title": "STBL 5 分钟内下跌 2.6%",
+      "url": "https://fiapp.pro/zh/feed/d0917e0a-25fa-4179-9ebd-b58e514313a7",
+      "published_at_utc": "2026-12-20T06:43:00Z",
+      "published_at_local": "2026-12-20 14:43:00",
+      "category": "行情异动",
+      "body": "价格从 $0.01461 变动至 $0.01423",
+      "source": "",
+      "tickers": [
+        "STBL"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "a098c746-c56a-4360-86fb-8766351de0fa",
+      "title": "BTW 5 分钟内下跌 2.5%",
+      "url": "https://fiapp.pro/zh/feed/a098c746-c56a-4360-86fb-8766351de0fa",
+      "published_at_utc": "2026-12-20T06:40:00Z",
+      "published_at_local": "2026-12-20 14:40:00",
+      "category": "行情异动",
+      "body": "价格从 $2.9002 变动至 $2.8274",
+      "source": "",
+      "tickers": [
+        "BTW"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "9ba91ffd-738b-4e0a-b20e-1bb9334ce2a8",
+      "title": "IBM股票在一个月内上涨约21%。以下是我现在对此的看法。",
+      "url": "https://fiapp.pro/zh/feed/9ba91ffd-738b-4e0a-b20e-1bb9334ce2a8",
+      "published_at_utc": "2026-12-20T06:38:02Z",
+      "published_at_local": "2026-12-20 14:38:02",
+      "category": "快讯",
+      "body": "IBM股票在一个月内上涨约21%，主要是在与量子加密新闻和长期量子预测相关的两天交易日内。作者认为这一涨幅超过了IBM在2026年放缓的收益和自由现金流增长。预计到2030年，量子业务的账面价值将接近50亿美元，但这不是收入，相较于IBM在2025年675亿美元的收入来说，这个数字既小又遥远。股票交易价格接近22倍收益，比一个月前的约19倍收益有所上涨，作者建议暂时观望，等待IBM在一月份发布的2027年展望。",
+      "source": "",
+      "tickers": [
+        "IBM"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "0a0d7615-f637-46e2-b30e-c44e7873f9ac",
+      "title": "RESOLV 5 分钟内下跌 3.0%",
+      "url": "https://fiapp.pro/zh/feed/0a0d7615-f637-46e2-b30e-c44e7873f9ac",
+      "published_at_utc": "2026-12-20T06:37:00Z",
+      "published_at_local": "2026-12-20 14:37:00",
+      "category": "行情异动",
+      "body": "价格从 $0.01327 变动至 $0.01287",
+      "source": "",
+      "tickers": [
+        "RESOLV"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "c605b703-a5f6-415a-9b35-19cf2f29a1d6",
+      "title": "参议院确认特朗普提名的消费者金融保护局人选约翰逊及其他提名人",
+      "url": "https://fiapp.pro/zh/feed/c605b703-a5f6-415a-9b35-19cf2f29a1d6",
+      "published_at_utc": "2026-12-20T06:36:20Z",
+      "published_at_local": "2026-12-20 14:36:20",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "fcf44771-ec56-462c-abab-8d64abb24f8a",
+      "title": "EDGE 5 分钟内上涨 2.8%",
+      "url": "https://fiapp.pro/zh/feed/fcf44771-ec56-462c-abab-8d64abb24f8a",
+      "published_at_utc": "2026-12-20T06:33:00Z",
+      "published_at_local": "2026-12-20 14:33:00",
+      "category": "行情异动",
+      "body": "价格从 $0.2059 变动至 $0.2117",
+      "source": "",
+      "tickers": [
+        "EDGE"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "29e17782-b4ea-4685-a263-e4cc8a519dc5",
+      "title": "STRK 5 分钟内上涨 2.8%",
+      "url": "https://fiapp.pro/zh/feed/29e17782-b4ea-4685-a263-e4cc8a519dc5",
+      "published_at_utc": "2026-12-20T06:33:00Z",
+      "published_at_local": "2026-12-20 14:33:00",
+      "category": "行情异动",
+      "body": "价格从 $0.04856 变动至 $0.0499",
+      "source": "",
+      "tickers": [
+        "STRK"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "47aa655b-3e0f-458f-8eab-8ec8407308e3",
+      "title": "德克萨斯太平洋土地公司：董事彼得·道尔通过股息再投资购入股票",
+      "url": "https://fiapp.pro/zh/feed/47aa655b-3e0f-458f-8eab-8ec8407308e3",
+      "published_at_utc": "2026-12-20T06:32:18Z",
+      "published_at_local": "2026-12-20 14:32:18",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "TPL"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "ea79f1e7-d631-44d6-8499-dc03173dd24b",
+      "title": "Zumiez：财务总监出售了价值81,002美元的股票",
+      "url": "https://fiapp.pro/zh/feed/ea79f1e7-d631-44d6-8499-dc03173dd24b",
+      "published_at_utc": "2026-12-20T06:32:17Z",
+      "published_at_local": "2026-12-20 14:32:17",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "24668f0a-8424-45fb-8d73-b3cd07fc8d3b",
+      "title": "Texas Pacific Land Corp董事以$1,822增持普通股",
+      "url": "https://fiapp.pro/zh/feed/24668f0a-8424-45fb-8d73-b3cd07fc8d3b",
+      "published_at_utc": "2026-12-20T06:31:52Z",
+      "published_at_local": "2026-12-20 14:31:52",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "TPL"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "6fdae6f3-c011-47c9-b2fa-363617f12bb5",
+      "title": "Zumiez Inc首席财务官出售价值$81,002的公司股票",
+      "url": "https://fiapp.pro/zh/feed/6fdae6f3-c011-47c9-b2fa-363617f12bb5",
+      "published_at_utc": "2026-12-20T06:31:45Z",
+      "published_at_local": "2026-12-20 14:31:45",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "6c012274-0385-4604-9a7f-06f4c62602df",
+      "title": "德克萨斯太平洋土地公司董事购入价值1,822美元的普通股",
+      "url": "https://fiapp.pro/zh/feed/6c012274-0385-4604-9a7f-06f4c62602df",
+      "published_at_utc": "2026-12-20T06:31:27Z",
+      "published_at_local": "2026-12-20 14:31:27",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "TPL"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "404ba2a3-262c-4e50-ae1f-3a367e51dc03",
+      "title": "Zumiез首席财务官出售了价值8.1万美元的公司股票",
+      "url": "https://fiapp.pro/zh/feed/404ba2a3-262c-4e50-ae1f-3a367e51dc03",
+      "published_at_utc": "2026-12-20T06:31:18Z",
+      "published_at_local": "2026-12-20 14:31:18",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "b47863b7-04ef-4b90-86b2-ec3d2099ff69",
+      "title": "德克萨斯太平洋土地公司董事买入价值1,822美元的普通股",
+      "url": "https://fiapp.pro/zh/feed/b47863b7-04ef-4b90-86b2-ec3d2099ff69",
+      "published_at_utc": "2026-12-20T06:31:02Z",
+      "published_at_local": "2026-12-20 14:31:02",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "TPL"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "7f403d22-b917-45c9-8be4-6957ccd34623",
+      "title": "Zumiez 首席财务官出售价值 81,002 美元的公司股票",
+      "url": "https://fiapp.pro/zh/feed/7f403d22-b917-45c9-8be4-6957ccd34623",
+      "published_at_utc": "2026-12-20T06:30:49Z",
+      "published_at_local": "2026-12-20 14:30:49",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "a6a29fba-5fd1-4647-9261-87872e591114",
+      "title": "STBL 成交量放大至平均水平的 59.0 倍",
+      "url": "https://fiapp.pro/zh/feed/a6a29fba-5fd1-4647-9261-87872e591114",
+      "published_at_utc": "2026-12-20T06:30:00Z",
+      "published_at_local": "2026-12-20 14:30:00",
+      "category": "行情异动",
+      "body": "窗口成交量 35,160,621（基准均值 596,274） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "STBL"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "40859bd8-7c91-43ab-a36b-1424d002f9fc",
+      "title": "RESOLV 5 分钟内上涨 8.0%",
+      "url": "https://fiapp.pro/zh/feed/40859bd8-7c91-43ab-a36b-1424d002f9fc",
+      "published_at_utc": "2026-12-20T06:30:00Z",
+      "published_at_local": "2026-12-20 14:30:00",
+      "category": "行情异动",
+      "body": "价格从 $0.01202 变动至 $0.01298",
+      "source": "",
+      "tickers": [
+        "RESOLV"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "04aeea04-1ce8-4c26-9722-e9e8803931ff",
+      "title": "REQ 成交量放大至平均水平的 10.0 倍",
+      "url": "https://fiapp.pro/zh/feed/04aeea04-1ce8-4c26-9722-e9e8803931ff",
+      "published_at_utc": "2026-12-20T06:30:00Z",
+      "published_at_local": "2026-12-20 14:30:00",
+      "category": "行情异动",
+      "body": "窗口成交量 176,002（基准均值 17,616） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "REQ"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "6c0306fa-efe3-44bb-b3df-0136353702ba",
+      "title": "TURBO 成交量放大至平均水平的 4.9 倍",
+      "url": "https://fiapp.pro/zh/feed/6c0306fa-efe3-44bb-b3df-0136353702ba",
+      "published_at_utc": "2026-12-20T06:30:00Z",
+      "published_at_local": "2026-12-20 14:30:00",
+      "category": "行情异动",
+      "body": "窗口成交量 12,064,740（基准均值 2,447,782） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "TURBO"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "b3a8ec5b-3dcd-4e38-a78b-952d02d3cf6d",
+      "title": "ORCA 成交量放大至平均水平的 4.8 倍",
+      "url": "https://fiapp.pro/zh/feed/b3a8ec5b-3dcd-4e38-a78b-952d02d3cf6d",
+      "published_at_utc": "2026-12-20T06:30:00Z",
+      "published_at_local": "2026-12-20 14:30:00",
+      "category": "行情异动",
+      "body": "窗口成交量 19,932（基准均值 4,181） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "ORCA"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "3b882609-e5f0-4956-beab-35f2cb885722",
+      "title": "AR 成交量放大至平均水平的 4.7 倍",
+      "url": "https://fiapp.pro/zh/feed/3b882609-e5f0-4956-beab-35f2cb885722",
+      "published_at_utc": "2026-12-20T06:30:00Z",
+      "published_at_local": "2026-12-20 14:30:00",
+      "category": "行情异动",
+      "body": "窗口成交量 28,185（基准均值 6,035） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "AR"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "b8a271df-0c91-419d-80f1-5ee8282db54c",
+      "title": "KAVA 成交量放大至平均水平的 4.3 倍",
+      "url": "https://fiapp.pro/zh/feed/b8a271df-0c91-419d-80f1-5ee8282db54c",
+      "published_at_utc": "2026-12-20T06:30:00Z",
+      "published_at_local": "2026-12-20 14:30:00",
+      "category": "行情异动",
+      "body": "窗口成交量 1,355,815（基准均值 312,413） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "KAVA"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "faba41a9-f05e-4689-b170-c528a3ead19c",
+      "title": "SANTOS 成交量放大至平均水平的 4.0 倍",
+      "url": "https://fiapp.pro/zh/feed/faba41a9-f05e-4689-b170-c528a3ead19c",
+      "published_at_utc": "2026-12-20T06:30:00Z",
+      "published_at_local": "2026-12-20 14:30:00",
+      "category": "行情异动",
+      "body": "窗口成交量 11,760（基准均值 2,917） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "SANTOS"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "41666902-7d5f-4b04-8262-95575a929fe3",
+      "title": "ACU 成交量放大至平均水平的 4.0 倍",
+      "url": "https://fiapp.pro/zh/feed/41666902-7d5f-4b04-8262-95575a929fe3",
+      "published_at_utc": "2026-12-20T06:30:00Z",
+      "published_at_local": "2026-12-20 14:30:00",
+      "category": "行情异动",
+      "body": "窗口成交量 202,358（基准均值 51,149） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "ACU"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "fac01e8e-7d90-47e0-87fd-ba9c94b1f784",
+      "title": "TWT 成交量放大至平均水平的 3.9 倍",
+      "url": "https://fiapp.pro/zh/feed/fac01e8e-7d90-47e0-87fd-ba9c94b1f784",
+      "published_at_utc": "2026-12-20T06:30:00Z",
+      "published_at_local": "2026-12-20 14:30:00",
+      "category": "行情异动",
+      "body": "窗口成交量 93,946（基准均值 23,831） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "TWT"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "bb49556b-719f-4629-b498-5af560564c48",
+      "title": "CITY 成交量放大至平均水平的 3.8 倍",
+      "url": "https://fiapp.pro/zh/feed/bb49556b-719f-4629-b498-5af560564c48",
+      "published_at_utc": "2026-12-20T06:30:00Z",
+      "published_at_local": "2026-12-20 14:30:00",
+      "category": "行情异动",
+      "body": "窗口成交量 38,259（基准均值 9,956） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "CITY"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "40812533-cdbb-4dfc-9401-91bbf8fd6471",
+      "title": "BNT 成交量放大至平均水平的 3.5 倍",
+      "url": "https://fiapp.pro/zh/feed/40812533-cdbb-4dfc-9401-91bbf8fd6471",
+      "published_at_utc": "2026-12-20T06:30:00Z",
+      "published_at_local": "2026-12-20 14:30:00",
+      "category": "行情异动",
+      "body": "窗口成交量 15,639（基准均值 4,473） · 市场: crypto",
+      "source": "",
+      "tickers": [
+        "BNT"
+      ],
+      "raw_kind": "volume_surge"
+    },
+    {
+      "id": "f24a64d3-7fa2-4982-9d2c-2dcbc1ba0969",
+      "title": "APR 5 分钟内下跌 2.5%",
+      "url": "https://fiapp.pro/zh/feed/f24a64d3-7fa2-4982-9d2c-2dcbc1ba0969",
+      "published_at_utc": "2026-12-20T06:30:00Z",
+      "published_at_local": "2026-12-20 14:30:00",
+      "category": "行情异动",
+      "body": "价格从 $0.02316 变动至 $0.02257",
+      "source": "",
+      "tickers": [
+        "APR"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "59b24a5e-04bb-4339-965e-830832fa4460",
+      "title": "CYS 5 分钟内下跌 2.9%",
+      "url": "https://fiapp.pro/zh/feed/59b24a5e-04bb-4339-965e-830832fa4460",
+      "published_at_utc": "2026-12-20T06:26:00Z",
+      "published_at_local": "2026-12-20 14:26:00",
+      "category": "行情异动",
+      "body": "价格从 $0.04782 变动至 $0.04644",
+      "source": "",
+      "tickers": [
+        "CYS"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "7f9bae84-8301-4793-baca-0408b5f816d8",
+      "title": "RESOLV 5 分钟内上涨 2.8%",
+      "url": "https://fiapp.pro/zh/feed/7f9bae84-8301-4793-baca-0408b5f816d8",
+      "published_at_utc": "2026-12-20T06:22:00Z",
+      "published_at_local": "2026-12-20 14:22:00",
+      "category": "行情异动",
+      "body": "价格从 $0.01221 变动至 $0.01255",
+      "source": "",
+      "tickers": [
+        "RESOLV"
+      ],
+      "raw_kind": "short_move"
+    },
+    {
+      "id": "7026c395-a669-4219-bafb-15f1d50c0534",
+      "title": "关西经济界代表团时隔两年访华，能否探寻改善中日关系的突破口",
+      "url": "https://fiapp.pro/zh/feed/7026c395-a669-4219-bafb-15f1d50c0534",
+      "published_at_utc": "2026-12-20T06:21:02Z",
+      "published_at_local": "2026-12-20 14:21:02",
+      "category": "新闻",
+      "body": "中日关系持续恶化之际，旨在与中国政府官员会谈的关西经济界代表团于20日抵达北京。能否通过会谈探寻改善关系的突破口，备受关注。",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "015cbee1-eae2-48f9-b85c-546b12d02cc2",
+      "title": "伊朗铁路进口量激增332%，海湾能源贸易面临新威胁",
+      "url": "https://fiapp.pro/zh/feed/015cbee1-eae2-48f9-b85c-546b12d02cc2",
+      "published_at_utc": "2026-12-20T06:19:17Z",
+      "published_at_local": "2026-12-20 14:19:17",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    }
+  ],
+  "latest_fallback": [],
+  "notes": []
+}
