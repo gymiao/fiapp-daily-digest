@@ -1,0 +1,429 @@
+{
+  "target_date": "2026-12-21",
+  "timezone": "Asia/Shanghai",
+  "fetched_at": "2026-12-22T15:15:23.150916+08:00",
+  "source_url": "https://fiapp.pro/zh",
+  "method": "api",
+  "total_scanned": 240,
+  "matched_count": 32,
+  "items": [
+    {
+      "id": "11a7f9d5-c689-4f61-b23b-1f60f2e9e3f3",
+      "title": "EQS-DD：兰精集团（德语）",
+      "url": "https://fiapp.pro/zh/feed/11a7f9d5-c689-4f61-b23b-1f60f2e9e3f3",
+      "published_at_utc": "2026-12-21T07:15:02Z",
+      "published_at_local": "2026-12-21 15:15:02",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "4763c235-ab5d-464d-a923-8b798c3df784",
+      "title": "外汇：欧元汇率小幅上涨",
+      "url": "https://fiapp.pro/zh/feed/4763c235-ab5d-464d-a923-8b798c3df784",
+      "published_at_utc": "2026-12-21T07:15:02Z",
+      "published_at_local": "2026-12-21 15:15:02",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "aeeda7c6-70af-4230-b7ea-c7f17a79fcfa",
+      "title": "保镖与一次性手机：欧洲防务企业因俄罗斯威胁加强安保措施",
+      "url": "https://fiapp.pro/zh/feed/aeeda7c6-70af-4230-b7ea-c7f17a79fcfa",
+      "published_at_utc": "2026-12-21T07:12:42Z",
+      "published_at_local": "2026-12-21 15:12:42",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "a95b7900-29a4-4297-bc30-0faddbfea55d",
+      "title": "WhaleFin Wallet及Amber Card将于明年1月31日停止服务",
+      "url": "https://fiapp.pro/zh/feed/a95b7900-29a4-4297-bc30-0faddbfea55d",
+      "published_at_utc": "2026-12-21T07:12:30.307000Z",
+      "published_at_local": "2026-12-21 15:12:30",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "f1635563-a688-49a7-a7b4-61829f6a870f",
+      "title": "帝国烟草考虑提高报价的380亿美元收购要约",
+      "url": "https://fiapp.pro/zh/feed/f1635563-a688-49a7-a7b4-61829f6a870f",
+      "published_at_utc": "2026-12-21T07:12:22Z",
+      "published_at_local": "2026-12-21 15:12:22",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "0a2d1426-4fbd-43d7-ad5c-c4a9703b129f",
+      "title": "Williams Trading 将耐克评级下调至“卖出”，并大幅将目标股价下调至21美元",
+      "url": "https://fiapp.pro/zh/feed/0a2d1426-4fbd-43d7-ad5c-c4a9703b129f",
+      "published_at_utc": "2026-12-21T07:09:16Z",
+      "published_at_local": "2026-12-21 15:09:16",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "NKE"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "97847a31-7f0b-457b-96a2-16d7a8899de3",
+      "title": "威廉姆斯交易公司下调耐克评级至\"卖出\"，目标价削至$21",
+      "url": "https://fiapp.pro/zh/feed/97847a31-7f0b-457b-96a2-16d7a8899de3",
+      "published_at_utc": "2026-12-21T07:08:15Z",
+      "published_at_local": "2026-12-21 15:08:15",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "NKE"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "0e466c78-e421-4e62-ba2e-43e343b9b2ee",
+      "title": "伊普森以最高8.8亿美元的价格获得科雷利亚ADC的许可",
+      "url": "https://fiapp.pro/zh/feed/0e466c78-e421-4e62-ba2e-43e343b9b2ee",
+      "published_at_utc": "2026-12-21T07:07:53Z",
+      "published_at_local": "2026-12-21 15:07:53",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "c80ddfe2-3672-4c97-b7b3-1e45be38ef96",
+      "title": "益普生与Corellia签署许可协议，潜在总价值高达8.8亿美元",
+      "url": "https://fiapp.pro/zh/feed/c80ddfe2-3672-4c97-b7b3-1e45be38ef96",
+      "published_at_utc": "2026-12-21T07:07:53Z",
+      "published_at_local": "2026-12-21 15:07:53",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "127ffd65-6a69-4275-bc8a-fc530bdbc268",
+      "title": "Ipsen 获得 Corellia 抗体偶联药物授权——交易金额最高达 8.8 亿美元",
+      "url": "https://fiapp.pro/zh/feed/127ffd65-6a69-4275-bc8a-fc530bdbc268",
+      "published_at_utc": "2026-12-21T07:07:53Z",
+      "published_at_local": "2026-12-21 15:07:53",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "9d1ef7cd-2541-46cd-b48e-a74c998ef234",
+      "title": "威廉姆斯交易公司将耐克股票评级下调至“卖出”——受逆风影响，将目标价下调至21美元",
+      "url": "https://fiapp.pro/zh/feed/9d1ef7cd-2541-46cd-b48e-a74c998ef234",
+      "published_at_utc": "2026-12-21T07:07:40Z",
+      "published_at_local": "2026-12-21 15:07:40",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "NKE"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "b2705625-82d1-438a-ac26-6358c9e54e2f",
+      "title": "数据：XDP现货约24分钟内一度下跌约10%",
+      "url": "https://fiapp.pro/zh/feed/b2705625-82d1-438a-ac26-6358c9e54e2f",
+      "published_at_utc": "2026-12-21T07:07:31.149000Z",
+      "published_at_local": "2026-12-21 15:07:31",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "a0500d16-20c7-42af-86af-8e67ff9c092d",
+      "title": "意法半导体完成对 PICadvanced 的收购",
+      "url": "https://fiapp.pro/zh/feed/a0500d16-20c7-42af-86af-8e67ff9c092d",
+      "published_at_utc": "2026-12-21T07:05:31Z",
+      "published_at_local": "2026-12-21 15:05:31",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "STM"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "420deff7-a5d2-4852-9467-62823a305ff3",
+      "title": "Anthropic(ANT.US)核心算力工程遇阻！Nscale融资难题未解，450亿美元数据中心停工前数日局部坍塌",
+      "url": "https://fiapp.pro/zh/feed/420deff7-a5d2-4852-9467-62823a305ff3",
+      "published_at_utc": "2026-12-21T07:05:16Z",
+      "published_at_local": "2026-12-21 15:05:16",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "ANT"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "29c29e14-7b59-4d09-8a8a-86cc1d14037b",
+      "title": "伯恩斯坦：英伟达(NVDA.US)芯片租赁模式经济性更佳，成本仅为新云客户的四分之一",
+      "url": "https://fiapp.pro/zh/feed/29c29e14-7b59-4d09-8a8a-86cc1d14037b",
+      "published_at_utc": "2026-12-21T07:05:16Z",
+      "published_at_local": "2026-12-21 15:05:16",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "NVDA"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "8f30d712-a1e8-4876-8770-8940b4a8f56d",
+      "title": "专利悬崖逼近之际诺华制药(NVS.US)临床研发再遇挫折!ianalumab治疗血小板减少症未达主要终点",
+      "url": "https://fiapp.pro/zh/feed/8f30d712-a1e8-4876-8770-8940b4a8f56d",
+      "published_at_utc": "2026-12-21T07:05:16Z",
+      "published_at_local": "2026-12-21 15:05:16",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "NVS"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "2feedb5d-b7b3-4766-b32b-86fbbeae17ec",
+      "title": "暴跌80%仍未见底？烧钱压力持续 分析师预计NuScale Power(SMR.US)或再跌近20%",
+      "url": "https://fiapp.pro/zh/feed/2feedb5d-b7b3-4766-b32b-86fbbeae17ec",
+      "published_at_utc": "2026-12-21T07:05:16Z",
+      "published_at_local": "2026-12-21 15:05:16",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "SMR"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "c3503e41-0d1a-4306-940b-8f3a0e291a81",
+      "title": "日本股市上涨；截至收盘日经225指数上涨1.59%",
+      "url": "https://fiapp.pro/zh/feed/c3503e41-0d1a-4306-940b-8f3a0e291a81",
+      "published_at_utc": "2026-12-21T07:05:15Z",
+      "published_at_local": "2026-12-21 15:05:15",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "7d5d4021-36bf-43a2-afd2-9c8ecd6deea1",
+      "title": "意法半导体完成对葡萄牙光子学公司PICadvanced的收购",
+      "url": "https://fiapp.pro/zh/feed/7d5d4021-36bf-43a2-afd2-9c8ecd6deea1",
+      "published_at_utc": "2026-12-21T07:05:09Z",
+      "published_at_local": "2026-12-21 15:05:09",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "STM"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "5cbe3299-225f-477f-ac6c-6f99253c8175",
+      "title": "里昂：维持地平线机器人-W(09660)“跑赢大市”评级 目标价7港元",
+      "url": "https://fiapp.pro/zh/feed/5cbe3299-225f-477f-ac6c-6f99253c8175",
+      "published_at_utc": "2026-12-21T07:05:08Z",
+      "published_at_local": "2026-12-21 15:05:08",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "18aec871-55e3-4b84-9c74-a43e538a9389",
+      "title": "国泰海通证券：冰箱新能效实施 关注VIP板投资机会",
+      "url": "https://fiapp.pro/zh/feed/18aec871-55e3-4b84-9c74-a43e538a9389",
+      "published_at_utc": "2026-12-21T07:05:08Z",
+      "published_at_local": "2026-12-21 15:05:08",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "291f78d9-d9d2-4ca6-9cea-e549eecca79f",
+      "title": "中信建投：有色商品与权益双双企稳 预计铝价维持弱势",
+      "url": "https://fiapp.pro/zh/feed/291f78d9-d9d2-4ca6-9cea-e549eecca79f",
+      "published_at_utc": "2026-12-21T07:05:08Z",
+      "published_at_local": "2026-12-21 15:05:08",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "93c4969c-deea-49ca-9f8c-0fffdee9afc0",
+      "title": "国泰海通证券：商业保险为创新药械支付打开新渠道",
+      "url": "https://fiapp.pro/zh/feed/93c4969c-deea-49ca-9f8c-0fffdee9afc0",
+      "published_at_utc": "2026-12-21T07:05:08Z",
+      "published_at_local": "2026-12-21 15:05:08",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "ddb0ac89-4969-41e6-b4bc-86bbcaed1f05",
+      "title": "意法半导体完成对PICadvanced的收购",
+      "url": "https://fiapp.pro/zh/feed/ddb0ac89-4969-41e6-b4bc-86bbcaed1f05",
+      "published_at_utc": "2026-12-21T07:04:44Z",
+      "published_at_local": "2026-12-21 15:04:44",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "STM"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "04151438-2965-4d64-a565-89ba14c3351c",
+      "title": "法国巴黎银行（BNP Paribas SA）同意将其葡萄牙个人金融业务出售给凯克萨银行（CaixaBank）",
+      "url": "https://fiapp.pro/zh/feed/04151438-2965-4d64-a565-89ba14c3351c",
+      "published_at_utc": "2026-12-21T07:03:56Z",
+      "published_at_local": "2026-12-21 15:03:56",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "54d540c1-6c41-4d52-86e3-1f6bb7bad325",
+      "title": "法国巴黎银行同意将葡萄牙个人金融业务部门出售给凯克萨银行",
+      "url": "https://fiapp.pro/zh/feed/54d540c1-6c41-4d52-86e3-1f6bb7bad325",
+      "published_at_utc": "2026-12-21T07:03:56Z",
+      "published_at_local": "2026-12-21 15:03:56",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "40ae68f2-7a10-4f1b-9a95-3d1d8bb3eb27",
+      "title": "摩根大通将 Scotts Miracle-Gro 评级上调至“增持”——目标价为67美元",
+      "url": "https://fiapp.pro/zh/feed/40ae68f2-7a10-4f1b-9a95-3d1d8bb3eb27",
+      "published_at_utc": "2026-12-21T07:02:44Z",
+      "published_at_local": "2026-12-21 15:02:44",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "SMG"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "f8e1f959-9539-49e1-aaf2-90edf742d0be",
+      "title": "摩根大通将斯科茨奇迹-格罗公司股票评级上调至增持，目标价定为67美元",
+      "url": "https://fiapp.pro/zh/feed/f8e1f959-9539-49e1-aaf2-90edf742d0be",
+      "published_at_utc": "2026-12-21T07:01:48Z",
+      "published_at_local": "2026-12-21 15:01:48",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "SMG"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "6eb92e42-93e2-4bf2-9c9e-4ca5d7f8ace2",
+      "title": "WeRide股价为何上涨：香港人工智能热潮与Robotaxi最新进展",
+      "url": "https://fiapp.pro/zh/feed/6eb92e42-93e2-4bf2-9c9e-4ca5d7f8ace2",
+      "published_at_utc": "2026-12-21T07:01:34Z",
+      "published_at_local": "2026-12-21 15:01:34",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "WRD"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "875cb3eb-bb82-430b-9d3f-f9bd80aa1191",
+      "title": "摩根大通将Scotts Miracle-Gro股票评级上调至增持，目标价定为67美元",
+      "url": "https://fiapp.pro/zh/feed/875cb3eb-bb82-430b-9d3f-f9bd80aa1191",
+      "published_at_utc": "2026-12-21T07:01:16Z",
+      "published_at_local": "2026-12-21 15:01:16",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "SMG"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "b2027ae1-dfd9-4201-a288-1af8f09d4171",
+      "title": "文远知行－Ｗ股价今日为何大涨？",
+      "url": "https://fiapp.pro/zh/feed/b2027ae1-dfd9-4201-a288-1af8f09d4171",
+      "published_at_utc": "2026-12-21T07:01:07Z",
+      "published_at_local": "2026-12-21 15:01:07",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "WRD"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "973b4da4-fd70-4ab2-bc20-759604e4104a",
+      "title": "文远知行股价今日为何大幅飙升",
+      "url": "https://fiapp.pro/zh/feed/973b4da4-fd70-4ab2-bc20-759604e4104a",
+      "published_at_utc": "2026-12-21T07:00:17Z",
+      "published_at_local": "2026-12-21 15:00:17",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "WRD"
+      ],
+      "raw_kind": "news"
+    }
+  ],
+  "latest_fallback": [],
+  "notes": []
+}
