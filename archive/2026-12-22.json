@@ -1,0 +1,425 @@
+{
+  "target_date": "2026-12-22",
+  "timezone": "Asia/Shanghai",
+  "fetched_at": "2026-12-23T14:50:13.995425+08:00",
+  "source_url": "https://fiapp.pro/zh",
+  "method": "api",
+  "total_scanned": 240,
+  "matched_count": 32,
+  "items": [
+    {
+      "id": "81abfaa7-1c6c-48a8-9e52-c04464cd12d3",
+      "title": "DexFi披露攻击细节：两个管理签名账户遭入侵且约162万美元资产受影响",
+      "url": "https://fiapp.pro/zh/feed/81abfaa7-1c6c-48a8-9e52-c04464cd12d3",
+      "published_at_utc": "2026-12-22T06:49:43.926000Z",
+      "published_at_local": "2026-12-22 14:49:43",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "6b196b4b-624e-4765-98ac-2d9c8393928a",
+      "title": "分析：中国卫星武器测试标志着新太空竞赛中的“斯普特尼克时刻”",
+      "url": "https://fiapp.pro/zh/feed/6b196b4b-624e-4765-98ac-2d9c8393928a",
+      "published_at_utc": "2026-12-22T06:48:32Z",
+      "published_at_local": "2026-12-22 14:48:32",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "3e8e73cb-1822-4731-a684-9d11fbed6b13",
+      "title": "独家——英特尔赢得中国人工智能芯片重大订单承诺，英伟达则表现乏力",
+      "url": "https://fiapp.pro/zh/feed/3e8e73cb-1822-4731-a684-9d11fbed6b13",
+      "published_at_utc": "2026-12-22T06:48:19Z",
+      "published_at_local": "2026-12-22 14:48:19",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "INTC",
+        "NVDA"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "8fe7cbe6-75bb-4310-9e1e-57b811427c2a",
+      "title": "欧盟与英国为支持汽车制造商，将电动汽车关税暂停两年",
+      "url": "https://fiapp.pro/zh/feed/8fe7cbe6-75bb-4310-9e1e-57b811427c2a",
+      "published_at_utc": "2026-12-22T06:48:09Z",
+      "published_at_local": "2026-12-22 14:48:09",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "84077339-81f9-44cf-a828-4cd294e67887",
+      "title": "电动汽车需求推动欧洲汽车销量增长加速",
+      "url": "https://fiapp.pro/zh/feed/84077339-81f9-44cf-a828-4cd294e67887",
+      "published_at_utc": "2026-12-22T06:46:33Z",
+      "published_at_local": "2026-12-22 14:46:33",
+      "category": "快讯",
+      "body": "欧洲汽车制造商协会（ACEA）周二公布的数据显示，11月欧洲汽车注册量增速加快，电动汽车需求强劲为其提供了支撑。11月汽车销量同比增长7.8%，实现连续第十个月增长。此外，这一增幅高于10月的2.6%。",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "a6cdc264-f0b8-49ba-922a-44fc654c52ac",
+      "title": "新兴市场个股摘要：GMO Commerce大幅飙升，jig.jp反弹",
+      "url": "https://fiapp.pro/zh/feed/a6cdc264-f0b8-49ba-922a-44fc654c52ac",
+      "published_at_utc": "2026-12-22T06:45:20Z",
+      "published_at_local": "2026-12-22 14:45:20",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "e8e65696-4556-4c92-ae90-6565daaeb8ab",
+      "title": "Soliton Systems：拥有多款市场占有率第一的认证产品的日本本土安全厂商，提前实现中期经营计划目标，连续7个财年增加分红",
+      "url": "https://fiapp.pro/zh/feed/e8e65696-4556-4c92-ae90-6565daaeb8ab",
+      "published_at_utc": "2026-12-22T06:45:19Z",
+      "published_at_local": "2026-12-22 14:45:19",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "fd2209b4-7b28-4717-9744-c35e98e5bdaa",
+      "title": "12月22日日本国债市场：债券期货收于127日元14钱",
+      "url": "https://fiapp.pro/zh/feed/fd2209b4-7b28-4717-9744-c35e98e5bdaa",
+      "published_at_utc": "2026-12-22T06:45:19Z",
+      "published_at_local": "2026-12-22 14:45:19",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "01851581-2060-41cf-8495-94cf08f46b26",
+      "title": "东京外汇：美元兑日元跌势暂缓，交叉盘日元卖压也有所缓和",
+      "url": "https://fiapp.pro/zh/feed/01851581-2060-41cf-8495-94cf08f46b26",
+      "published_at_utc": "2026-12-22T06:45:19Z",
+      "published_at_local": "2026-12-22 14:45:19",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "1e3badd3-4b8d-4670-a8cf-8b205199e6a3",
+      "title": "标普500指数发出股市警告。以下是我在2027年投资的方向。",
+      "url": "https://fiapp.pro/zh/feed/1e3badd3-4b8d-4670-a8cf-8b205199e6a3",
+      "published_at_utc": "2026-12-22T06:45:02Z",
+      "published_at_local": "2026-12-22 14:45:02",
+      "category": "快讯",
+      "body": "标普500指数在大型科技股中高度集中，其前10大股票占指数的35%以上，几乎是2015年份额的两倍。最近科技股表现不佳，QQQ下跌17%，XLK从高点下跌近25%，这使得标普500（通过VOO）在2026年仅略微呈现正数。能源、消费必需品、医疗保健和房地产今年上涨超过10%，等权重指数RSP上涨近10%。作者预计标普500的盈利增长将在2027年保持强劲，估值接近多年低点，但警示如顽固的通货膨胀、美联储加息和疲软的就业增长等风险。他建议将标普500作为核心持仓，同时增加等权重敞口以实现多元化。",
+      "source": "",
+      "tickers": [
+        "QQQ",
+        "RSP",
+        "VOO",
+        "XLK"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "b529c2cd-39fb-4fda-a45e-17bb8954fe3d",
+      "title": "《金融时报》报道：中国召见长鑫存储和长江存储，回应美国芯片设备限制",
+      "url": "https://fiapp.pro/zh/feed/b529c2cd-39fb-4fda-a45e-17bb8954fe3d",
+      "published_at_utc": "2026-12-22T06:40:01Z",
+      "published_at_local": "2026-12-22 14:40:01",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "700d1b60-0a20-4dff-a871-75bcc4ca157a",
+      "title": "杰富瑞上调SIG评级：定价能力推动销售增长，利润率超预期；股价跳涨3%",
+      "url": "https://fiapp.pro/zh/feed/700d1b60-0a20-4dff-a871-75bcc4ca157a",
+      "published_at_utc": "2026-12-22T06:37:37Z",
+      "published_at_local": "2026-12-22 14:37:37",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "SIG"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "42cbe921-5c6c-4817-b4fd-58298dd7d818",
+      "title": "Sivers Semiconductors宣布收到WT Microelectronics价值580万美元的首笔磷化铟激光器采购订单",
+      "url": "https://fiapp.pro/zh/feed/42cbe921-5c6c-4817-b4fd-58298dd7d818",
+      "published_at_utc": "2026-12-22T06:35:00Z",
+      "published_at_local": "2026-12-22 14:35:00",
+      "category": "新闻",
+      "body": "该采购订单支持面向多家客户的生产机会，应用于AI数据中心中高速率800G及以上的光互连。瑞典基斯塔，2026年12月22日 /PRNewswire/ -- 在11月11日宣布全球分销协议后，Sivers Semiconductors AB（纳斯达克代码：...",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "cce0ae29-e4cd-42c6-a651-b8f715650320",
+      "title": "业内多位高管反驳Coinbase CEO：投机不会消失，而是正转向新的工具",
+      "url": "https://fiapp.pro/zh/feed/cce0ae29-e4cd-42c6-a651-b8f715650320",
+      "published_at_utc": "2026-12-22T06:34:44.833000Z",
+      "published_at_local": "2026-12-22 14:34:44",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "COIN"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "121a4a5e-4955-4b4e-85fc-f2c7dbd708d4",
+      "title": "华为获评《2026年 Gartner® CSP 5G-Advanced 网络基础设施解决方案魔力象限™》领导者",
+      "url": "https://fiapp.pro/zh/feed/121a4a5e-4955-4b4e-85fc-f2c7dbd708d4",
+      "published_at_utc": "2026-12-22T06:33:00Z",
+      "published_at_local": "2026-12-22 14:33:00",
+      "category": "新闻",
+      "body": "中国深圳，2026年12月22日 /美通社/ -- 华为获评《2026年 Gartner CSP 5G-Advanced 网络基础设施解决方案魔力象限》领导者。我们认为，华为在执行能力方面排名最高，在愿景完整性方面也位居最前，这得益于其……",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "b7e918ad-9270-4280-9a6d-13f37893ec53",
+      "title": "欧洲多元化矿业股大跌后，投资者开始押注",
+      "url": "https://fiapp.pro/zh/feed/b7e918ad-9270-4280-9a6d-13f37893ec53",
+      "published_at_utc": "2026-12-22T06:32:07Z",
+      "published_at_local": "2026-12-22 14:32:07",
+      "category": "新闻",
+      "body": "欧洲矿业股正以该地区表现最弱的板块之一的身份收官，与其在2025年名列前茅的表现形成鲜明反转。如今，从 Vontobel Asset Management AG 到 Ninety One Plc，投资者都寄望于多元化矿业公司推动市场复苏。",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "98c7b41c-5e0f-48b6-88c2-3c50d5687671",
+      "title": "从地下仓库到发电机，波兰零售商在战时乌克兰扩大市场份额",
+      "url": "https://fiapp.pro/zh/feed/98c7b41c-5e0f-48b6-88c2-3c50d5687671",
+      "published_at_utc": "2026-12-22T06:30:25Z",
+      "published_at_local": "2026-12-22 14:30:25",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "13bd97a5-3ac1-4f01-9e2a-9e881006979e",
+      "title": "Radiant World老板在采访中称假发票不构成欺诈",
+      "url": "https://fiapp.pro/zh/feed/13bd97a5-3ac1-4f01-9e2a-9e881006979e",
+      "published_at_utc": "2026-12-22T06:30:23Z",
+      "published_at_local": "2026-12-22 14:30:23",
+      "category": "新闻",
+      "body": "在首次接受采访时，Pinkesh Nahar对彭博电视表示，Radiant World确实伪造了电子邮件，并为同一批货物开具了多张发票，但他辩称公司并没有做错任何事。",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "8bc683e6-06ad-47d1-beff-5fa9c951688b",
+      "title": "OKM：股息收益率超3%，PBR为1倍时股价为2,500日元，完成中期计划后股价可达4,700日元",
+      "url": "https://fiapp.pro/zh/feed/8bc683e6-06ad-47d1-beff-5fa9c951688b",
+      "published_at_utc": "2026-12-22T06:30:19Z",
+      "published_at_local": "2026-12-22 14:30:19",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "51ebe50d-26f3-44c3-80ca-2013fc73ce26",
+      "title": "银行股遭抛售",
+      "url": "https://fiapp.pro/zh/feed/51ebe50d-26f3-44c3-80ca-2013fc73ce26",
+      "published_at_utc": "2026-12-22T06:30:03Z",
+      "published_at_local": "2026-12-22 14:30:03",
+      "category": "新闻",
+      "body": "此外，更多有关芯片美元的内容",
+      "source": "",
+      "tickers": [
+        "XLF"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "84d09a4b-f4c5-4c41-a7f2-f5dbfa7e355d",
+      "title": "Elliott Management关于Amrize Ltd的声明",
+      "url": "https://fiapp.pro/zh/feed/84d09a4b-f4c5-4c41-a7f2-f5dbfa7e355d",
+      "published_at_utc": "2026-12-22T06:30:00Z",
+      "published_at_local": "2026-12-22 14:30:00",
+      "category": "新闻",
+      "body": "佛罗里达州西棕榈滩，2026年12月22日 /CNW/ —— Elliott Investment Management L.P.（“Elliott”）管理的基金合计持有Amrize Ltd（“Amrize”或“公司”）的大量股份，使Elliott成为公司的最大投资者之一。Elliott今日发布了以下声明……",
+      "source": "",
+      "tickers": [
+        "AMRZ"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "3469ff91-7518-46e1-928e-6eda680dcfbd",
+      "title": "XRP多头需要圣诞奇迹，因为99.6%的押注都已陷入亏损",
+      "url": "https://fiapp.pro/zh/feed/3469ff91-7518-46e1-928e-6eda680dcfbd",
+      "published_at_utc": "2026-12-22T06:30:00Z",
+      "published_at_local": "2026-12-22 14:30:00",
+      "category": "新闻",
+      "body": "XRP价格徘徊在0.75美元附近，涉及6300万枚XRP的期权将于圣诞节到期。Deribit数据显示，99.6%的看涨期权处于价外状态。",
+      "source": "",
+      "tickers": [
+        "XRP"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "73974875-e2b2-4217-bd6d-52810833c2b3",
+      "title": "insight.headline",
+      "url": "https://fiapp.pro/zh/feed/73974875-e2b2-4217-bd6d-52810833c2b3",
+      "published_at_utc": "2026-12-22T06:30:00Z",
+      "published_at_local": "2026-12-22 14:30:00",
+      "category": "其他动态",
+      "body": "templateKey=headlines.derivatives_arb.regime_transition",
+      "source": "",
+      "tickers": [
+        "XRP"
+      ],
+      "raw_kind": "insight"
+    },
+    {
+      "id": "bb218965-0571-4577-8d69-e62776fd1a76",
+      "title": "insight.headline",
+      "url": "https://fiapp.pro/zh/feed/bb218965-0571-4577-8d69-e62776fd1a76",
+      "published_at_utc": "2026-12-22T06:30:00Z",
+      "published_at_local": "2026-12-22 14:30:00",
+      "category": "其他动态",
+      "body": "templateKey=headlines.derivatives_arb.regime_transition",
+      "source": "",
+      "tickers": [
+        "SOL"
+      ],
+      "raw_kind": "insight"
+    },
+    {
+      "id": "ff0d44d6-4c37-411c-b115-79a5414d231f",
+      "title": "insight.headline",
+      "url": "https://fiapp.pro/zh/feed/ff0d44d6-4c37-411c-b115-79a5414d231f",
+      "published_at_utc": "2026-12-22T06:30:00Z",
+      "published_at_local": "2026-12-22 14:30:00",
+      "category": "其他动态",
+      "body": "templateKey=headlines.derivatives_arb.regime_transition",
+      "source": "",
+      "tickers": [
+        "ETH"
+      ],
+      "raw_kind": "insight"
+    },
+    {
+      "id": "5f9d6b9c-2f45-4b4e-a74f-9aadd0631e90",
+      "title": "insight.headline",
+      "url": "https://fiapp.pro/zh/feed/5f9d6b9c-2f45-4b4e-a74f-9aadd0631e90",
+      "published_at_utc": "2026-12-22T06:30:00Z",
+      "published_at_local": "2026-12-22 14:30:00",
+      "category": "其他动态",
+      "body": "templateKey=headlines.derivatives_arb.regime_transition",
+      "source": "",
+      "tickers": [
+        "BTC"
+      ],
+      "raw_kind": "insight"
+    },
+    {
+      "id": "baa15293-d5d9-403e-9316-349dd3dd19af",
+      "title": "爆款失灵、股价腰斩：奈飞(NFLX.US)竞购华纳告吹后，下一增长引擎在哪里？",
+      "url": "https://fiapp.pro/zh/feed/baa15293-d5d9-403e-9316-349dd3dd19af",
+      "published_at_utc": "2026-12-22T06:29:03Z",
+      "published_at_local": "2026-12-22 14:29:03",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "NFLX"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "1389cbf0-6bb4-4534-8fbc-b1b01482a4ee",
+      "title": "港股异动 | 曹操出行(02643)午后涨超17% Robotaxi启动阿布扎比封闭道路测试 海外业务进入实地验证",
+      "url": "https://fiapp.pro/zh/feed/1389cbf0-6bb4-4534-8fbc-b1b01482a4ee",
+      "published_at_utc": "2026-12-22T06:28:50Z",
+      "published_at_local": "2026-12-22 14:28:50",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "345884d9-4975-45d0-8410-4f230ef10bdd",
+      "title": "港股异动 | 仙工智能(06106)盘中涨超25% OpenAI开放新模型GPT-Ada 公司已构建硬件-数据-S0+S1+Harness全栈能力",
+      "url": "https://fiapp.pro/zh/feed/345884d9-4975-45d0-8410-4f230ef10bdd",
+      "published_at_utc": "2026-12-22T06:28:50Z",
+      "published_at_local": "2026-12-22 14:28:50",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "58b9e99c-3813-4c2e-8557-69ba744e59ec",
+      "title": "GUM：香港强积金年初至今回报转负 人均暂亏2274港元",
+      "url": "https://fiapp.pro/zh/feed/58b9e99c-3813-4c2e-8557-69ba744e59ec",
+      "published_at_utc": "2026-12-22T06:28:50Z",
+      "published_at_local": "2026-12-22 14:28:50",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "eebbab22-8d8a-4ed9-8ce0-6a0f6ec0d561",
+      "title": "香港特区政府发布《基础建设债券报告2026》和《绿色债券报告2026》",
+      "url": "https://fiapp.pro/zh/feed/eebbab22-8d8a-4ed9-8ce0-6a0f6ec0d561",
+      "published_at_utc": "2026-12-22T06:28:50Z",
+      "published_at_local": "2026-12-22 14:28:50",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "fb9ea975-984a-4ddb-abb1-fdb7d76f4ce6",
+      "title": "瑞银：中国互联网本地生活服务UE持续改善 竞争趋向理性",
+      "url": "https://fiapp.pro/zh/feed/fb9ea975-984a-4ddb-abb1-fdb7d76f4ce6",
+      "published_at_utc": "2026-12-22T06:28:50Z",
+      "published_at_local": "2026-12-22 14:28:50",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    }
+  ],
+  "latest_fallback": [],
+  "notes": []
+}
