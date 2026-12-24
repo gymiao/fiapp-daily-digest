@@ -1,0 +1,425 @@
+{
+  "target_date": "2026-12-23",
+  "timezone": "Asia/Shanghai",
+  "fetched_at": "2026-12-24T14:58:12.746729+08:00",
+  "source_url": "https://fiapp.pro/zh",
+  "method": "api",
+  "total_scanned": 240,
+  "matched_count": 32,
+  "items": [
+    {
+      "id": "788386fb-28e9-4e3d-a315-04ff1a0c242d",
+      "title": "Stephens因露台地板需求强劲，将Trex股票评级上调至“增持”",
+      "url": "https://fiapp.pro/zh/feed/788386fb-28e9-4e3d-a315-04ff1a0c242d",
+      "published_at_utc": "2026-12-23T06:57:08Z",
+      "published_at_local": "2026-12-23 14:57:08",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "TREX"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "23f656df-b1a1-4609-8a2e-c93917d6ceaf",
+      "title": "Intertek：瑞银在EQT收购取得进展后将该股评级下调至“中性”",
+      "url": "https://fiapp.pro/zh/feed/23f656df-b1a1-4609-8a2e-c93917d6ceaf",
+      "published_at_utc": "2026-12-23T06:56:16Z",
+      "published_at_local": "2026-12-23 14:56:16",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "d72faa24-cd02-4106-915e-96694dc59487",
+      "title": "富时100指数加入欧洲股市普涨行情——实时更新",
+      "url": "https://fiapp.pro/zh/feed/d72faa24-cd02-4106-915e-96694dc59487",
+      "published_at_utc": "2026-12-23T06:56:02Z",
+      "published_at_local": "2026-12-23 14:56:02",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "d3278a7c-80ee-4bf3-bd67-efe83bdaffa5",
+      "title": "甲骨文(ORCL.US)加码海湾云与主权AI：2027年聚焦OCI扩张、主权云与企业应用",
+      "url": "https://fiapp.pro/zh/feed/d3278a7c-80ee-4bf3-bd67-efe83bdaffa5",
+      "published_at_utc": "2026-12-23T06:55:52Z",
+      "published_at_local": "2026-12-23 14:55:52",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "ORCL"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "145e833c-ddff-4e2d-b947-e71db53878db",
+      "title": "Artemis 2026 榜单前瞻：Baker、Watkins 与 King 的跨市场 Alpha",
+      "url": "https://fiapp.pro/zh/feed/145e833c-ddff-4e2d-b947-e71db53878db",
+      "published_at_utc": "2026-12-23T06:55:52Z",
+      "published_at_local": "2026-12-23 14:55:52",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "9c07f33e-d053-44f8-98b1-ebfe8d188e7d",
+      "title": "BTC 失守 5 万真相：非量子威胁，而是美联储加息与流动性紧缩",
+      "url": "https://fiapp.pro/zh/feed/9c07f33e-d053-44f8-98b1-ebfe8d188e7d",
+      "published_at_utc": "2026-12-23T06:55:45Z",
+      "published_at_local": "2026-12-23 14:55:45",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "BTC"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "cf522cba-9e27-4fb2-ae90-4f6e2a5b9a50",
+      "title": "BitMine 巨亏 111 亿，Tom Lee 独揽 3300 万现金引众怒",
+      "url": "https://fiapp.pro/zh/feed/cf522cba-9e27-4fb2-ae90-4f6e2a5b9a50",
+      "published_at_utc": "2026-12-23T06:55:45Z",
+      "published_at_local": "2026-12-23 14:55:45",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "BMNR"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "1e092b58-51c1-4751-996e-3cc26eab8507",
+      "title": "贝莱德等 Solana 基金获 AAA 评级，机构标准确立",
+      "url": "https://fiapp.pro/zh/feed/1e092b58-51c1-4751-996e-3cc26eab8507",
+      "published_at_utc": "2026-12-23T06:55:45Z",
+      "published_at_local": "2026-12-23 14:55:45",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "SOL"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "200dfcaf-73b5-47db-827e-27a310e66896",
+      "title": "2027 量子威胁逼近，以太坊私钥迁移窗口与风险",
+      "url": "https://fiapp.pro/zh/feed/200dfcaf-73b5-47db-827e-27a310e66896",
+      "published_at_utc": "2026-12-23T06:55:45Z",
+      "published_at_local": "2026-12-23 14:55:45",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "ETH"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "b8ed9762-223f-4696-8e42-c5806cc17455",
+      "title": "高盛：重申颐海国际(01579)“买入”评级 目标价21.4港元",
+      "url": "https://fiapp.pro/zh/feed/b8ed9762-223f-4696-8e42-c5806cc17455",
+      "published_at_utc": "2026-12-23T06:55:44Z",
+      "published_at_local": "2026-12-23 14:55:44",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "b11079fe-11b0-43b4-a4c0-bb7fe66f3774",
+      "title": "芯片出口管制重燃AI担忧！风险偏好降温，工业金属全线下挫",
+      "url": "https://fiapp.pro/zh/feed/b11079fe-11b0-43b4-a4c0-bb7fe66f3774",
+      "published_at_utc": "2026-12-23T06:55:44Z",
+      "published_at_local": "2026-12-23 14:55:44",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "2f743e72-d81e-4648-bfdb-dcc9490cd307",
+      "title": "Bravida获得atNorth瑞典数据中心项目合同，价值18亿瑞典克朗",
+      "url": "https://fiapp.pro/zh/feed/2f743e72-d81e-4648-bfdb-dcc9490cd307",
+      "published_at_utc": "2026-12-23T06:55:44Z",
+      "published_at_local": "2026-12-23 14:55:44",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "64c07478-532f-4a3c-a1f5-53cf5c39cef9",
+      "title": "港股异动 | 趣致集团(00917)年内累跌逾八成后放量急升 午后股价一度大涨超90%",
+      "url": "https://fiapp.pro/zh/feed/64c07478-532f-4a3c-a1f5-53cf5c39cef9",
+      "published_at_utc": "2026-12-23T06:55:44Z",
+      "published_at_local": "2026-12-23 14:55:44",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "09153855-b9f2-4393-b5bf-a60155b28cd8",
+      "title": "Upbit将在韩元、BTC、USDT市场上线DIA、GEN、DNA代币",
+      "url": "https://fiapp.pro/zh/feed/09153855-b9f2-4393-b5bf-a60155b28cd8",
+      "published_at_utc": "2026-12-23T06:54:57.609000Z",
+      "published_at_local": "2026-12-23 14:54:57",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "DIA"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "531a5023-89cb-4658-b98c-28699b22cfde",
+      "title": "埃夫隆：艾森科特有机会重启美以关系",
+      "url": "https://fiapp.pro/zh/feed/531a5023-89cb-4658-b98c-28699b22cfde",
+      "published_at_utc": "2026-12-23T06:54:26Z",
+      "published_at_local": "2026-12-23 14:54:26",
+      "category": "新闻",
+      "body": "兰德公司以色列政策杰出主席希拉·埃夫隆讨论了以色列总理加迪·艾森科特首次与美国总统唐纳德·特朗普举行面对面会晤的结果、修复美以关系的前景，以及美国对以军事援助的不确定性。她在彭博社《中东与非洲视野》节目中与阿比尔·阿布·奥马尔交谈。（来源：彭博社）",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "b74da389-23a9-4610-8e05-24f637b1d093",
+      "title": "BiyaPay推出币本位灵活理财，为数字资产增值提供新选择",
+      "url": "https://fiapp.pro/zh/feed/b74da389-23a9-4610-8e05-24f637b1d093",
+      "published_at_utc": "2026-12-23T06:53:00Z",
+      "published_at_local": "2026-12-23 14:53:00",
+      "category": "新闻",
+      "body": "新加坡，2026年12月23日 /美通社/ -- 12月21日，BiyaPay正式推出多款币本位灵活理财产品，覆盖USDT、BTC、ETH和SOL等数字资产。目前，USDT年化利率最高可达10.22%。利息按日计息，存取灵活……",
+      "source": "",
+      "tickers": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "76454de4-8c45-46d6-9975-f5088eafbd87",
+      "title": "HCLTech开设AMD AI Factory Hub",
+      "url": "https://fiapp.pro/zh/feed/76454de4-8c45-46d6-9975-f5088eafbd87",
+      "published_at_utc": "2026-12-23T06:53:00Z",
+      "published_at_local": "2026-12-23 14:53:00",
+      "category": "新闻",
+      "body": "印度钦奈，2026年12月23日 /PRNewswire/ -- 全球领先的科技公司HCLTech（NSE：HCLTECH）（BSE：HCLTECH）今日宣布，在钦奈开设AMD AI Factory Hub。该中心为企业提供实践环境，让他们在大规模部署前测试和验证AMD与HCLTech联合推出的AI……",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "552e80b8-a7a7-4e67-9497-5a43ff692698",
+      "title": "国家发改委就《关于明确“虚拟货币‘挖矿’活动”释义的通知》公开征求意见",
+      "url": "https://fiapp.pro/zh/feed/552e80b8-a7a7-4e67-9497-5a43ff692698",
+      "published_at_utc": "2026-12-23T06:52:15.655000Z",
+      "published_at_local": "2026-12-23 14:52:15",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "959aa66e-dc51-4abe-8f25-95b4db8dc98d",
+      "title": "据称迪拜开发商Azizi正探索9亿美元融资",
+      "url": "https://fiapp.pro/zh/feed/959aa66e-dc51-4abe-8f25-95b4db8dc98d",
+      "published_at_utc": "2026-12-23T06:51:58Z",
+      "published_at_local": "2026-12-23 14:51:58",
+      "category": "新闻",
+      "body": "彭博获悉，迪拜房地产开发商Azizi正与渣打银行合作，考虑借入约9亿美元。这笔债务将用于为一个大型项目提供资金，并为现有融资安排再融资。Zainab Fattah在《中东和非洲视野》节目中对此作出解读。（来源：彭博）",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "f38f25dc-9869-4f6a-be2b-5e3ca7c3b2c0",
+      "title": "Secomea欢迎Eurazeo成为新的增长合作伙伴",
+      "url": "https://fiapp.pro/zh/feed/f38f25dc-9869-4f6a-be2b-5e3ca7c3b2c0",
+      "published_at_utc": "2026-12-23T06:51:00Z",
+      "published_at_local": "2026-12-23 14:51:00",
+      "category": "新闻",
+      "body": "Eurazeo已签署协议，将收购这家丹麦公司的多数股权。联合创始人兼首席执行官Michael Ferdinandsen将与Eurazeo共同再投资。丹麦哥本哈根，2026年12月23日 /PRNewswire/ -- Secomea是一家全球性……",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "7c0be141-f189-400f-83aa-24a3a9a0011c",
+      "title": "澳大利亚永久集团因一笔21.8亿澳元的收购案告吹，被KKR起诉",
+      "url": "https://fiapp.pro/zh/feed/7c0be141-f189-400f-83aa-24a3a9a0011c",
+      "published_at_utc": "2026-12-23T06:49:20Z",
+      "published_at_local": "2026-12-23 14:49:20",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "aebaae3f-1ada-4aca-9475-32c15556101d",
+      "title": "澳大利亚永久投资集团因一项已取消的21.8亿澳元交易面临KKR提起的诉讼",
+      "url": "https://fiapp.pro/zh/feed/aebaae3f-1ada-4aca-9475-32c15556101d",
+      "published_at_utc": "2026-12-23T06:49:20Z",
+      "published_at_local": "2026-12-23 14:49:20",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "993f8508-28f9-4847-b779-8c67b744940c",
+      "title": "2026年表现最佳的十大加密资产",
+      "url": "https://fiapp.pro/zh/feed/993f8508-28f9-4847-b779-8c67b744940c",
+      "published_at_utc": "2026-12-23T06:49:00Z",
+      "published_at_local": "2026-12-23 14:49:00",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "64477bf7-81aa-445e-956e-e8ba49f30cdf",
+      "title": "东京证券交易所行业分类排行榜：航空运输业跌幅最大",
+      "url": "https://fiapp.pro/zh/feed/64477bf7-81aa-445e-956e-e8ba49f30cdf",
+      "published_at_utc": "2026-12-23T06:45:21Z",
+      "published_at_local": "2026-12-23 14:45:21",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "805d7982-69e8-479c-b290-80d865755cb8",
+      "title": "东京外汇：美元兑日元持平，美元买盘持续",
+      "url": "https://fiapp.pro/zh/feed/805d7982-69e8-479c-b290-80d865755cb8",
+      "published_at_utc": "2026-12-23T06:45:21Z",
+      "published_at_local": "2026-12-23 14:45:21",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "f9fa54a5-64d1-4593-a915-2474e3441ab2",
+      "title": "12月23日日本国债市场：债券期货收于126日元94钱",
+      "url": "https://fiapp.pro/zh/feed/f9fa54a5-64d1-4593-a915-2474e3441ab2",
+      "published_at_utc": "2026-12-23T06:45:21Z",
+      "published_at_local": "2026-12-23 14:45:21",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "88eb7d94-41e9-4a0c-b759-9c2ea870e32b",
+      "title": "随着Palantir股价接近历史高点，是否值得买入？",
+      "url": "https://fiapp.pro/zh/feed/88eb7d94-41e9-4a0c-b759-9c2ea870e32b",
+      "published_at_utc": "2026-12-23T06:45:02Z",
+      "published_at_local": "2026-12-23 14:45:02",
+      "category": "快讯",
+      "body": "Palantir的股票在12月15日后的四个交易日中上涨了约16%，接近其创纪录的收盘价209.05美元。第三季度收入同比增长96%至23亿美元，营业收入几乎翻倍，美国商业收入增长148%。然而，美国商业剩余交易价值仅环比增长4%，是五个季度以来最小的增幅，管理层预计第四季度约有88%的增长，调整后的营业利润率接近62%，这意味着收益增长将越来越依赖于收入。以约145倍的市盈率和81倍的2027年估值，相比于标普500约17倍的市盈率，作者认为以207美元购买过于昂贵。",
+      "source": "",
+      "tickers": [
+        "PLTR"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "23a98126-dc41-4a25-978c-c0362fd78e53",
+      "title": "Claude 对比特币量子防御措施及其发现的漏洞进行审查",
+      "url": "https://fiapp.pro/zh/feed/23a98126-dc41-4a25-978c-c0362fd78e53",
+      "published_at_utc": "2026-12-23T06:43:02Z",
+      "published_at_local": "2026-12-23 14:43:02",
+      "category": "新闻",
+      "body": "审查指出，钱包可能绕过拟议中的保护措施，并警告称，一项设计不当的规则变更可能导致区块验证时间延长至原来的十倍。",
+      "source": "",
+      "tickers": [
+        "BTC"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "02e6f6ae-f996-4f76-9406-4284ac3c2ed5",
+      "title": "AI的尽头是玄学？ 硅谷科技精英正在迷上占星与灵媒！",
+      "url": "https://fiapp.pro/zh/feed/02e6f6ae-f996-4f76-9406-4284ac3c2ed5",
+      "published_at_utc": "2026-12-23T06:42:05.083000Z",
+      "published_at_local": "2026-12-23 14:42:05",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "7fc46c13-7338-4a04-80cd-36a31c233d73",
+      "title": "任务成功：Rocket Lab为Eta Space和NASA提供LOXSAT发射和航天器任务",
+      "url": "https://fiapp.pro/zh/feed/7fc46c13-7338-4a04-80cd-36a31c233d73",
+      "published_at_utc": "2026-12-23T06:35:00Z",
+      "published_at_local": "2026-12-23 14:35:00",
+      "category": "快讯",
+      "body": "Rocket Lab于2026年12月23日成功从新西兰发射了其Electron火箭，携带Eta Space的LOXSAT载荷，为NASA整合了Rocket Lab的Photon航天器总线。为期九个月的任务将测试微重力环境下液氧的流体管理，以验证技术用于月球和火星航天器的空间加油。Eta Space预计这些数据将支持其计划于2030年左右建立的Cryo-Dock低温推进剂仓库。Rocket Lab强调其垂直整合模式，为客户提供发射和航天器操作服务。",
+      "source": "",
+      "tickers": [
+        "RKLB"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "7b95952f-fa56-4287-bf4c-2d3910a9c135",
+      "title": "塞舌尔央行将第一季度关键利率维持在1.75%",
+      "url": "https://fiapp.pro/zh/feed/7b95952f-fa56-4287-bf4c-2d3910a9c135",
+      "published_at_utc": "2026-12-23T06:32:50Z",
+      "published_at_local": "2026-12-23 14:32:50",
+      "category": "新闻",
+      "body": "塞舌尔央行行长莎拉·劳埃德在首都维多利亚对记者表示，2027年第一季度，央行将基准利率维持在历史低位1.75%不变。",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "f045ccce-911d-4be6-a6ea-714380b4e64a",
+      "title": "腾讯、阿里巴巴股价上涨，英特尔公司AI芯片潜在交易规模或达220亿美元",
+      "url": "https://fiapp.pro/zh/feed/f045ccce-911d-4be6-a6ea-714380b4e64a",
+      "published_at_utc": "2026-12-23T06:32:22Z",
+      "published_at_local": "2026-12-23 14:32:22",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "BABA",
+        "INTC",
+        "TCEHY"
+      ],
+      "raw_kind": "news"
+    }
+  ],
+  "latest_fallback": [],
+  "notes": []
+}
