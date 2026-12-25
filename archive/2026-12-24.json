@@ -1,0 +1,836 @@
+{
+  "target_date": "2026-12-24",
+  "timezone": "Asia/Shanghai",
+  "fetched_at": "2026-12-25T15:19:12.978635+08:00",
+  "source_url": "https://fiapp.pro/zh",
+  "method": "api",
+  "total_scanned": 240,
+  "matched_count": 63,
+  "items": [
+    {
+      "id": "8856355d-0505-4fab-90b9-3703a0cba669",
+      "title": "单季利润创83.3万亿韩元纪录后，SK海力士(SKHY.US)拟2027年斥资100亿美元投向AI与半导体基金",
+      "url": "https://fiapp.pro/zh/feed/8856355d-0505-4fab-90b9-3703a0cba669",
+      "published_at_utc": "2026-12-24T07:18:20Z",
+      "published_at_local": "2026-12-24 15:18:20",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "SKHY"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "69193cdd-47c1-4037-a57c-d9da9bf7cf30",
+      "title": "苹果(AAPL.US)有望连涨四年！Yorkville Ives重申400美元目标价，看好消费者AI“收费站”定位",
+      "url": "https://fiapp.pro/zh/feed/69193cdd-47c1-4037-a57c-d9da9bf7cf30",
+      "published_at_utc": "2026-12-24T07:18:19Z",
+      "published_at_local": "2026-12-24 15:18:19",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "AAPL"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "b0fd4865-d291-4712-a1e3-a656f18ed4c1",
+      "title": "华尔街知名多头看好Anthropic(ANT.US)冲上200美元：新Claude守住定价权，但“容错空间已极小”",
+      "url": "https://fiapp.pro/zh/feed/b0fd4865-d291-4712-a1e3-a656f18ed4c1",
+      "published_at_utc": "2026-12-24T07:18:19Z",
+      "published_at_local": "2026-12-24 15:18:19",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "ANT"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "c50821c8-bdc3-49d7-86a0-a86af80758be",
+      "title": "招银国际：首予361度(01361)“买入”评级 目标价6.07港元",
+      "url": "https://fiapp.pro/zh/feed/c50821c8-bdc3-49d7-86a0-a86af80758be",
+      "published_at_utc": "2026-12-24T07:18:14Z",
+      "published_at_local": "2026-12-24 15:18:14",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "ab43934e-7076-461f-a8c0-12a0f5b8c63e",
+      "title": "OpenAI加强管控后恢复使用实验性AI模型EIM-1：智能体曾自行设定目标，无证据波及外部",
+      "url": "https://fiapp.pro/zh/feed/ab43934e-7076-461f-a8c0-12a0f5b8c63e",
+      "published_at_utc": "2026-12-24T07:18:14Z",
+      "published_at_local": "2026-12-24 15:18:14",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "de7e39d8-025f-4a16-94ca-7dc48d171a53",
+      "title": "华健未来-B(06132)12月24日斥资约29.03万港元回购1.3万股",
+      "url": "https://fiapp.pro/zh/feed/de7e39d8-025f-4a16-94ca-7dc48d171a53",
+      "published_at_utc": "2026-12-24T07:18:14Z",
+      "published_at_local": "2026-12-24 15:18:14",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "ef95e756-9fec-48ae-800c-f0ad1e6d8864",
+      "title": "首钢朗泽(02553)12月24日斥资约169.49万港元回购9.64万股",
+      "url": "https://fiapp.pro/zh/feed/ef95e756-9fec-48ae-800c-f0ad1e6d8864",
+      "published_at_utc": "2026-12-24T07:18:13Z",
+      "published_at_local": "2026-12-24 15:18:13",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "15f9f09b-61a6-4521-9b87-40f07bcc4c4f",
+      "title": "多点数智(02586)12月24日斥资约140.79万港元回购18.1万股",
+      "url": "https://fiapp.pro/zh/feed/15f9f09b-61a6-4521-9b87-40f07bcc4c4f",
+      "published_at_utc": "2026-12-24T07:18:13Z",
+      "published_at_local": "2026-12-24 15:18:13",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "af334305-9117-41b9-be32-422aa3ef0ff2",
+      "title": "捷利交易宝(03927)将于1月4日转主板上市，进阶资本市场新阶段",
+      "url": "https://fiapp.pro/zh/feed/af334305-9117-41b9-be32-422aa3ef0ff2",
+      "published_at_utc": "2026-12-24T07:18:13Z",
+      "published_at_local": "2026-12-24 15:18:13",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "b5919022-85b7-4a07-a90c-fe3cb3c63047",
+      "title": "出门问问(02438)授出400万股奖励股份",
+      "url": "https://fiapp.pro/zh/feed/b5919022-85b7-4a07-a90c-fe3cb3c63047",
+      "published_at_utc": "2026-12-24T07:18:13Z",
+      "published_at_local": "2026-12-24 15:18:13",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "6e0a5867-d7bb-4e13-ade0-36a623932277",
+      "title": "交易提示：美股周四提前收盘 周五因圣诞节休市一天",
+      "url": "https://fiapp.pro/zh/feed/6e0a5867-d7bb-4e13-ade0-36a623932277",
+      "published_at_utc": "2026-12-24T07:18:13Z",
+      "published_at_local": "2026-12-24 15:18:13",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "110c079b-b194-4383-98ca-cf9e69911d25",
+      "title": "英伟达股票真的会跌至每股62美元吗？",
+      "url": "https://fiapp.pro/zh/feed/110c079b-b194-4383-98ca-cf9e69911d25",
+      "published_at_utc": "2026-12-24T07:17:01Z",
+      "published_at_local": "2026-12-24 15:17:01",
+      "category": "快讯",
+      "body": "文章探讨英伟达（NVDA）是否可能跌至每股约62美元，这大约是其每股收益再次下降55%时的交易价格，与2023财年时的情况类似，当时市盈率保持不变。之前的下跌是由于游戏芯片销售下降、库存过剩费用以及在未完成的Arm收购上损失了13.5亿美元所致。英伟达有3900亿美元的芯片供应和制造采购承诺，因此大客户需求的下降可能导致类似的损失。然而，英伟达如今的运营利润率更高，库存费用较小，因此作者不认为会重复出现类似的下滑或跌至62美元的情况。",
+      "source": "",
+      "tickers": [
+        "ARM",
+        "NVDA"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "8c80031b-e903-4052-8c5b-5f1a21990758",
+      "title": "日经平均指数反弹，对美国半导体限制措施的担忧减弱，买盘扩大",
+      "url": "https://fiapp.pro/zh/feed/8c80031b-e903-4052-8c5b-5f1a21990758",
+      "published_at_utc": "2026-12-24T07:15:19Z",
+      "published_at_local": "2026-12-24 15:15:19",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "c2141aa9-dd11-477f-b685-587364d3f114",
+      "title": "学情——“Re就活Agent”截至2026年10月财年的录用决定人数较上一财年增长至120.0%",
+      "url": "https://fiapp.pro/zh/feed/c2141aa9-dd11-477f-b685-587364d3f114",
+      "published_at_utc": "2026-12-24T07:15:19Z",
+      "published_at_local": "2026-12-24 15:15:19",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "d6926b22-f691-423a-848a-719e780fff6f",
+      "title": "东京外汇：美元兑日元小幅走高，午后逐步上涨",
+      "url": "https://fiapp.pro/zh/feed/d6926b22-f691-423a-848a-719e780fff6f",
+      "published_at_utc": "2026-12-24T07:15:19Z",
+      "published_at_local": "2026-12-24 15:15:19",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "134ba91a-9a4d-462e-afd9-f0f22cf96f12",
+      "title": "1800人参与在阿尔蔡建设礼来工厂",
+      "url": "https://fiapp.pro/zh/feed/134ba91a-9a4d-462e-afd9-f0f22cf96f12",
+      "published_at_utc": "2026-12-24T07:15:08Z",
+      "published_at_local": "2026-12-24 15:15:08",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "LLY"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "b8f43206-d481-4534-9ab2-5c7770293319",
+      "title": "如今令赖因霍尔德·沃尔特感到困扰的基督教节日现象",
+      "url": "https://fiapp.pro/zh/feed/b8f43206-d481-4534-9ab2-5c7770293319",
+      "published_at_utc": "2026-12-24T07:15:08Z",
+      "published_at_local": "2026-12-24 15:15:08",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "02e14007-ef5e-4ccd-8c9d-f195720f15b0",
+      "title": "儿童补贴上调推迟——绿党要求作出承诺",
+      "url": "https://fiapp.pro/zh/feed/02e14007-ef5e-4ccd-8c9d-f195720f15b0",
+      "published_at_utc": "2026-12-24T07:15:07Z",
+      "published_at_local": "2026-12-24 15:15:07",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "6d6bc2c7-09f6-423a-9397-d1e8a370e6c8",
+      "title": "韦伯敦促执政联盟高层：“管好你们自己”",
+      "url": "https://fiapp.pro/zh/feed/6d6bc2c7-09f6-423a-9397-d1e8a370e6c8",
+      "published_at_utc": "2026-12-24T07:15:07Z",
+      "published_at_local": "2026-12-24 15:15:07",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "46cb22ee-02e1-4b80-88aa-ca1c6f8af212",
+      "title": "OpenAI首席执行官希望美国政府机构监管人工智能",
+      "url": "https://fiapp.pro/zh/feed/46cb22ee-02e1-4b80-88aa-ca1c6f8af212",
+      "published_at_utc": "2026-12-24T07:15:06Z",
+      "published_at_local": "2026-12-24 15:15:06",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "7bd0a733-46a7-4046-99aa-2ed02a942343",
+      "title": "创纪录：一年内新增超过100万辆SUV",
+      "url": "https://fiapp.pro/zh/feed/7bd0a733-46a7-4046-99aa-2ed02a942343",
+      "published_at_utc": "2026-12-24T07:15:06Z",
+      "published_at_local": "2026-12-24 15:15:06",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "4aa98400-84c3-4964-a5b6-32db59d22071",
+      "title": "欧盟预算：欧洲人民党主席韦伯警告不要进一步削减预算",
+      "url": "https://fiapp.pro/zh/feed/4aa98400-84c3-4964-a5b6-32db59d22071",
+      "published_at_utc": "2026-12-24T07:15:05Z",
+      "published_at_local": "2026-12-24 15:15:05",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "8dfc3eef-d72b-48c9-911b-56574b7a2f8b",
+      "title": "北莱茵-威斯特法伦州新投运227台风力发电机组",
+      "url": "https://fiapp.pro/zh/feed/8dfc3eef-d72b-48c9-911b-56574b7a2f8b",
+      "published_at_utc": "2026-12-24T07:15:05Z",
+      "published_at_local": "2026-12-24 15:15:05",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "00696555-e05f-48ee-a78f-f4856f02791b",
+      "title": "庇护诉讼需要更多时间",
+      "url": "https://fiapp.pro/zh/feed/00696555-e05f-48ee-a78f-f4856f02791b",
+      "published_at_utc": "2026-12-24T07:15:04Z",
+      "published_at_local": "2026-12-24 15:15:04",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "46f44931-0096-4a06-ac6f-506be8418985",
+      "title": "美国与中国围绕芯片和稀土玩起“停火还是冒险”的游戏",
+      "url": "https://fiapp.pro/zh/feed/46f44931-0096-4a06-ac6f-506be8418985",
+      "published_at_utc": "2026-12-24T07:10:58Z",
+      "published_at_local": "2026-12-24 15:10:58",
+      "category": "新闻",
+      "body": "《Insight with Haslinda Amin》是一档每日新闻节目，通过深度、高规格的访谈和分析，为观众全面呈现重要新闻。节目邀请来自商业、金融、政治和文化领域的杰出领袖。（来源：彭博社）",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "4bc1280d-eda4-4aef-87e2-4352f757d20f",
+      "title": "印度放宽与中国及邻国相关的外国投资规则",
+      "url": "https://fiapp.pro/zh/feed/4bc1280d-eda4-4aef-87e2-4352f757d20f",
+      "published_at_utc": "2026-12-24T07:10:05Z",
+      "published_at_local": "2026-12-24 15:10:05",
+      "category": "新闻",
+      "body": "印度放宽了对来自中国及其他邻国的投资所适用的信息披露规定，以吸引海外资本并增强国内制造业实力。",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "7685b891-fe71-4acb-8b2e-788906aa62c5",
+      "title": "A股收评：科创50指数震荡拉升涨超1%，人形机器人概念爆发",
+      "url": "https://fiapp.pro/zh/feed/7685b891-fe71-4acb-8b2e-788906aa62c5",
+      "published_at_utc": "2026-12-24T07:06:24.834000Z",
+      "published_at_local": "2026-12-24 15:06:24",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "5cdb45c3-3663-4699-b125-2bf3fbe64513",
+      "title": "美国与中国延长贸易休战期，阿联酋退出与特朗普有关联的加密货币投资",
+      "url": "https://fiapp.pro/zh/feed/5cdb45c3-3663-4699-b125-2bf3fbe64513",
+      "published_at_utc": "2026-12-24T07:05:37Z",
+      "published_at_local": "2026-12-24 15:05:37",
+      "category": "新闻",
+      "body": "《中东与非洲视野》每日聚焦全球增长最快的地区之一。我们在迪拜为您带来全球市场最新动态与分析，以及引人关注的专访，重点关注中东和非洲地区。无论您是在海湾地区前往办公室、在香港享用午餐，还是在伦敦或约翰内斯堡开启新的一天，都能收听更多精彩内容。（来源：彭博社）",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "9ee63bbc-d5ca-4dfc-9415-1aade2f9972e",
+      "title": "Travelzoo欢迎圣诞老人加入俱乐部，成为最新会员",
+      "url": "https://fiapp.pro/zh/feed/9ee63bbc-d5ca-4dfc-9415-1aade2f9972e",
+      "published_at_utc": "2026-12-24T07:05:00Z",
+      "published_at_local": "2026-12-24 15:05:00",
+      "category": "新闻",
+      "body": "纽约、伦敦和柏林，2026年12月24日 /PRNewswire/ -- 旅行爱好者俱乐部 Travelzoo®（纳斯达克股票代码：TZOO）的首席会员官 Christina Ciocca，平安夜在机场偶遇圣诞老人时，简直不敢相信自己的眼睛。视频：……",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "bbd18947-8e45-4afe-a66a-78e424c610b9",
+      "title": "伊朗战争推高油价，西方石油公司今年利润或超2000亿美元",
+      "url": "https://fiapp.pro/zh/feed/bbd18947-8e45-4afe-a66a-78e424c610b9",
+      "published_at_utc": "2026-12-24T07:00:55Z",
+      "published_at_local": "2026-12-24 15:00:55",
+      "category": "新闻",
+      "body": "油价和天然气价格大幅上涨后，八家大型公司预计利润将超过去年的两倍\n\n唐纳德·特朗普对伊朗发动战争引发油价飙升，西方石油公司今年预计将获得超过2000亿美元（1550亿英镑）的利润。\n\n包括壳牌和美国巨头埃克森美孚在内的八家上市石油公司，预计2026年利润将达到2180亿美元，超过2025年1040亿美元的两倍。去年，石油市场录得新冠疫情以来最大年度跌幅。继续阅读……",
+      "source": "",
+      "tickers": [
+        "XOM"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "33e55951-56a3-41fe-92f2-363d68240870",
+      "title": "日产汽车、ES-CON、河西工业等",
+      "url": "https://fiapp.pro/zh/feed/33e55951-56a3-41fe-92f2-363d68240870",
+      "published_at_utc": "2026-12-24T07:00:19Z",
+      "published_at_local": "2026-12-24 15:00:19",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "2e87e05d-ba87-4ad8-a1b9-22b7458348dc",
+      "title": "新兴市场股票速览：Virtualex急剧上涨，estie涨停",
+      "url": "https://fiapp.pro/zh/feed/2e87e05d-ba87-4ad8-a1b9-22b7458348dc",
+      "published_at_utc": "2026-12-24T07:00:19Z",
+      "published_at_local": "2026-12-24 15:00:19",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "ef4322b4-3d6e-416a-a9e0-3bfe914c9fcc",
+      "title": "伊莎贝尔·施纳贝尔：接受《法兰克福汇报》专访",
+      "url": "https://fiapp.pro/zh/feed/ef4322b4-3d6e-416a-a9e0-3bfe914c9fcc",
+      "published_at_utc": "2026-12-24T07:00:00Z",
+      "published_at_local": "2026-12-24 15:00:00",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "0bc868ad-8441-479b-bb15-55c926d8aaef",
+      "title": "【东京证券交易所】每日价格限制将扩大：1项",
+      "url": "https://fiapp.pro/zh/feed/0bc868ad-8441-479b-bb15-55c926d8aaef",
+      "published_at_utc": "2026-12-24T06:45:00Z",
+      "published_at_local": "2026-12-24 14:45:00",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "a5087cc5-78f5-4101-8e86-69d3a193ab80",
+      "title": "[TOCOM] 自2027财年起电力期货合约的详细信息",
+      "url": "https://fiapp.pro/zh/feed/a5087cc5-78f5-4101-8e86-69d3a193ab80",
+      "published_at_utc": "2026-12-24T06:00:00Z",
+      "published_at_local": "2026-12-24 14:00:00",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "c436ffb0-9ed3-4a68-a2dd-e27fa18f5cce",
+      "title": "ECA2026-985 - 关于 Varonis Systems, Inc.（VRNS）合并的相关信息",
+      "url": "https://fiapp.pro/zh/feed/c436ffb0-9ed3-4a68-a2dd-e27fa18f5cce",
+      "published_at_utc": "2026-12-23T23:03:00Z",
+      "published_at_local": "2026-12-24 07:03:00",
+      "category": "快讯",
+      "body": "新闻类别：警报\n市场\n须知事项\n股权公司行动警报\n#2026-985\n纳斯达克股票市场",
+      "source": "",
+      "tickers": [
+        "VRNS"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "02d5f04b-a528-44d6-a2be-db219ad684aa",
+      "title": "【东证】MediciNova, Inc.（代码：4875）基准价格变更",
+      "url": "https://fiapp.pro/zh/feed/02d5f04b-a528-44d6-a2be-db219ad684aa",
+      "published_at_utc": "2026-12-23T23:00:00Z",
+      "published_at_local": "2026-12-24 07:00:00",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "ad510fba-4f44-4832-8656-c6af92ad171e",
+      "title": "IONS 提交 SEC 8K 文件（条款 1.01, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/ad510fba-4f44-4832-8656-c6af92ad171e",
+      "published_at_utc": "2026-12-23T22:27:01Z",
+      "published_at_local": "2026-12-24 06:27:01",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001140361-26-049478",
+      "source": "",
+      "tickers": [
+        "IONS"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "9df3cfb6-1f79-4184-85f6-a596fdba44e4",
+      "title": "SLVM 提交 SEC 8K 文件（条款 1.01, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/9df3cfb6-1f79-4184-85f6-a596fdba44e4",
+      "published_at_utc": "2026-12-23T22:15:39Z",
+      "published_at_local": "2026-12-24 06:15:39",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001193125-26-508813",
+      "source": "",
+      "tickers": [
+        "SLVM"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "0b3aac9f-4e88-4d8d-9127-97bc8b2454b6",
+      "title": "GSHD 提交 SEC 8K 文件（条款 2.02, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/0b3aac9f-4e88-4d8d-9127-97bc8b2454b6",
+      "published_at_utc": "2026-12-23T22:12:55Z",
+      "published_at_local": "2026-12-24 06:12:55",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001726978-26-000103",
+      "source": "",
+      "tickers": [
+        "GSHD"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "fcd0a4e6-35d5-4283-81a4-af36254648b8",
+      "title": "AR 提交 SEC 8K 文件（条款 5.02）",
+      "url": "https://fiapp.pro/zh/feed/fcd0a4e6-35d5-4283-81a4-af36254648b8",
+      "published_at_utc": "2026-12-23T22:07:54Z",
+      "published_at_local": "2026-12-24 06:07:54",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001104659-26-140668",
+      "source": "",
+      "tickers": [
+        "AR"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "2da39b00-93e8-4ab8-b433-8f1ab8322328",
+      "title": "AMPG 提交 SEC 8K 文件（条款 3.02）",
+      "url": "https://fiapp.pro/zh/feed/2da39b00-93e8-4ab8-b433-8f1ab8322328",
+      "published_at_utc": "2026-12-23T22:00:25Z",
+      "published_at_local": "2026-12-24 06:00:25",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001493152-26-058202",
+      "source": "",
+      "tickers": [
+        "AMPG"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "cbb476f2-d81b-49f3-a36a-9f7febba1fb3",
+      "title": "CHD 提交 SEC 8K 文件（条款 5.02）",
+      "url": "https://fiapp.pro/zh/feed/cbb476f2-d81b-49f3-a36a-9f7febba1fb3",
+      "published_at_utc": "2026-12-23T22:00:08Z",
+      "published_at_local": "2026-12-24 06:00:08",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001193125-26-508751",
+      "source": "",
+      "tickers": [
+        "CHD"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "01167e6d-7379-4c56-aadf-fd8256dee6d6",
+      "title": "WHD 提交 SEC 8K 文件（条款 1.01, 2.03, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/01167e6d-7379-4c56-aadf-fd8256dee6d6",
+      "published_at_utc": "2026-12-23T21:59:54Z",
+      "published_at_local": "2026-12-24 05:59:54",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001628280-26-081173",
+      "source": "",
+      "tickers": [
+        "WHD"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "980f62b2-c626-4c5b-b633-322d4ec2d2d0",
+      "title": "JEF 提交 SEC 8K 文件（条款 5.02）",
+      "url": "https://fiapp.pro/zh/feed/980f62b2-c626-4c5b-b633-322d4ec2d2d0",
+      "published_at_utc": "2026-12-23T21:49:20Z",
+      "published_at_local": "2026-12-24 05:49:20",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001140361-26-049464",
+      "source": "",
+      "tickers": [
+        "JEF"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "26b435d6-be65-4141-971d-e69e86f31498",
+      "title": "WYNN 提交 SEC 8K 文件（条款 5.02）",
+      "url": "https://fiapp.pro/zh/feed/26b435d6-be65-4141-971d-e69e86f31498",
+      "published_at_utc": "2026-12-23T21:41:54Z",
+      "published_at_local": "2026-12-24 05:41:54",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001174922-26-000083",
+      "source": "",
+      "tickers": [
+        "WYNN"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "359d6e1c-b6e3-477e-8480-a6a64805445c",
+      "title": "GSHD 提交 SEC 8K 文件（条款 5.02, 7.01, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/359d6e1c-b6e3-477e-8480-a6a64805445c",
+      "published_at_utc": "2026-12-23T21:39:10Z",
+      "published_at_local": "2026-12-24 05:39:10",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001726978-26-000095",
+      "source": "",
+      "tickers": [
+        "GSHD"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "b82bceac-e984-4228-94da-8c63d6289299",
+      "title": "AVTR 提交 SEC 8K 文件（条款 2.06, 7.01, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/b82bceac-e984-4228-94da-8c63d6289299",
+      "published_at_utc": "2026-12-23T21:33:11Z",
+      "published_at_local": "2026-12-24 05:33:11",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001628280-26-081155",
+      "source": "",
+      "tickers": [
+        "AVTR"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "c007fe76-638f-4a94-a2e1-d6622f743076",
+      "title": "CLW 提交 SEC 8K 文件（条款 1.01, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/c007fe76-638f-4a94-a2e1-d6622f743076",
+      "published_at_utc": "2026-12-23T21:33:09Z",
+      "published_at_local": "2026-12-24 05:33:09",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001628280-26-081156",
+      "source": "",
+      "tickers": [
+        "CLW"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "10342869-53d2-43cd-bc63-be10fcd5a960",
+      "title": "BCAX 提交 SEC 8K 文件（条款 1.01）",
+      "url": "https://fiapp.pro/zh/feed/10342869-53d2-43cd-bc63-be10fcd5a960",
+      "published_at_utc": "2026-12-23T21:31:07Z",
+      "published_at_local": "2026-12-24 05:31:07",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0002023658-26-000008",
+      "source": "",
+      "tickers": [
+        "BCAX"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "0df1f2ea-a059-41a6-9142-c09e44bc2a3f",
+      "title": "TRLV 提交 SEC 8K 文件（条款 5.02）",
+      "url": "https://fiapp.pro/zh/feed/0df1f2ea-a059-41a6-9142-c09e44bc2a3f",
+      "published_at_utc": "2026-12-23T21:31:07Z",
+      "published_at_local": "2026-12-24 05:31:07",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001754195-26-000103",
+      "source": "",
+      "tickers": [
+        "TRLV"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "595d22e1-1c50-4b24-802d-665a16e1fed6",
+      "title": "ANGX 提交 SEC 8K 文件（条款 5.02）",
+      "url": "https://fiapp.pro/zh/feed/595d22e1-1c50-4b24-802d-665a16e1fed6",
+      "published_at_utc": "2026-12-23T21:30:36Z",
+      "published_at_local": "2026-12-24 05:30:36",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001865200-26-000129",
+      "source": "",
+      "tickers": [
+        "ANGX"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "c6e099cc-d40c-4015-8e6c-cc7041d6877f",
+      "title": "FTH 提交 SEC 8K 文件（条款 5.02）",
+      "url": "https://fiapp.pro/zh/feed/c6e099cc-d40c-4015-8e6c-cc7041d6877f",
+      "published_at_utc": "2026-12-23T21:24:52Z",
+      "published_at_local": "2026-12-24 05:24:52",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001193125-26-508627",
+      "source": "",
+      "tickers": [
+        "FTH"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "5c68a3b1-44cd-4c93-bd3f-96417dab1351",
+      "title": "ADT 提交 SEC 8K 文件（条款 8.01）",
+      "url": "https://fiapp.pro/zh/feed/5c68a3b1-44cd-4c93-bd3f-96417dab1351",
+      "published_at_utc": "2026-12-23T21:21:59Z",
+      "published_at_local": "2026-12-24 05:21:59",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001628280-26-081143",
+      "source": "",
+      "tickers": [
+        "ADT"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "aba6aba9-fc1b-47b1-a58b-f4a5a0c7b0d2",
+      "title": "CACI 提交 SEC 8K 文件（条款 1.01, 2.03, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/aba6aba9-fc1b-47b1-a58b-f4a5a0c7b0d2",
+      "published_at_utc": "2026-12-23T21:20:18Z",
+      "published_at_local": "2026-12-24 05:20:18",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001628280-26-081141",
+      "source": "",
+      "tickers": [
+        "CACI"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "104ef65b-1ed9-4027-a7cb-79486a458981",
+      "title": "SATL 提交 SEC 8K 文件（条款 5.02, 7.01, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/104ef65b-1ed9-4027-a7cb-79486a458981",
+      "published_at_utc": "2026-12-23T21:18:03Z",
+      "published_at_local": "2026-12-24 05:18:03",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001874315-26-000062",
+      "source": "",
+      "tickers": [
+        "SATL"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "315b950a-9547-4c91-b2fe-dd35bd15b4a4",
+      "title": "MORN 提交 SEC 8K 文件（条款 7.01, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/315b950a-9547-4c91-b2fe-dd35bd15b4a4",
+      "published_at_utc": "2026-12-23T21:17:39Z",
+      "published_at_local": "2026-12-24 05:17:39",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001289419-26-000062",
+      "source": "",
+      "tickers": [
+        "MORN"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "deedbd91-3517-497f-b6d3-d365ec19a66b",
+      "title": "AIR 提交 SEC 8K 文件（条款 9.01）",
+      "url": "https://fiapp.pro/zh/feed/deedbd91-3517-497f-b6d3-d365ec19a66b",
+      "published_at_utc": "2026-12-23T21:17:22Z",
+      "published_at_local": "2026-12-24 05:17:22",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001104659-26-140617",
+      "source": "",
+      "tickers": [
+        "AIR"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "09bb5b36-c93b-4594-bd13-0ed6b5c1908a",
+      "title": "CDRE 提交 SEC 8K 文件（条款 5.02, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/09bb5b36-c93b-4594-bd13-0ed6b5c1908a",
+      "published_at_utc": "2026-12-23T21:15:42Z",
+      "published_at_local": "2026-12-24 05:15:42",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001104659-26-140614",
+      "source": "",
+      "tickers": [
+        "CDRE"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "c4f3da8f-5da1-47d2-8ce8-712c4885515c",
+      "title": "NKTR 提交 SEC 8K 文件（条款 5.02）",
+      "url": "https://fiapp.pro/zh/feed/c4f3da8f-5da1-47d2-8ce8-712c4885515c",
+      "published_at_utc": "2026-12-23T21:15:31Z",
+      "published_at_local": "2026-12-24 05:15:31",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001213900-26-132483",
+      "source": "",
+      "tickers": [
+        "NKTR"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "b0e63814-8020-4176-9fed-25d37b7f7c72",
+      "title": "IDCC 提交 SEC 8K 文件（条款 1.01, 3.02）",
+      "url": "https://fiapp.pro/zh/feed/b0e63814-8020-4176-9fed-25d37b7f7c72",
+      "published_at_utc": "2026-12-23T21:11:18Z",
+      "published_at_local": "2026-12-24 05:11:18",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001405495-26-000090",
+      "source": "",
+      "tickers": [
+        "IDCC"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "2936dbc1-6d61-46e1-b411-6c91c8ed43ec",
+      "title": "BILL 提交 SEC 8K 文件（条款 5.02, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/2936dbc1-6d61-46e1-b411-6c91c8ed43ec",
+      "published_at_utc": "2026-12-23T21:10:30Z",
+      "published_at_local": "2026-12-24 05:10:30",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001628280-26-081127",
+      "source": "",
+      "tickers": [
+        "BILL"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "0d958af0-8c2b-488c-b36c-66657e67a278",
+      "title": "SBGI 提交 SEC 8K 文件（条款 2.01, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/0d958af0-8c2b-488c-b36c-66657e67a278",
+      "published_at_utc": "2026-12-23T21:10:29Z",
+      "published_at_local": "2026-12-24 05:10:29",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-23 · 编号 0001971213-26-000056",
+      "source": "",
+      "tickers": [
+        "SBGI"
+      ],
+      "raw_kind": "sec_8k"
+    }
+  ],
+  "latest_fallback": [],
+  "notes": []
+}
