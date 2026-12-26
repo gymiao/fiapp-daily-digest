@@ -1,0 +1,427 @@
+{
+  "target_date": "2026-12-25",
+  "timezone": "Asia/Shanghai",
+  "fetched_at": "2026-12-26T15:01:36.288747+08:00",
+  "source_url": "https://fiapp.pro/zh",
+  "method": "api",
+  "total_scanned": 200,
+  "matched_count": 33,
+  "items": [
+    {
+      "id": "567381ba-59ea-4b61-b76b-4b2a9fadc5d4",
+      "title": "【东京证券交易所】指定为受监管证券（确认）：不动泰特拉株式会社",
+      "url": "https://fiapp.pro/zh/feed/567381ba-59ea-4b61-b76b-4b2a9fadc5d4",
+      "published_at_utc": "2026-12-25T07:40:00Z",
+      "published_at_local": "2026-12-25 15:40:00",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "5207d6e3-0328-499b-903c-28f45bc5b518",
+      "title": "政府将内阁宣传室相关经费列为61亿日元，超过本年度预算的8倍",
+      "url": "https://fiapp.pro/zh/feed/5207d6e3-0328-499b-903c-28f45bc5b518",
+      "published_at_utc": "2026-12-25T07:00:54Z",
+      "published_at_local": "2026-12-25 15:00:54",
+      "category": "新闻",
+      "body": "政府在下一年度预算案中，将内阁宣传室相关经费列为61亿日元，金额超过本年度初始预算的8倍。",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "a6a807e0-f55f-4bc8-95ca-932401ed82f4",
+      "title": "洋工程、小林制药、Secarite等",
+      "url": "https://fiapp.pro/zh/feed/a6a807e0-f55f-4bc8-95ca-932401ed82f4",
+      "published_at_utc": "2026-12-25T07:00:19Z",
+      "published_at_local": "2026-12-25 15:00:19",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "22b14cf0-ebbb-40dd-bb6f-0de3c02e4b49",
+      "title": "日经平均指数回落，以半导体相关股票为中心，卖盘占据优势",
+      "url": "https://fiapp.pro/zh/feed/22b14cf0-ebbb-40dd-bb6f-0de3c02e4b49",
+      "published_at_utc": "2026-12-25T07:00:19Z",
+      "published_at_local": "2026-12-25 15:00:19",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "edd60264-d097-46e5-a540-f562218c53f7",
+      "title": "Primo GHD——以员工为主体的跨部门内部活动将于2027年迎来20周年；中期经营计划推动人才培养与留任",
+      "url": "https://fiapp.pro/zh/feed/edd60264-d097-46e5-a540-f562218c53f7",
+      "published_at_utc": "2026-12-25T07:00:18Z",
+      "published_at_local": "2026-12-25 15:00:18",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "67829549-1b38-4c30-8a6b-ac2539333bbf",
+      "title": "Broadleaf——公布测算结果：到2028年营业利润将增长至两倍以上，并通过全面转向AI驱动开发等举措进一步提升业绩",
+      "url": "https://fiapp.pro/zh/feed/67829549-1b38-4c30-8a6b-ac2539333bbf",
+      "published_at_utc": "2026-12-25T07:00:17Z",
+      "published_at_local": "2026-12-25 15:00:17",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "cb397d16-384e-4215-b67e-09a5c200882f",
+      "title": "石油交易商如何将霍尔木兹海峡封锁变成创纪录的奖金",
+      "url": "https://fiapp.pro/zh/feed/cb397d16-384e-4215-b67e-09a5c200882f",
+      "published_at_utc": "2026-12-25T07:00:04Z",
+      "published_at_local": "2026-12-25 15:00:04",
+      "category": "新闻",
+      "body": "对驾车者而言，去加油站加油的这一年堪称黑暗；对石油贸易而言，却是黄金时代。大型交易商赚取的历史性巨额利润，既得益于中东战争推高油价，也来自一些特别操作，例如在委内瑞拉开展的业务。",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "10267ba1-0754-4838-8245-5e19e0f4197e",
+      "title": "下一年度整备新干线项目费用超过3900亿日元，国家负担部分为803亿日元",
+      "url": "https://fiapp.pro/zh/feed/10267ba1-0754-4838-8245-5e19e0f4197e",
+      "published_at_utc": "2026-12-25T06:58:42Z",
+      "published_at_local": "2026-12-25 14:58:42",
+      "category": "新闻",
+      "body": "政府宣布，下一年度整备新干线项目的总费用将超过3900亿日元，其中包括国家、沿线地方政府以及各家JR公司的负担。",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "c9c7aab0-9960-4d18-a10d-2b7055561877",
+      "title": "Coinbase 将预测市场加入其 AI 代理平台",
+      "url": "https://fiapp.pro/zh/feed/c9c7aab0-9960-4d18-a10d-2b7055561877",
+      "published_at_utc": "2026-12-25T06:54:24Z",
+      "published_at_local": "2026-12-25 14:54:24",
+      "category": "新闻",
+      "body": "截至 12 月 23 日，所有符合条件的美国客户都可以在聊天中询问其代理各种事件发生的概率信息，并根据这些事件进行交易。该公司宣布，用户可以通过 Coinbase for Agents 实现这一功能。该功能于 6 月 11 日上线，目前已涵盖加密货币、期权和期货……",
+      "source": "",
+      "tickers": [
+        "COIN"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "8ad5bff9-0c3e-44a8-9b4e-661f11457c44",
+      "title": "日本将在2027财年投入创纪录的785亿美元用于国防",
+      "url": "https://fiapp.pro/zh/feed/8ad5bff9-0c3e-44a8-9b4e-661f11457c44",
+      "published_at_utc": "2026-12-25T06:47:54Z",
+      "published_at_local": "2026-12-25 14:47:54",
+      "category": "新闻",
+      "body": "日本防卫省计划在4月开始的财年支出约12.7万亿日元（785亿美元），以落实首相高市早苗将安全支出提升至前所未有水平的计划。",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "deeb8ce5-5144-47d8-97c2-bc0106a49f1c",
+      "title": "中国拟禁止制造、销售甚至储存比特币矿机",
+      "url": "https://fiapp.pro/zh/feed/deeb8ce5-5144-47d8-97c2-bc0106a49f1c",
+      "published_at_utc": "2026-12-25T06:45:19Z",
+      "published_at_local": "2026-12-25 14:45:19",
+      "category": "新闻",
+      "body": "拟议规则将把制造、储存和维修矿机也归类为挖矿本身，这让客户遍布全球的中国供应商面临诸多疑问。",
+      "source": "",
+      "tickers": [
+        "BTC"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "0950a61a-2eaf-412a-8076-16caca25062c",
+      "title": "东京证券交易所行业分类涨跌幅排名：有色金属跌幅居首",
+      "url": "https://fiapp.pro/zh/feed/0950a61a-2eaf-412a-8076-16caca25062c",
+      "published_at_utc": "2026-12-25T06:45:18Z",
+      "published_at_local": "2026-12-25 14:45:18",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "b70416b4-c384-4431-b3d9-114fb636e84d",
+      "title": "新兴市场股票摘要：GLOE和F-Force G涨停",
+      "url": "https://fiapp.pro/zh/feed/b70416b4-c384-4431-b3d9-114fb636e84d",
+      "published_at_utc": "2026-12-25T06:45:18Z",
+      "published_at_local": "2026-12-25 14:45:18",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "56717457-aad4-4e44-8480-ebba8323b65e",
+      "title": "12月25日日本国债市场：债券期货收于126日元98钱",
+      "url": "https://fiapp.pro/zh/feed/56717457-aad4-4e44-8480-ebba8323b65e",
+      "published_at_utc": "2026-12-25T06:45:17Z",
+      "published_at_local": "2026-12-25 14:45:17",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "97c1d982-76e4-42ef-9772-7fd61b1aa46c",
+      "title": "[东京证券交易所]关于摘牌等事项的决定：OOKABE GLASS CO.,LTD.",
+      "url": "https://fiapp.pro/zh/feed/97c1d982-76e4-42ef-9772-7fd61b1aa46c",
+      "published_at_utc": "2026-12-25T06:45:00Z",
+      "published_at_local": "2026-12-25 14:45:00",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "97a0ab16-b679-45ab-8ef7-94b9afecc375",
+      "title": "Gate 发布最新储备金报告：整体覆盖率达 114%，BTC 用户资产较上期增长超 20%",
+      "url": "https://fiapp.pro/zh/feed/97a0ab16-b679-45ab-8ef7-94b9afecc375",
+      "published_at_utc": "2026-12-25T06:39:44.393000Z",
+      "published_at_local": "2026-12-25 14:39:44",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "BTC"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "e02ddbcb-a583-4986-9888-4a36c7589432",
+      "title": "310亿美元销售由卖断转租赁!分析师：英伟达(NVDA.US)营收短期预计降3.3%，回报或待2032财年转正",
+      "url": "https://fiapp.pro/zh/feed/e02ddbcb-a583-4986-9888-4a36c7589432",
+      "published_at_utc": "2026-12-25T06:39:14Z",
+      "published_at_local": "2026-12-25 14:39:14",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "NVDA"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "dcfd2d9c-a783-4cd4-a504-520ee7e6248a",
+      "title": "浙商证券：维持吉利汽车(00175)“买入”评级 欧洲本地化布局再落一子 全球化战略加速向纵深推进",
+      "url": "https://fiapp.pro/zh/feed/dcfd2d9c-a783-4cd4-a504-520ee7e6248a",
+      "published_at_utc": "2026-12-25T06:39:09Z",
+      "published_at_local": "2026-12-25 14:39:09",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "32e33601-9e65-4dd2-9d17-b5107c1e1fdd",
+      "title": "物理AI走向执行层 拿森科技(02261)拓展运动控制边界",
+      "url": "https://fiapp.pro/zh/feed/32e33601-9e65-4dd2-9d17-b5107c1e1fdd",
+      "published_at_utc": "2026-12-25T06:39:08Z",
+      "published_at_local": "2026-12-25 14:39:08",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "92834f9c-dced-4b2e-a820-32760daef6a9",
+      "title": "九方智投旗下产品财搭子首个主动式投资Personal Agent“大发”正式发布",
+      "url": "https://fiapp.pro/zh/feed/92834f9c-dced-4b2e-a820-32760daef6a9",
+      "published_at_utc": "2026-12-25T06:39:08Z",
+      "published_at_local": "2026-12-25 14:39:08",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "66bdc287-3e55-436d-a457-7a60c35bd7db",
+      "title": "东京外汇：美元兑日元涨势受阻，在162日元关口前徘徊",
+      "url": "https://fiapp.pro/zh/feed/66bdc287-3e55-436d-a457-7a60c35bd7db",
+      "published_at_utc": "2026-12-25T06:30:18Z",
+      "published_at_local": "2026-12-25 14:30:18",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "097e62e9-050e-4e27-b5dc-47db346bc8eb",
+      "title": "Hack VC 2027 年展望：AI 增长受制于电力，隐私成为刚需，股票代币化加速",
+      "url": "https://fiapp.pro/zh/feed/097e62e9-050e-4e27-b5dc-47db346bc8eb",
+      "published_at_utc": "2026-12-25T06:22:00Z",
+      "published_at_local": "2026-12-25 14:22:00",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "39d1395f-8bc5-4796-8d4d-b9aacf3bd965",
+      "title": "中国计划在2027年增加政府支出，以支撑经济增长",
+      "url": "https://fiapp.pro/zh/feed/39d1395f-8bc5-4796-8d4d-b9aacf3bd965",
+      "published_at_utc": "2026-12-25T06:19:49Z",
+      "published_at_local": "2026-12-25 14:19:49",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "e787012c-cf81-40e0-a549-a1fcae6a431b",
+      "title": "新日本建设：凭借自产自销一体化体系及建筑业务表现强劲上调业绩预期，股息收益率或超过3.8%，市净率处于0.8倍区间",
+      "url": "https://fiapp.pro/zh/feed/e787012c-cf81-40e0-a549-a1fcae6a431b",
+      "published_at_utc": "2026-12-25T06:15:18Z",
+      "published_at_local": "2026-12-25 14:15:18",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "0c91d24f-155d-4988-85c1-52c9a86587a4",
+      "title": "Sun Frontier不动产——持续获认定为2026年度“东京都体育推进企业”",
+      "url": "https://fiapp.pro/zh/feed/0c91d24f-155d-4988-85c1-52c9a86587a4",
+      "published_at_utc": "2026-12-25T06:15:18Z",
+      "published_at_local": "2026-12-25 14:15:18",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "61169cc0-47f2-40bc-a702-83c97375f556",
+      "title": "投资者应该了解的关于BrightView股票的三个关键见解",
+      "url": "https://fiapp.pro/zh/feed/61169cc0-47f2-40bc-a702-83c97375f556",
+      "published_at_utc": "2026-12-25T06:15:16Z",
+      "published_at_local": "2026-12-25 14:15:16",
+      "category": "快讯",
+      "body": "BrightView在2026年11月11日的财政第四季度电话会议中报告了其核心土地维护业务连续第三个季度的增长，土地维护收入增长了3.3%，客户保留率接近84.5%。管理层将此归功于较低的员工流动率和将间接费用节省转移到销售招聘，产生了连续六个季度的净新合同销售增长。由于住宅建设疲弱、项目延期和高利率，开发收入减少了7400万美元。管理层表示，公司正在以土地增长势头进入2027财年，并有扩大利润率和自由现金流的路径。",
+      "source": "",
+      "tickers": [
+        "BV"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "46c5c1dc-1128-468e-846f-57fb5c941683",
+      "title": "圣诞节交易时段避险情绪缓和，比特币跃升至5万美元上方",
+      "url": "https://fiapp.pro/zh/feed/46c5c1dc-1128-468e-846f-57fb5c941683",
+      "published_at_utc": "2026-12-25T06:12:21Z",
+      "published_at_local": "2026-12-25 14:12:21",
+      "category": "新闻",
+      "body": "特朗普总统排除近期对伊朗发动袭击的可能性后，比特币在24小时内上涨近5%，升至两周来的最高水平。",
+      "source": "",
+      "tickers": [
+        "BTC"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "a6344143-5270-4481-8bdd-9f9fe270dd49",
+      "title": "Michael Burry 刚刚买入了博通股票并卖出了英伟达股票。以下是我对博通的看法。",
+      "url": "https://fiapp.pro/zh/feed/a6344143-5270-4481-8bdd-9f9fe270dd49",
+      "published_at_utc": "2026-12-25T06:11:02Z",
+      "published_at_local": "2026-12-25 14:11:02",
+      "category": "快讯",
+      "body": "Michael Burry 透露持有博通普通股和长期看涨期权，预计随着英伟达失去主导地位，人工智能转向较小的本地运行模型时，博通将受益。他早些时候卖掉了英伟达的期权，据报道他正在考虑押注反对 Anthropic，而博通预计该公司将成为其最大的定制芯片客户。作者同意博通的销售增长强劲，但认为股票价格约为 400 美元太贵：调整后的每股收益需要超过 40 美元才能使其交易价格低于 10 倍收益，而调整后的数字不包括基于股票的补偿。他估计当前价格的年化回报率约为 8%，认为这对于依赖少数大客户的风险而言不足，因此不认为博通是一个值得购买的选择。",
+      "source": "",
+      "tickers": [
+        "AVGO",
+        "NVDA"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "d79bae1d-e07b-42a5-b978-dece5343dde7",
+      "title": "日本国土交通省邮件系统遭非法访问 个人信息或已泄露",
+      "url": "https://fiapp.pro/zh/feed/d79bae1d-e07b-42a5-b978-dece5343dde7",
+      "published_at_utc": "2026-12-25T06:07:22Z",
+      "published_at_local": "2026-12-25 14:07:22",
+      "category": "新闻",
+      "body": "日本国土交通省表示，本月16日其邮件系统遭到非法访问，个人信息可能已经泄露。据称，部分职员的邮件可能被第三方查看，但泄露的信息中……",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "6ebaddca-c7cc-460f-88fd-4ab861190ffc",
+      "title": "瑞穗预计2027年开局延续震荡 首选Bloom Energy(BE.US)并看好博通(AVGO.US)",
+      "url": "https://fiapp.pro/zh/feed/6ebaddca-c7cc-460f-88fd-4ab861190ffc",
+      "published_at_utc": "2026-12-25T06:05:14Z",
+      "published_at_local": "2026-12-25 14:05:14",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "AVGO",
+        "BE"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "5c8ff4de-86c2-428c-a72a-3cce2bc57583",
+      "title": "IATA：尽管航空运输需求正在回升 居高不下的燃油价格将压缩航空公司利润率",
+      "url": "https://fiapp.pro/zh/feed/5c8ff4de-86c2-428c-a72a-3cce2bc57583",
+      "published_at_utc": "2026-12-25T06:05:08Z",
+      "published_at_local": "2026-12-25 14:05:08",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "d640f9c6-15b3-471e-a257-26c46e3cd095",
+      "title": "集邦咨询：料Chiplet将逐步成为网络通信ASIC重要设计方向 2027年Samsung有望重返HBM营收第一",
+      "url": "https://fiapp.pro/zh/feed/d640f9c6-15b3-471e-a257-26c46e3cd095",
+      "published_at_utc": "2026-12-25T06:05:08Z",
+      "published_at_local": "2026-12-25 14:05:08",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "83e7a139-f9ef-42c8-bd63-b4ca9dbc4081",
+      "title": "传字节跳动Seed核心负责人吴永辉将离职",
+      "url": "https://fiapp.pro/zh/feed/83e7a139-f9ef-42c8-bd63-b4ca9dbc4081",
+      "published_at_utc": "2026-12-25T06:05:08Z",
+      "published_at_local": "2026-12-25 14:05:08",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    }
+  ],
+  "latest_fallback": [],
+  "notes": []
+}
