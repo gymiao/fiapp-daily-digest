@@ -1,0 +1,427 @@
+{
+  "target_date": "2026-12-26",
+  "timezone": "Asia/Shanghai",
+  "fetched_at": "2026-12-27T14:48:17.742925+08:00",
+  "source_url": "https://fiapp.pro/zh",
+  "method": "api",
+  "total_scanned": 180,
+  "matched_count": 32,
+  "items": [
+    {
+      "id": "ca6291d3-23ca-4596-b27a-01895061f4ac",
+      "title": "国内外重点经济指标：关注美国ISM以及日本和欧洲的物价与工资走势，探寻货币政策方向",
+      "url": "https://fiapp.pro/zh/feed/ca6291d3-23ca-4596-b27a-01895061f4ac",
+      "published_at_utc": "2026-12-26T06:45:04Z",
+      "published_at_local": "2026-12-26 14:45:04",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "50d950bd-f62c-4bbd-b921-ba23f3c97d3b",
+      "title": "欧元周度展望：或走弱，能源价格飙升引发的经济放缓担忧构成压力",
+      "url": "https://fiapp.pro/zh/feed/50d950bd-f62c-4bbd-b921-ba23f3c97d3b",
+      "published_at_utc": "2026-12-26T06:45:04Z",
+      "published_at_local": "2026-12-26 14:45:04",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "e3f62cf7-7c35-419f-97f1-dcbb82f8884d",
+      "title": "英镑周度展望：或将走弱，受英国经济放缓担忧及对汇率干预的警惕影响",
+      "url": "https://fiapp.pro/zh/feed/e3f62cf7-7c35-419f-97f1-dcbb82f8884d",
+      "published_at_utc": "2026-12-26T06:45:04Z",
+      "published_at_local": "2026-12-26 14:45:04",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "7b915f63-2d22-4926-ac40-b3db7c494b99",
+      "title": "外汇周度展望：涨势或受限，市场关注美国持续收紧政策，但对汇率干预的警惕构成压力",
+      "url": "https://fiapp.pro/zh/feed/7b915f63-2d22-4926-ac40-b3db7c494b99",
+      "published_at_utc": "2026-12-26T06:45:04Z",
+      "published_at_local": "2026-12-26 14:45:04",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "008440b3-8b41-444e-bf0d-3803ff0387cb",
+      "title": "安全机构：已协调Bybit冻结约60万美元Coinbase被盗资金",
+      "url": "https://fiapp.pro/zh/feed/008440b3-8b41-444e-bf0d-3803ff0387cb",
+      "published_at_utc": "2026-12-26T06:22:25.865000Z",
+      "published_at_local": "2026-12-26 14:22:25",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "COIN"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "4d5af308-1f8f-4abd-95eb-08c47df5f6a1",
+      "title": "某巨鲸 1508 美元买入的 11990 枚 ETH 已清仓，获利 80.8 万美元",
+      "url": "https://fiapp.pro/zh/feed/4d5af308-1f8f-4abd-95eb-08c47df5f6a1",
+      "published_at_utc": "2026-12-26T06:17:26.781000Z",
+      "published_at_local": "2026-12-26 14:17:26",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "ETH"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "0d27f327-107d-4d4e-9f15-97703a399653",
+      "title": "数据：Bitdeer一周产出并售出231.6枚BTC，公司自有持仓为零",
+      "url": "https://fiapp.pro/zh/feed/0d27f327-107d-4d4e-9f15-97703a399653",
+      "published_at_utc": "2026-12-26T06:12:26.105000Z",
+      "published_at_local": "2026-12-26 14:12:26",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "BTC",
+        "BTDR"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "4d98648a-b89b-4069-871a-17d7cd75c4d4",
+      "title": "随着军事打击担忧加剧，美国军舰现身古巴附近",
+      "url": "https://fiapp.pro/zh/feed/4d98648a-b89b-4069-871a-17d7cd75c4d4",
+      "published_at_utc": "2026-12-26T06:12:22Z",
+      "published_at_local": "2026-12-26 14:12:22",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "fa647b38-b340-472f-b715-4629c4f34d36",
+      "title": "arXiv论文提出“大睡眠定理”：AI进步太快、不如先睡等下一代AI",
+      "url": "https://fiapp.pro/zh/feed/fa647b38-b340-472f-b715-4629c4f34d36",
+      "published_at_utc": "2026-12-26T06:07:28.415000Z",
+      "published_at_local": "2026-12-26 14:07:28",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "eb9c9a8a-b0bf-4e85-947a-a6c7747e1b05",
+      "title": "2026年中国人形机器人出货量占全球九成以上",
+      "url": "https://fiapp.pro/zh/feed/eb9c9a8a-b0bf-4e85-947a-a6c7747e1b05",
+      "published_at_utc": "2026-12-26T05:57:26.979000Z",
+      "published_at_local": "2026-12-26 13:57:26",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "93b89ef3-b723-400d-ac33-ebbbd25d0906",
+      "title": "数据：ME现货约42分钟内一度涨逾17%，24小时涨近25%",
+      "url": "https://fiapp.pro/zh/feed/93b89ef3-b723-400d-ac33-ebbbd25d0906",
+      "published_at_utc": "2026-12-26T05:47:27.598000Z",
+      "published_at_local": "2026-12-26 13:47:27",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "ME"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "f04b399e-0444-4f6a-a0da-5bedc8cb2eee",
+      "title": "数据：比特币看跌与看涨期权日均权利金差额较月初高点收窄70%",
+      "url": "https://fiapp.pro/zh/feed/f04b399e-0444-4f6a-a0da-5bedc8cb2eee",
+      "published_at_utc": "2026-12-26T05:42:24.957000Z",
+      "published_at_local": "2026-12-26 13:42:24",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "BTC"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "575f5b41-4437-4b3f-b4ac-dd24a50d6442",
+      "title": "OpenAI、Anthropic 和 Google DeepMind 已有 16 名以上员工离职，AI 职场压力迹象显现",
+      "url": "https://fiapp.pro/zh/feed/575f5b41-4437-4b3f-b4ac-dd24a50d6442",
+      "published_at_utc": "2026-12-26T05:34:35Z",
+      "published_at_local": "2026-12-26 13:34:35",
+      "category": "新闻",
+      "body": "TechCrunch 12 月 25 日的一项分析指出，自 2 月以来，大型 AI 公司至少有 16 名研究人员和开发者离职或被解雇。TechCrunch 将这一日益普遍的现象称为“因发展节奏而离职”（pace-quitting）。这个说法指的是，人们认为 AI 的发展速度快到难以确保技术安全，因此选择辞职或离开岗位……",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "0ac2f577-f787-4d27-9f9e-b24bc8297959",
+      "title": "Alphabet的股票较其历史高位下跌了约27%。这是我认为三年后的表现。",
+      "url": "https://fiapp.pro/zh/feed/0ac2f577-f787-4d27-9f9e-b24bc8297959",
+      "published_at_utc": "2026-12-26T05:24:02Z",
+      "published_at_local": "2026-12-26 13:24:02",
+      "category": "快讯",
+      "body": "Alphabet的股票较其5月份创纪录的收盘价402.62美元低约27%，目前交易价格接近293美元。作者预计到2029年底将达到约360美元，仍比历史高点低11%。由于人工智能投入巨大（2026年前九个月资本支出增长翻倍以上），回购速度放缓，使得自由现金流为负，而股票数量在增加。Google Cloud的收入翻了一倍多，第三季度的营业收入增长了三倍以上。作者估计年度营业收入增长约17%，2029年每股收益为16.45美元，市盈率为22倍。他认为大约7%的年回报率还算不错，但上涨空间不足以让他买入，他不再期望到2028年前市值达到5万亿美元。",
+      "source": "",
+      "tickers": [
+        "GOOG",
+        "GOOGL"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "c6ea4183-bc80-46dd-94de-8e60a6952d90",
+      "title": "数据：1199枚BTC从未知钱包转入币安，约5874万美元",
+      "url": "https://fiapp.pro/zh/feed/c6ea4183-bc80-46dd-94de-8e60a6952d90",
+      "published_at_utc": "2026-12-26T05:22:25.654000Z",
+      "published_at_local": "2026-12-26 13:22:25",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "BNB",
+        "BTC"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "3876d237-092c-43d4-a810-ac999a059753",
+      "title": "沃尔玛股票每赚一美元的成本大约是英伟达的三倍。这是我认为它的价值。",
+      "url": "https://fiapp.pro/zh/feed/3876d237-092c-43d4-a810-ac999a059753",
+      "published_at_utc": "2026-12-26T05:04:02Z",
+      "published_at_local": "2026-12-26 13:04:02",
+      "category": "快讯",
+      "body": "沃尔玛的市盈率约为48倍，而英伟达的市盈率约为15倍，这一溢价作者归因于投资者对沃尔玛广告和会员业务稳定利润的信心。作者估计沃尔玛的价值约为每股93美元，比其124.71美元的价格低约四分之一，认为即使收益以每年约8.5%的速度增长，按今天的估值回报也会很有限。他愿意等待更合适的价格。",
+      "source": "",
+      "tickers": [
+        "NVDA",
+        "WMT"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "0a715c30-9108-4706-aa71-059b40d59deb",
+      "title": "法国许多乡村酒吧正在喊出“最后一杯”。这家酒吧还能重新开门吗？",
+      "url": "https://fiapp.pro/zh/feed/0a715c30-9108-4706-aa71-059b40d59deb",
+      "published_at_utc": "2026-12-26T05:01:08Z",
+      "published_at_local": "2026-12-26 13:01:08",
+      "category": "新闻",
+      "body": "2002年至2022年，法国近2万家酒吧（或称“烟草酒吧”）关门，社区因此失去了维系人际联系的纽带。法国西部的一个村庄正试图扭转这一趋势。",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "a42dfebf-f35c-4b5b-8c74-91f899f096f1",
+      "title": "ETF：符合 PEA 资格的国际基金不负众望",
+      "url": "https://fiapp.pro/zh/feed/a42dfebf-f35c-4b5b-8c74-91f899f096f1",
+      "published_at_utc": "2026-12-26T05:01:00Z",
+      "published_at_local": "2026-12-26 13:01:00",
+      "category": "新闻",
+      "body": "借助合成型 ETF，储户可以投资美国或全球大型公司，同时享受 PEA 的税收优惠。它们的费用和表现与传统基金相近。",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "0b170106-b372-4d63-9e53-ef30608a0167",
+      "title": "当汽油成本迫使人们换工作或拒绝工作：“总不能开上几十公里，到头来一分钱也赚不到”",
+      "url": "https://fiapp.pro/zh/feed/0b170106-b372-4d63-9e53-ef30608a0167",
+      "published_at_utc": "2026-12-26T05:00:22Z",
+      "published_at_local": "2026-12-26 13:00:22",
+      "category": "新闻",
+      "body": "自伊朗战争爆发以来，油价一路飙升，通勤距离不断侵蚀人们的工资，也阻碍了他们就业。",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "f9d99dcc-a2b8-4165-9a3a-ab84064c90ed",
+      "title": "在叙利亚，阿萨德政权垮台两年后，伊斯兰国组织钱币交易市场迷雾重重，售价高得惊人",
+      "url": "https://fiapp.pro/zh/feed/f9d99dcc-a2b8-4165-9a3a-ab84064c90ed",
+      "published_at_utc": "2026-12-26T05:00:21Z",
+      "published_at_local": "2026-12-26 13:00:21",
+      "category": "新闻",
+      "body": "在其“哈里发国”（2014—2019年）时期，这个圣战组织铸造自己的货币，这是当时唯一获准使用的交易手段。这些钱币受到历史爱好者和钱币收藏家的追捧，如今被当作珍贵的金属遗物出售，且不再受任何法律禁令约束。",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "ca9bb12b-8521-475d-8808-20f98492d044",
+      "title": "Revolut 和 Monzo 占英国银行欺诈投诉的四分之一",
+      "url": "https://fiapp.pro/zh/feed/ca9bb12b-8521-475d-8808-20f98492d044",
+      "published_at_utc": "2026-12-26T05:00:20Z",
+      "published_at_local": "2026-12-26 13:00:20",
+      "category": "新闻",
+      "body": "这些金融科技公司在赢得数百万客户后，一直在努力打击金融犯罪。",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "5f0a92b6-03d3-4a77-8c39-455c2438733a",
+      "title": "尽管美国力图分一杯羹，中国仍主导刚果（金）矿业",
+      "url": "https://fiapp.pro/zh/feed/5f0a92b6-03d3-4a77-8c39-455c2438733a",
+      "published_at_utc": "2026-12-26T05:00:19Z",
+      "published_at_local": "2026-12-26 13:00:19",
+      "category": "新闻",
+      "body": "特朗普达成协议一年后，美国在获取中非矿产方面进展甚微",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "52aec643-0f9a-46c0-b61d-4d877db81cf0",
+      "title": "豪华游艇也难以在网络攻击中找到安全港",
+      "url": "https://fiapp.pro/zh/feed/52aec643-0f9a-46c0-b61d-4d877db81cf0",
+      "published_at_utc": "2026-12-26T05:00:10Z",
+      "published_at_local": "2026-12-26 13:00:10",
+      "category": "新闻",
+      "body": "律师和顾问警告称，相关事件日益增多，既包括外部人员控制船上的技术设备，也包括黑客入侵闭路电视系统并借此进行勒索",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "088caba3-8150-4eb2-98aa-26bcc65466f3",
+      "title": "墨西哥借人工智能热潮推动芯片产业发展",
+      "url": "https://fiapp.pro/zh/feed/088caba3-8150-4eb2-98aa-26bcc65466f3",
+      "published_at_utc": "2026-12-26T05:00:10Z",
+      "published_at_local": "2026-12-26 13:00:10",
+      "category": "新闻",
+      "body": "美国基础设施支出推动墨西哥科技出口激增，但墨西哥希望从中获得更大份额的收益",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "f50a40dc-eca3-4dc1-8cea-f3803168d8fe",
+      "title": "亚马逊在卫星互联网竞赛中进一步落后于星链",
+      "url": "https://fiapp.pro/zh/feed/f50a40dc-eca3-4dc1-8cea-f3803168d8fe",
+      "published_at_utc": "2026-12-26T05:00:10Z",
+      "published_at_local": "2026-12-26 13:00:10",
+      "category": "新闻",
+      "body": "这家云计算巨头仍严重依赖创始人杰夫·贝索斯旗下蓝色起源的发展前景",
+      "source": "",
+      "tickers": [
+        "AMZN"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "24a61933-293a-4483-ac5e-79452afca910",
+      "title": "国内股票市场展望：年末年初市场观望情绪难以消退，预计行情将持续",
+      "url": "https://fiapp.pro/zh/feed/24a61933-293a-4483-ac5e-79452afca910",
+      "published_at_utc": "2026-12-26T05:00:04Z",
+      "published_at_local": "2026-12-26 13:00:04",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "29f790f4-9c41-4bbb-b733-0853ab95d391",
+      "title": "新兴市场展望：或将强势震荡，年末年初行情将由供需主导",
+      "url": "https://fiapp.pro/zh/feed/29f790f4-9c41-4bbb-b733-0853ab95d391",
+      "published_at_utc": "2026-12-26T05:00:04Z",
+      "published_at_local": "2026-12-26 13:00:04",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "8b376a67-e3f2-46e9-b0aa-c402c55b71ea",
+      "title": "美国股市展望：焦点在于新年伊始以来是否回归人工智能相关股票，CES成为备受关注的活动",
+      "url": "https://fiapp.pro/zh/feed/8b376a67-e3f2-46e9-b0aa-c402c55b71ea",
+      "published_at_utc": "2026-12-26T05:00:03Z",
+      "published_at_local": "2026-12-26 13:00:03",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "2fbb9882-6551-47fe-a6ff-ea27b4f144c0",
+      "title": "insight.headline",
+      "url": "https://fiapp.pro/zh/feed/2fbb9882-6551-47fe-a6ff-ea27b4f144c0",
+      "published_at_utc": "2026-12-26T05:00:00Z",
+      "published_at_local": "2026-12-26 13:00:00",
+      "category": "其他动态",
+      "body": "templateKey=headlines.derivatives_arb.regime_transition",
+      "source": "",
+      "tickers": [
+        "XRP"
+      ],
+      "raw_kind": "insight"
+    },
+    {
+      "id": "d2dcc550-6e5e-4e2c-9f33-35194b3ae60c",
+      "title": "insight.headline",
+      "url": "https://fiapp.pro/zh/feed/d2dcc550-6e5e-4e2c-9f33-35194b3ae60c",
+      "published_at_utc": "2026-12-26T05:00:00Z",
+      "published_at_local": "2026-12-26 13:00:00",
+      "category": "其他动态",
+      "body": "templateKey=headlines.derivatives_arb.regime_transition",
+      "source": "",
+      "tickers": [
+        "SOL"
+      ],
+      "raw_kind": "insight"
+    },
+    {
+      "id": "d9546751-d2e0-49e8-9149-98658e4bcdee",
+      "title": "insight.headline",
+      "url": "https://fiapp.pro/zh/feed/d9546751-d2e0-49e8-9149-98658e4bcdee",
+      "published_at_utc": "2026-12-26T05:00:00Z",
+      "published_at_local": "2026-12-26 13:00:00",
+      "category": "其他动态",
+      "body": "templateKey=headlines.derivatives_arb.regime_transition",
+      "source": "",
+      "tickers": [
+        "DOGE"
+      ],
+      "raw_kind": "insight"
+    },
+    {
+      "id": "98328189-29e0-445a-b0de-9231b9759b3c",
+      "title": "insight.headline",
+      "url": "https://fiapp.pro/zh/feed/98328189-29e0-445a-b0de-9231b9759b3c",
+      "published_at_utc": "2026-12-26T05:00:00Z",
+      "published_at_local": "2026-12-26 13:00:00",
+      "category": "其他动态",
+      "body": "templateKey=headlines.derivatives_arb.regime_transition",
+      "source": "",
+      "tickers": [
+        "ADA"
+      ],
+      "raw_kind": "insight"
+    }
+  ],
+  "latest_fallback": [],
+  "notes": []
+}
