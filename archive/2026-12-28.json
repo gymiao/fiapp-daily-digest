@@ -1,0 +1,491 @@
+{
+  "target_date": "2026-12-28",
+  "timezone": "Asia/Shanghai",
+  "fetched_at": "2026-12-29T15:51:45.590775+08:00",
+  "source_url": "https://fiapp.pro/zh",
+  "method": "api",
+  "total_scanned": 240,
+  "matched_count": 38,
+  "items": [
+    {
+      "id": "30141cd5-200c-4fe8-a930-5240b8cffaec",
+      "title": "Strategy结束连续八周买入比特币的势头，继续回购STRC，金额达2.43亿美元",
+      "url": "https://fiapp.pro/zh/feed/30141cd5-200c-4fe8-a930-5240b8cffaec",
+      "published_at_utc": "2026-12-28T14:28:02Z",
+      "published_at_local": "2026-12-28 22:28:02",
+      "category": "新闻",
+      "body": "根据Strategy（纳斯达克代码：MSTR）向美国证券交易委员会提交的8-K文件，该公司在截至12月27日的一周内没有购买比特币，结束了迈克尔·塞勒旗下公司连续八周买入BTC的纪录。该公司还在12月28日提交的文件中披露，已花费2.426亿美元回购其STRC优先股……",
+      "source": "",
+      "tickers": [
+        "BTC",
+        "MSTR",
+        "STRC"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "4289c13f-59e7-430c-ad1a-480dd595e4f5",
+      "title": "HTX 增加对 TRONt 的支持，开放 TRON 网络充值",
+      "url": "https://fiapp.pro/zh/feed/4289c13f-59e7-430c-ad1a-480dd595e4f5",
+      "published_at_utc": "2026-12-28T14:20:00Z",
+      "published_at_local": "2026-12-28 22:20:00",
+      "category": "新闻",
+      "body": "萨摩亚阿皮亚，2026年12月28日 /CNW/ ——领先的加密货币交易所 HTX 宣布，在 TRON（TRC-20）网络上线 TRONt。TRONt 是 tStocks 系列中 Tron Inc.（TRON）的代币化股票。该网络上的 TRONt 充值现已开放。HTX 采用统一资产，……",
+      "source": "",
+      "tickers": [
+        "TRX"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "df942417-a2d5-4886-b2bc-38b74c1b9355",
+      "title": "PLAB 提交 SEC 8K 文件（条款 8.01, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/df942417-a2d5-4886-b2bc-38b74c1b9355",
+      "published_at_utc": "2026-12-28T14:17:02Z",
+      "published_at_local": "2026-12-28 22:17:02",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-28 · 编号 0000810136-26-000013",
+      "source": "",
+      "tickers": [
+        "PLAB"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "654027db-ef81-4f7b-8138-5778ce063338",
+      "title": "BMNR 提交 SEC 8K 文件（条款 7.01, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/654027db-ef81-4f7b-8138-5778ce063338",
+      "published_at_utc": "2026-12-28T13:45:19Z",
+      "published_at_local": "2026-12-28 21:45:19",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-28 · 编号 0001493152-26-058342",
+      "source": "",
+      "tickers": [
+        "BMNR"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "e9e438ce-ced4-4126-a0e1-b3a3da21b5b0",
+      "title": "SLS 提交 SEC 8K 文件（条款 7.01, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/e9e438ce-ced4-4126-a0e1-b3a3da21b5b0",
+      "published_at_utc": "2026-12-28T13:39:01Z",
+      "published_at_local": "2026-12-28 21:39:01",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-28 · 编号 0001104659-26-140812",
+      "source": "",
+      "tickers": [
+        "SLS"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "b961b310-7f65-4ac0-855e-6dd0f1e140f5",
+      "title": "SGRY 提交 SEC 8K 文件（条款 8.01, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/b961b310-7f65-4ac0-855e-6dd0f1e140f5",
+      "published_at_utc": "2026-12-28T13:15:02Z",
+      "published_at_local": "2026-12-28 21:15:02",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-28 · 编号 0001104659-26-140804",
+      "source": "",
+      "tickers": [
+        "SGRY"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "1e279222-a364-436b-88fe-408b666f10d7",
+      "title": "美国国防部长：古巴的任何报复“都将遭到压倒性力量的回应”",
+      "url": "https://fiapp.pro/zh/feed/1e279222-a364-436b-88fe-408b666f10d7",
+      "published_at_utc": "2026-12-28T07:46:34.158000Z",
+      "published_at_local": "2026-12-28 15:46:34",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "e709ac9a-e326-47fa-b736-d433d985927d",
+      "title": "富士模具研究备忘录（4）：2027年3月期中期营收和利润大幅增长，所有产品类别均实现两位数增长（1）",
+      "url": "https://fiapp.pro/zh/feed/e709ac9a-e326-47fa-b736-d433d985927d",
+      "published_at_utc": "2026-12-28T07:45:16Z",
+      "published_at_local": "2026-12-28 15:45:16",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "c6e60787-db02-4f98-9654-2389a060f549",
+      "title": "富士戴斯研究备忘录（3）：专营硬质合金耐磨工具，为广泛产业提供支持",
+      "url": "https://fiapp.pro/zh/feed/c6e60787-db02-4f98-9654-2389a060f549",
+      "published_at_utc": "2026-12-28T07:45:16Z",
+      "published_at_local": "2026-12-28 15:45:16",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "573e4847-1c30-4699-8a32-564c9d1f090c",
+      "title": "富士模具 Research Memo（2）：研发能力、技术实力与一体化生产体系，以及定制产品直销是其优势",
+      "url": "https://fiapp.pro/zh/feed/573e4847-1c30-4699-8a32-564c9d1f090c",
+      "published_at_utc": "2026-12-28T07:45:16Z",
+      "published_at_local": "2026-12-28 15:45:16",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "19a2b38f-6cf1-413d-9d3e-e964610601dd",
+      "title": "日经平均贡献度排名（收盘）～日经平均连续下跌，软银集团和迅销两只股票合计拖累约165日元",
+      "url": "https://fiapp.pro/zh/feed/19a2b38f-6cf1-413d-9d3e-e964610601dd",
+      "published_at_utc": "2026-12-28T07:45:15Z",
+      "published_at_local": "2026-12-28 15:45:15",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "94488fa0-0740-49bf-beee-709e46379d48",
+      "title": "日经VI：小幅涨跌，交易时段内对人工智能的担忧持续",
+      "url": "https://fiapp.pro/zh/feed/94488fa0-0740-49bf-beee-709e46379d48",
+      "published_at_utc": "2026-12-28T07:45:15Z",
+      "published_at_local": "2026-12-28 15:45:15",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "bdad1370-16e6-4eba-bd26-4c528b3c0205",
+      "title": "东证成长市场250指数期货概况：受期待美中贸易休战延期及年末再平衡影响，期货反弹",
+      "url": "https://fiapp.pro/zh/feed/bdad1370-16e6-4eba-bd26-4c528b3c0205",
+      "published_at_utc": "2026-12-28T07:45:14Z",
+      "published_at_local": "2026-12-28 15:45:14",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "c126d838-fb46-4116-a680-1879104e3025",
+      "title": "塞尔维亚权力更迭仍在继续：萨伊契奇当选总统",
+      "url": "https://fiapp.pro/zh/feed/c126d838-fb46-4116-a680-1879104e3025",
+      "published_at_utc": "2026-12-28T07:45:01Z",
+      "published_at_local": "2026-12-28 15:45:01",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "c5e668ed-2695-4236-ac0b-8f85e25cd542",
+      "title": "[OSE]证券期权行权价调整：自2026年12月29日起生效",
+      "url": "https://fiapp.pro/zh/feed/c5e668ed-2695-4236-ac0b-8f85e25cd542",
+      "published_at_utc": "2026-12-28T07:45:00Z",
+      "published_at_local": "2026-12-28 15:45:00",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "4dd209bb-4c4e-4f8b-a214-fa4018c487b4",
+      "title": "美国国务卿鲁比奥：古巴无人机项目对美国国家安全构成威胁",
+      "url": "https://fiapp.pro/zh/feed/4dd209bb-4c4e-4f8b-a214-fa4018c487b4",
+      "published_at_utc": "2026-12-28T07:41:39.061000Z",
+      "published_at_local": "2026-12-28 15:41:39",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "2cdad114-0341-49f4-8d3a-526ce3347df2",
+      "title": "马来西亚生产者价格通胀回落至13.4%",
+      "url": "https://fiapp.pro/zh/feed/2cdad114-0341-49f4-8d3a-526ce3347df2",
+      "published_at_utc": "2026-12-28T07:40:52Z",
+      "published_at_local": "2026-12-28 15:40:52",
+      "category": "快讯",
+      "body": "马来西亚11月生产者价格涨幅仍然显著，但较10月略有回落。11月生产者价格同比上涨13.4%，低于10月14.0%的涨幅。采矿业价格指数同比上涨58.7%，但增速低于上月的75.4%。",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "72a9bdb3-b3c3-498f-9798-9f563b234cd1",
+      "title": "富国银行专家：标准普尔500指数可能在2027年上涨12%-14%",
+      "url": "https://fiapp.pro/zh/feed/72a9bdb3-b3c3-498f-9798-9f563b234cd1",
+      "published_at_utc": "2026-12-28T07:40:02Z",
+      "published_at_local": "2026-12-28 15:40:02",
+      "category": "快讯",
+      "body": "富国银行投资研究所预测，标准普尔500指数到2027年底可能达到8,200至8,400点，相比2026年11月底的水平增长约12%至14%。该银行偏爱美国大型股作为最高质量的股票资产类别，指出其强劲的资产负债表和较低的估值，预计市盈率将从约23倍降至约19倍。预计收益、盈利增长和估值将趋于平稳，并警告科技和人工智能支出可能面临投资者的审查。中型股评级为中性，小型股评级为不利。文章指出，像SPY和VOO这样的标准普尔500 ETF提供了一种简单的投资方式，同时强调预测并非保证。",
+      "source": "",
+      "tickers": [
+        "SPY",
+        "VOO",
+        "WFC"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "c0f35666-a6eb-443e-aa1a-315cfba3ad72",
+      "title": "美国袭击古巴，哈瓦那誓言“将对任何侵略行为予以有力回应”",
+      "url": "https://fiapp.pro/zh/feed/c0f35666-a6eb-443e-aa1a-315cfba3ad72",
+      "published_at_utc": "2026-12-28T07:39:59Z",
+      "published_at_local": "2026-12-28 15:39:59",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "a08e844d-7ca7-4ac7-b857-9879d35207f6",
+      "title": "美国对古巴发动的空袭于当地时间凌晨2时开始，暂无进一步打击计划",
+      "url": "https://fiapp.pro/zh/feed/a08e844d-7ca7-4ac7-b857-9879d35207f6",
+      "published_at_utc": "2026-12-28T07:36:33.986000Z",
+      "published_at_local": "2026-12-28 15:36:33",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "921d3876-9458-42ef-98c9-df13cbaef1b1",
+      "title": "稀土供应短缺担忧升温：朝霞理研股价飙升至涨停板",
+      "url": "https://fiapp.pro/zh/feed/921d3876-9458-42ef-98c9-df13cbaef1b1",
+      "published_at_utc": "2026-12-28T07:35:31Z",
+      "published_at_local": "2026-12-28 15:35:31",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "7b52d6c2-8f68-4b5b-b90e-9b5efafb720d",
+      "title": "Dolphin Drilling：该股今日为何上涨",
+      "url": "https://fiapp.pro/zh/feed/7b52d6c2-8f68-4b5b-b90e-9b5efafb720d",
+      "published_at_utc": "2026-12-28T07:35:18Z",
+      "published_at_local": "2026-12-28 15:35:18",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "2729c700-29b8-402a-ac6c-d0e1ca919eb6",
+      "title": "三振堂制药：为何该股今日大幅上涨",
+      "url": "https://fiapp.pro/zh/feed/2729c700-29b8-402a-ac6c-d0e1ca919eb6",
+      "published_at_utc": "2026-12-28T07:35:14Z",
+      "published_at_local": "2026-12-28 15:35:14",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "1afcbc05-78ee-4f04-8901-9b49a19733ab",
+      "title": "Dolphin Drilling AS股价今日为何上涨？",
+      "url": "https://fiapp.pro/zh/feed/1afcbc05-78ee-4f04-8901-9b49a19733ab",
+      "published_at_utc": "2026-12-28T07:35:01Z",
+      "published_at_local": "2026-12-28 15:35:01",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "550a0efa-093e-4dd9-97df-a67c38061c33",
+      "title": "Asaka Riken Co Ltd股价今日为何大幅飙升？",
+      "url": "https://fiapp.pro/zh/feed/550a0efa-093e-4dd9-97df-a67c38061c33",
+      "published_at_utc": "2026-12-28T07:34:54Z",
+      "published_at_local": "2026-12-28 15:34:54",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "a710dc35-27d8-44fd-a8d5-876c08e01179",
+      "title": "Olectra Greentech：700辆电动巴士的大额订单提振股价",
+      "url": "https://fiapp.pro/zh/feed/a710dc35-27d8-44fd-a8d5-876c08e01179",
+      "published_at_utc": "2026-12-28T07:34:50Z",
+      "published_at_local": "2026-12-28 15:34:50",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "f766a891-f167-4da0-b44e-e8a75482c544",
+      "title": "Cyient DLM 股价暴跌 20%：三个月内第二次利润率预警令投资者震惊",
+      "url": "https://fiapp.pro/zh/feed/f766a891-f167-4da0-b44e-e8a75482c544",
+      "published_at_utc": "2026-12-28T07:34:49Z",
+      "published_at_local": "2026-12-28 15:34:49",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "c125387e-7827-4f45-a64e-5158f02fefbd",
+      "title": "美国出口管制与股息除权日：三星电子跌至当日低点",
+      "url": "https://fiapp.pro/zh/feed/c125387e-7827-4f45-a64e-5158f02fefbd",
+      "published_at_utc": "2026-12-28T07:34:25Z",
+      "published_at_local": "2026-12-28 15:34:25",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "e94e27e6-fcad-4eea-8648-ea95bca435d4",
+      "title": "Olectra Greentech Ltd股价今日为何大涨？",
+      "url": "https://fiapp.pro/zh/feed/e94e27e6-fcad-4eea-8648-ea95bca435d4",
+      "published_at_utc": "2026-12-28T07:34:12Z",
+      "published_at_local": "2026-12-28 15:34:12",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "1e24a841-c433-44fb-a3a8-8a4ad6eaec83",
+      "title": "三千堂制药股今日大幅上涨的原因是什么",
+      "url": "https://fiapp.pro/zh/feed/1e24a841-c433-44fb-a3a8-8a4ad6eaec83",
+      "published_at_utc": "2026-12-28T07:34:08Z",
+      "published_at_local": "2026-12-28 15:34:08",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "2c781fe6-d278-4818-8074-ba73d01ad281",
+      "title": "朝日化学工业股价为何急剧上涨",
+      "url": "https://fiapp.pro/zh/feed/2c781fe6-d278-4818-8074-ba73d01ad281",
+      "published_at_utc": "2026-12-28T07:34:01Z",
+      "published_at_local": "2026-12-28 15:34:01",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "ef26aa10-11f8-4032-bd6d-798c0fcb6c06",
+      "title": "三星电子股价今日为何大幅下挫？",
+      "url": "https://fiapp.pro/zh/feed/ef26aa10-11f8-4032-bd6d-798c0fcb6c06",
+      "published_at_utc": "2026-12-28T07:33:54Z",
+      "published_at_local": "2026-12-28 15:33:54",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "b62222d6-019f-4cac-a8a6-054becf8e9a4",
+      "title": "奥雷克特拉绿色科技股今日为何大涨",
+      "url": "https://fiapp.pro/zh/feed/b62222d6-019f-4cac-a8a6-054becf8e9a4",
+      "published_at_utc": "2026-12-28T07:33:21Z",
+      "published_at_local": "2026-12-28 15:33:21",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "b0cdcf2c-21db-418a-98fd-8438472ba55c",
+      "title": "AViC株式会社×DAIBOUCHOU先生对谈视频文字稿（2026年12月28日发布）（8）",
+      "url": "https://fiapp.pro/zh/feed/b0cdcf2c-21db-418a-98fd-8438472ba55c",
+      "published_at_utc": "2026-12-28T07:30:15Z",
+      "published_at_local": "2026-12-28 15:30:15",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "0d56d617-0b71-4193-a4a1-df66f812cf8f",
+      "title": "东京外汇：美元兑日元走势坚挺，午后进一步走高",
+      "url": "https://fiapp.pro/zh/feed/0d56d617-0b71-4193-a4a1-df66f812cf8f",
+      "published_at_utc": "2026-12-28T07:30:13Z",
+      "published_at_local": "2026-12-28 15:30:13",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "85299d6f-ff89-4b49-8ba3-d926849731e4",
+      "title": "法兰克福股市展望：圣诞行情过后，DAX继续上涨",
+      "url": "https://fiapp.pro/zh/feed/85299d6f-ff89-4b49-8ba3-d926849731e4",
+      "published_at_utc": "2026-12-28T07:30:02Z",
+      "published_at_local": "2026-12-28 15:30:02",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "95ba2c1f-9d7d-4703-af7f-51b04069136c",
+      "title": "insight.headline",
+      "url": "https://fiapp.pro/zh/feed/95ba2c1f-9d7d-4703-af7f-51b04069136c",
+      "published_at_utc": "2026-12-28T07:30:00Z",
+      "published_at_local": "2026-12-28 15:30:00",
+      "category": "其他动态",
+      "body": "templateKey=headlines.derivatives_arb.regime_transition",
+      "source": "",
+      "tickers": [
+        "XRP"
+      ],
+      "raw_kind": "insight"
+    },
+    {
+      "id": "a89f0d01-f064-4696-af43-19282203f734",
+      "title": "insight.headline",
+      "url": "https://fiapp.pro/zh/feed/a89f0d01-f064-4696-af43-19282203f734",
+      "published_at_utc": "2026-12-28T07:30:00Z",
+      "published_at_local": "2026-12-28 15:30:00",
+      "category": "其他动态",
+      "body": "templateKey=headlines.derivatives_arb.regime_transition",
+      "source": "",
+      "tickers": [
+        "DOGE"
+      ],
+      "raw_kind": "insight"
+    }
+  ],
+  "latest_fallback": [],
+  "notes": []
+}
