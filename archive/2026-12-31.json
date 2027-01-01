@@ -1,0 +1,623 @@
+{
+  "target_date": "2026-12-31",
+  "timezone": "Asia/Shanghai",
+  "fetched_at": "2027-01-01T15:50:10.619776+08:00",
+  "source_url": "https://fiapp.pro/zh",
+  "method": "api",
+  "total_scanned": 220,
+  "matched_count": 45,
+  "items": [
+    {
+      "id": "846576a9-508a-42d4-a2a2-44e7e6093425",
+      "title": "TE 提交 SEC 8K 文件（条款 5.02）",
+      "url": "https://fiapp.pro/zh/feed/846576a9-508a-42d4-a2a2-44e7e6093425",
+      "published_at_utc": "2026-12-31T11:07:35Z",
+      "published_at_local": "2026-12-31 19:07:35",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-31 · 编号 0001213900-26-134216",
+      "source": "",
+      "tickers": [
+        "TE"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "0d3463d5-dfcc-4dfb-9943-da21d262635c",
+      "title": "提交 SEC 13F 文件",
+      "url": "https://fiapp.pro/zh/feed/0d3463d5-dfcc-4dfb-9943-da21d262635c",
+      "published_at_utc": "2026-12-31T02:56:49Z",
+      "published_at_local": "2026-12-31 10:56:49",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-31 · 编号 0000949853-26-000021",
+      "source": "",
+      "tickers": [
+        "EEFT",
+        "MGNI",
+        "FIVN",
+        "APPS",
+        "BLZE"
+      ],
+      "raw_kind": "sec_13f"
+    },
+    {
+      "id": "16f0fc1e-eb47-4f53-98ae-02c616931af2",
+      "title": "SPCX 提交 SEC FORM4 文件",
+      "url": "https://fiapp.pro/zh/feed/16f0fc1e-eb47-4f53-98ae-02c616931af2",
+      "published_at_utc": "2026-12-31T02:45:09Z",
+      "published_at_local": "2026-12-31 10:45:09",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-30 · 编号 0001104659-26-141783",
+      "source": "",
+      "tickers": [
+        "SPCX"
+      ],
+      "raw_kind": "sec_form4"
+    },
+    {
+      "id": "02f573ee-1513-443e-a2fd-10c001f5077d",
+      "title": "COP 提交 SEC FORM4 文件",
+      "url": "https://fiapp.pro/zh/feed/02f573ee-1513-443e-a2fd-10c001f5077d",
+      "published_at_utc": "2026-12-31T02:30:04Z",
+      "published_at_local": "2026-12-31 10:30:04",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-30 · 编号 0001193125-26-515675",
+      "source": "",
+      "tickers": [
+        "COP"
+      ],
+      "raw_kind": "sec_form4"
+    },
+    {
+      "id": "0d57408f-8e1f-4ba5-9a70-9dd5397eeef3",
+      "title": "insight.headline",
+      "url": "https://fiapp.pro/zh/feed/0d57408f-8e1f-4ba5-9a70-9dd5397eeef3",
+      "published_at_utc": "2026-12-31T02:00:00Z",
+      "published_at_local": "2026-12-31 10:00:00",
+      "category": "其他动态",
+      "body": "templateKey=headlines.derivatives_arb.regime_transition",
+      "source": "",
+      "tickers": [
+        "XRP"
+      ],
+      "raw_kind": "insight"
+    },
+    {
+      "id": "74d29bfb-f262-43cd-8f75-f570d4d8c785",
+      "title": "insight.headline",
+      "url": "https://fiapp.pro/zh/feed/74d29bfb-f262-43cd-8f75-f570d4d8c785",
+      "published_at_utc": "2026-12-31T02:00:00Z",
+      "published_at_local": "2026-12-31 10:00:00",
+      "category": "其他动态",
+      "body": "templateKey=headlines.derivatives_arb.regime_transition",
+      "source": "",
+      "tickers": [
+        "SOL"
+      ],
+      "raw_kind": "insight"
+    },
+    {
+      "id": "e4f141de-be27-42aa-ad22-0a6dca3f1533",
+      "title": "insight.headline",
+      "url": "https://fiapp.pro/zh/feed/e4f141de-be27-42aa-ad22-0a6dca3f1533",
+      "published_at_utc": "2026-12-31T02:00:00Z",
+      "published_at_local": "2026-12-31 10:00:00",
+      "category": "其他动态",
+      "body": "templateKey=headlines.derivatives_arb.regime_transition",
+      "source": "",
+      "tickers": [
+        "ETH"
+      ],
+      "raw_kind": "insight"
+    },
+    {
+      "id": "dd5271ab-45a5-4155-ba15-f86b70aee47c",
+      "title": "insight.headline",
+      "url": "https://fiapp.pro/zh/feed/dd5271ab-45a5-4155-ba15-f86b70aee47c",
+      "published_at_utc": "2026-12-31T02:00:00Z",
+      "published_at_local": "2026-12-31 10:00:00",
+      "category": "其他动态",
+      "body": "templateKey=headlines.derivatives_arb.regime_transition",
+      "source": "",
+      "tickers": [
+        "BTC"
+      ],
+      "raw_kind": "insight"
+    },
+    {
+      "id": "e337cf4d-fa13-4b95-b375-d40bab390350",
+      "title": "XEL 提交 SEC 8K 文件（条款 7.01）",
+      "url": "https://fiapp.pro/zh/feed/e337cf4d-fa13-4b95-b375-d40bab390350",
+      "published_at_utc": "2026-12-31T01:49:18Z",
+      "published_at_local": "2026-12-31 09:49:18",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-31 · 编号 0000072903-26-000195",
+      "source": "",
+      "tickers": [
+        "XEL"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "c8fb6860-2173-4222-aea5-b42db4214bb4",
+      "title": "DBX 提交 SEC FORM4 文件",
+      "url": "https://fiapp.pro/zh/feed/c8fb6860-2173-4222-aea5-b42db4214bb4",
+      "published_at_utc": "2026-12-31T01:48:11Z",
+      "published_at_local": "2026-12-31 09:48:11",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-30 · 编号 0002135005-26-000004",
+      "source": "",
+      "tickers": [
+        "DBX"
+      ],
+      "raw_kind": "sec_form4"
+    },
+    {
+      "id": "7e415f8b-6d54-48f0-bdd1-3e9f7a5f1c84",
+      "title": "TLX 提交 SEC FORM4 文件",
+      "url": "https://fiapp.pro/zh/feed/7e415f8b-6d54-48f0-bdd1-3e9f7a5f1c84",
+      "published_at_utc": "2026-12-31T01:34:31Z",
+      "published_at_local": "2026-12-31 09:34:31",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-30 · 编号 0001628280-26-081519",
+      "source": "",
+      "tickers": [
+        "TLX"
+      ],
+      "raw_kind": "sec_form4"
+    },
+    {
+      "id": "b74aa175-959c-4c11-90b1-ee2c9533ecdb",
+      "title": "NWS 提交 SEC 8K 文件（条款 8.01, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/b74aa175-959c-4c11-90b1-ee2c9533ecdb",
+      "published_at_utc": "2026-12-31T01:34:22Z",
+      "published_at_local": "2026-12-31 09:34:22",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-31 · 编号 0001564708-26-000292",
+      "source": "",
+      "tickers": [
+        "NWS"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "cda661f9-d6d4-4b11-93c0-62ab7b11e103",
+      "title": "insight.headline",
+      "url": "https://fiapp.pro/zh/feed/cda661f9-d6d4-4b11-93c0-62ab7b11e103",
+      "published_at_utc": "2026-12-31T01:30:00Z",
+      "published_at_local": "2026-12-31 09:30:00",
+      "category": "其他动态",
+      "body": "templateKey=headlines.derivatives_arb.regime_transition",
+      "source": "",
+      "tickers": [
+        "XRP"
+      ],
+      "raw_kind": "insight"
+    },
+    {
+      "id": "be4b1ffe-e080-43d2-8d9d-96c6d1697246",
+      "title": "insight.headline",
+      "url": "https://fiapp.pro/zh/feed/be4b1ffe-e080-43d2-8d9d-96c6d1697246",
+      "published_at_utc": "2026-12-31T01:30:00Z",
+      "published_at_local": "2026-12-31 09:30:00",
+      "category": "其他动态",
+      "body": "templateKey=headlines.derivatives_arb.regime_transition",
+      "source": "",
+      "tickers": [
+        "DOGE"
+      ],
+      "raw_kind": "insight"
+    },
+    {
+      "id": "d29eca85-465e-4ee7-89cc-a417f76c9496",
+      "title": "GKOS 提交 SEC FORM4 文件",
+      "url": "https://fiapp.pro/zh/feed/d29eca85-465e-4ee7-89cc-a417f76c9496",
+      "published_at_utc": "2026-12-31T01:19:44Z",
+      "published_at_local": "2026-12-31 09:19:44",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-30 · 编号 0001193125-26-515642",
+      "source": "",
+      "tickers": [
+        "GKOS"
+      ],
+      "raw_kind": "sec_form4"
+    },
+    {
+      "id": "c39e08ec-98b0-4ca5-8fd6-85d598c0e343",
+      "title": "GKOS 提交 SEC FORM4 文件",
+      "url": "https://fiapp.pro/zh/feed/c39e08ec-98b0-4ca5-8fd6-85d598c0e343",
+      "published_at_utc": "2026-12-31T01:19:14Z",
+      "published_at_local": "2026-12-31 09:19:14",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-30 · 编号 0001193125-26-515641",
+      "source": "",
+      "tickers": [
+        "GKOS"
+      ],
+      "raw_kind": "sec_form4"
+    },
+    {
+      "id": "27469b56-c490-4831-9942-9df5a3b8686b",
+      "title": "FRNM 提交 SEC FORM4 文件",
+      "url": "https://fiapp.pro/zh/feed/27469b56-c490-4831-9942-9df5a3b8686b",
+      "published_at_utc": "2026-12-31T01:11:27Z",
+      "published_at_local": "2026-12-31 09:11:27",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-30 · 编号 0002144747-26-000004",
+      "source": "",
+      "tickers": [
+        "FRNM"
+      ],
+      "raw_kind": "sec_form4"
+    },
+    {
+      "id": "127e819d-bb43-47d2-8051-4ab74ca3bcbb",
+      "title": "伊朗将加密货币交易监管权集中至央行，交易所须取得央行牌照",
+      "url": "https://fiapp.pro/zh/feed/127e819d-bb43-47d2-8051-4ab74ca3bcbb",
+      "published_at_utc": "2026-12-31T01:08:36.298000Z",
+      "published_at_local": "2026-12-31 09:08:36",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "0d0de740-5b4b-4e87-bc65-428d690be372",
+      "title": "美国库存大增抵消霍尔木兹海峡航运遭袭事件，油价涨跌互现",
+      "url": "https://fiapp.pro/zh/feed/0d0de740-5b4b-4e87-bc65-428d690be372",
+      "published_at_utc": "2026-12-31T01:04:49Z",
+      "published_at_local": "2026-12-31 09:04:49",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "e339a0a3-c09a-496a-bf7a-32699e6f3ea8",
+      "title": "以太坊未经审计的后量子签名功能已上线主网，单次使用消耗超57万Gas",
+      "url": "https://fiapp.pro/zh/feed/e339a0a3-c09a-496a-bf7a-32699e6f3ea8",
+      "published_at_utc": "2026-12-31T01:03:38.548000Z",
+      "published_at_local": "2026-12-31 09:03:38",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "ETH"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "e364ba69-fdd3-4b23-9e05-c5ba3a3b90cd",
+      "title": "特朗普否决基础设施法案修正案，民主党准备掌控国会",
+      "url": "https://fiapp.pro/zh/feed/e364ba69-fdd3-4b23-9e05-c5ba3a3b90cd",
+      "published_at_utc": "2026-12-31T01:00:22Z",
+      "published_at_local": "2026-12-31 09:00:22",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "499f9ca9-e3ff-4750-b74c-75d75086312e",
+      "title": "LG电子将在CES 2027揭晓LG Onspire，让AI成为车辆的核心",
+      "url": "https://fiapp.pro/zh/feed/499f9ca9-e3ff-4750-b74c-75d75086312e",
+      "published_at_utc": "2026-12-31T01:00:00Z",
+      "published_at_local": "2026-12-31 09:00:00",
+      "category": "新闻",
+      "body": "LG的AI原生移动出行解决方案将车辆各处的智能融为一体，加速从软件定义汽车向AI定义汽车转型\n\n新闻摘要\n\nLG电子将在CES® 2027推出LG Onspire，作为其AI原生移动出行解决方案的全新统称。该品牌将公司的AI、硬件和软件能力融为一体，助力汽车制造商从一开始就围绕AI打造汽车。\n\nLG Onspire汇集五大核心解决方案领域——从融合信息娱乐与驾驶辅助的新一代计算，到统筹AI智能体的主控智能体——打造更安全、更直观、更个性化的移动出行体验。\n\n凭借汽车系统集成与验证能力，以及与NVIDIA、Qualcomm和Google不断拓展的战略合作，LG助力汽车制造商降低开发复杂性与集成风险，加速向AI定义汽车转型，并根据各自的汽车架构与品牌形象提供差异化移动出行体验。",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "2904c950-51ec-4544-be9e-1be322d8efec",
+      "title": "insight.headline",
+      "url": "https://fiapp.pro/zh/feed/2904c950-51ec-4544-be9e-1be322d8efec",
+      "published_at_utc": "2026-12-31T01:00:00Z",
+      "published_at_local": "2026-12-31 09:00:00",
+      "category": "其他动态",
+      "body": "templateKey=headlines.derivatives_arb.regime_transition",
+      "source": "",
+      "tickers": [
+        "DOGE"
+      ],
+      "raw_kind": "insight"
+    },
+    {
+      "id": "423bdec8-4c76-4524-8232-db02b20ecaee",
+      "title": "Minswap流动性挖矿钱包遭攻击，平台暂停交易以防止攻击者抛售代币",
+      "url": "https://fiapp.pro/zh/feed/423bdec8-4c76-4524-8232-db02b20ecaee",
+      "published_at_utc": "2026-12-31T00:58:37.345000Z",
+      "published_at_local": "2026-12-31 08:58:37",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "05eaf128-0cf4-4bad-8f5d-ac986c1c07af",
+      "title": "上海实业环境(00807)获溢价约75.4%提私有化",
+      "url": "https://fiapp.pro/zh/feed/05eaf128-0cf4-4bad-8f5d-ac986c1c07af",
+      "published_at_utc": "2026-12-31T00:56:12Z",
+      "published_at_local": "2026-12-31 08:56:12",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "d1820e52-16b5-4aed-8d5e-8fb097db47ad",
+      "title": "智通港股通持股解析|12月31日",
+      "url": "https://fiapp.pro/zh/feed/d1820e52-16b5-4aed-8d5e-8fb097db47ad",
+      "published_at_utc": "2026-12-31T00:56:11Z",
+      "published_at_local": "2026-12-31 08:56:11",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "4a2b71eb-c57d-41f5-9e4d-d18a61ded329",
+      "title": "2027 年投资展望：当创造不再稀缺",
+      "url": "https://fiapp.pro/zh/feed/4a2b71eb-c57d-41f5-9e4d-d18a61ded329",
+      "published_at_utc": "2026-12-31T00:55:00Z",
+      "published_at_local": "2026-12-31 08:55:00",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "81ddafa1-254d-41de-8895-68681d71bf9f",
+      "title": "Shibarium攻击事件后，团队称已转移1460万枚BONE保障质押用户资产",
+      "url": "https://fiapp.pro/zh/feed/81ddafa1-254d-41de-8895-68681d71bf9f",
+      "published_at_utc": "2026-12-31T00:33:38.054000Z",
+      "published_at_local": "2026-12-31 08:33:38",
+      "category": "快讯",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "1a848ad3-98c5-4a41-872b-36c0ad47b5ff",
+      "title": "主角疗法公司首席执行官出售价值30.21万美元的普通股",
+      "url": "https://fiapp.pro/zh/feed/1a848ad3-98c5-4a41-872b-36c0ad47b5ff",
+      "published_at_utc": "2026-12-31T00:31:18Z",
+      "published_at_local": "2026-12-31 08:31:18",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [
+        "PTGX"
+      ],
+      "raw_kind": "news"
+    },
+    {
+      "id": "7ee0aea5-86f1-4435-896e-ce6b11eea14b",
+      "title": "insight.headline",
+      "url": "https://fiapp.pro/zh/feed/7ee0aea5-86f1-4435-896e-ce6b11eea14b",
+      "published_at_utc": "2026-12-31T00:30:00Z",
+      "published_at_local": "2026-12-31 08:30:00",
+      "category": "其他动态",
+      "body": "templateKey=headlines.derivatives_arb.regime_transition",
+      "source": "",
+      "tickers": [
+        "SOL"
+      ],
+      "raw_kind": "insight"
+    },
+    {
+      "id": "25893ee0-55c1-4b26-9c94-c3c77b4328a7",
+      "title": "登临科技-P(09917)12月30日斥资657.2万港元回购3.4万股",
+      "url": "https://fiapp.pro/zh/feed/25893ee0-55c1-4b26-9c94-c3c77b4328a7",
+      "published_at_utc": "2026-12-31T00:25:38Z",
+      "published_at_local": "2026-12-31 08:25:38",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "1e8d737b-f45c-4d6c-8e49-8c09fb9ffc4e",
+      "title": "港股概念追踪｜电价修复叠加供需改善 沿海火电盈利弹性受关注(附概念股)",
+      "url": "https://fiapp.pro/zh/feed/1e8d737b-f45c-4d6c-8e49-8c09fb9ffc4e",
+      "published_at_utc": "2026-12-31T00:25:38Z",
+      "published_at_local": "2026-12-31 08:25:38",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "78125472-5b35-4fa5-aada-18e441b651d1",
+      "title": "东吴证券轨道交通2027年度策略： “十五五”铁路投资稳中向好 轨交装备乘势开启新周期",
+      "url": "https://fiapp.pro/zh/feed/78125472-5b35-4fa5-aada-18e441b651d1",
+      "published_at_utc": "2026-12-31T00:25:37Z",
+      "published_at_local": "2026-12-31 08:25:37",
+      "category": "新闻",
+      "body": "",
+      "source": "",
+      "tickers": [],
+      "raw_kind": "news"
+    },
+    {
+      "id": "c612545b-d22d-4a47-9662-dec0eaeb2601",
+      "title": "HUBG 提交 SEC 8K 文件（条款 4.01, 8.01, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/c612545b-d22d-4a47-9662-dec0eaeb2601",
+      "published_at_utc": "2026-12-30T22:12:08Z",
+      "published_at_local": "2026-12-31 06:12:08",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-30 · 编号 0001193125-26-515442",
+      "source": "",
+      "tickers": [
+        "HUBG"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "a343809a-0097-469e-b18d-f32f826ca9aa",
+      "title": "FCEL 提交 SEC 8K 文件（条款 5.02, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/a343809a-0097-469e-b18d-f32f826ca9aa",
+      "published_at_utc": "2026-12-30T22:00:34Z",
+      "published_at_local": "2026-12-31 06:00:34",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-30 · 编号 0001104659-26-141724",
+      "source": "",
+      "tickers": [
+        "FCEL"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "461f5330-3a49-4fa9-b7b0-de967740b7a9",
+      "title": "EROK 提交 SEC 8K 文件（条款 7.01, 8.01, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/461f5330-3a49-4fa9-b7b0-de967740b7a9",
+      "published_at_utc": "2026-12-30T21:46:15Z",
+      "published_at_local": "2026-12-31 05:46:15",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-30 · 编号 0001193125-26-515386",
+      "source": "",
+      "tickers": [
+        "EROK"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "e5139c9a-58e4-4458-8b6d-c1b98cbc6151",
+      "title": "APO 提交 SEC 8K 文件（条款 1.01, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/e5139c9a-58e4-4458-8b6d-c1b98cbc6151",
+      "published_at_utc": "2026-12-30T21:39:10Z",
+      "published_at_local": "2026-12-31 05:39:10",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-30 · 编号 0000950142-26-003393",
+      "source": "",
+      "tickers": [
+        "APO"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "b3d94d31-0924-4f02-9155-c350e8123bcd",
+      "title": "PPL 提交 SEC 8K 文件（条款 8.01）",
+      "url": "https://fiapp.pro/zh/feed/b3d94d31-0924-4f02-9155-c350e8123bcd",
+      "published_at_utc": "2026-12-30T21:38:49Z",
+      "published_at_local": "2026-12-31 05:38:49",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-30 · 编号 0000922224-26-000056",
+      "source": "",
+      "tickers": [
+        "PPL"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "2b3440e7-1f39-48dd-83e9-aabe54d69683",
+      "title": "RIOT 提交 SEC 8K 文件（条款 1.01, 2.03）",
+      "url": "https://fiapp.pro/zh/feed/2b3440e7-1f39-48dd-83e9-aabe54d69683",
+      "published_at_utc": "2026-12-30T21:30:23Z",
+      "published_at_local": "2026-12-31 05:30:23",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-30 · 编号 0001104659-26-141708",
+      "source": "",
+      "tickers": [
+        "RIOT"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "86c301cd-5bf7-409e-91d0-8135be3aae75",
+      "title": "AESI 提交 SEC 8K 文件（条款 1.01, 2.03, 7.01, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/86c301cd-5bf7-409e-91d0-8135be3aae75",
+      "published_at_utc": "2026-12-30T21:30:22Z",
+      "published_at_local": "2026-12-31 05:30:22",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-30 · 编号 0001104659-26-141707",
+      "source": "",
+      "tickers": [
+        "AESI"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "3f200902-dd54-4ec9-907e-92c8d4923c66",
+      "title": "CCC 提交 SEC 8K 文件（条款 5.07, 7.01, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/3f200902-dd54-4ec9-907e-92c8d4923c66",
+      "published_at_utc": "2026-12-30T21:19:45Z",
+      "published_at_local": "2026-12-31 05:19:45",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-30 · 编号 0001193125-26-515334",
+      "source": "",
+      "tickers": [
+        "CCC"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "036e3c2c-7ba8-43d1-bfbc-0f0964234ebd",
+      "title": "MIAX 提交 SEC 8K 文件（条款 5.07）",
+      "url": "https://fiapp.pro/zh/feed/036e3c2c-7ba8-43d1-bfbc-0f0964234ebd",
+      "published_at_utc": "2026-12-30T21:17:20Z",
+      "published_at_local": "2026-12-31 05:17:20",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-30 · 编号 0001438472-26-000050",
+      "source": "",
+      "tickers": [
+        "MIAX"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "f3a9a8c2-714c-4d42-ad3b-c6ce0eff28aa",
+      "title": "BHF 提交 SEC 8K 文件（条款 1.01, 2.03, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/f3a9a8c2-714c-4d42-ad3b-c6ce0eff28aa",
+      "published_at_utc": "2026-12-30T21:15:43Z",
+      "published_at_local": "2026-12-31 05:15:43",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-30 · 编号 0001193125-26-515323",
+      "source": "",
+      "tickers": [
+        "BHF"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "1694835b-10c8-44e2-bce5-7b95590f48e4",
+      "title": "FBK 提交 SEC 8K 文件（条款 7.01, 9.01）",
+      "url": "https://fiapp.pro/zh/feed/1694835b-10c8-44e2-bce5-7b95590f48e4",
+      "published_at_utc": "2026-12-30T21:15:40Z",
+      "published_at_local": "2026-12-31 05:15:40",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-30 · 编号 0001649749-26-000075",
+      "source": "",
+      "tickers": [
+        "FBK"
+      ],
+      "raw_kind": "sec_8k"
+    },
+    {
+      "id": "e8e68f55-8df4-4ef6-b625-409e6033b3bc",
+      "title": "APMD 提交 SEC 8K 文件（条款 5.02, 5.05）",
+      "url": "https://fiapp.pro/zh/feed/e8e68f55-8df4-4ef6-b625-409e6033b3bc",
+      "published_at_utc": "2026-12-30T21:15:15Z",
+      "published_at_local": "2026-12-31 05:15:15",
+      "category": "美股 SEC 文件",
+      "body": "提交日期 2026-12-30 · 编号 0001193125-26-515322",
+      "source": "",
+      "tickers": [
+        "APMD"
+      ],
+      "raw_kind": "sec_8k"
+    }
+  ],
+  "latest_fallback": [],
+  "notes": []
+}
